@@ -20,8 +20,10 @@ type ContactFormProps = {
   /** Label en tip boven het tekstvak. */
   messageLabel?: string
   messagePlaceholder?: string
-  /** Extra veld voor de website. Aan op /contact, want zonder domein kunnen we
-   *  de registercheck en de meetcheck niet draaien. */
+  /** Extra veld voor de website. Aan op /contact: met een domein kunnen we de
+   *  registercheck en de meetcheck vooraf draaien. Niet verplicht (W-919): de
+   *  pagina belooft "Je naam en mailadres zijn genoeg", en het veld hield wie
+   *  geen site heeft of hem niet wil geven tegen. */
   websiteField?: boolean
   /** W-671: een verplichte keuze boven het tekstvak, om aanvragen te kunnen
    *  kwalificeren. De gekozen optie gaat bovenaan het bericht naar de Hub,
@@ -243,7 +245,6 @@ export default function ContactForm({
             id="website"
             name="website"
             type="text"
-            required
             inputMode="url"
             className="w-full px-4 py-3 border border-border rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent transition-colors"
             placeholder="jebedrijf.nl"
