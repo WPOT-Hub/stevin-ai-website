@@ -502,6 +502,12 @@ export default function KennismakingVenster({
   const verstuur = async (e: React.FormEvent<HTMLFormElement>, modus: 'boek' | 'gegevens') => {
     e.preventDefault()
     if (bezig) return
+    // W-919: meetpunten tussen "moment gekozen" en "verstuurd". Tot nu toe was
+    // niet te zien of iemand op versturen klikte en waarop het dan stukliep.
+    // De reden zit in de eventnaam, zodat GTM alleen de namen hoeft door te
+    // laten en er geen parameter of eigen dimensie bij hoeft. Geen
+    // persoonsgegevens in deze events.
+    push('kennismaking_poging', { form: 'kennismaking_venster' })
     const honey = String(new FormData(e.currentTarget).get('_honey') ?? '')
     const naam = waarden.naam.trim()
     const email = waarden.email.trim()
@@ -521,6 +527,7 @@ export default function KennismakingVenster({
     if (ontbreekt.length) {
       setFoutVelden(ontbreekt)
       setFout(meldingen.join(' '))
+      push('kennismaking_fout_veld', { form: 'kennismaking_venster' })
       // De focus naar het eerste veld dat niet klopt.
       e.currentTarget.querySelector<HTMLInputElement>(`[name="${ontbreekt[0]}"]`)?.focus()
       return
@@ -539,6 +546,9 @@ export default function KennismakingVenster({
       token = await wachtOpToken(TOKEN_WACHT_MS)
       setWachtOpControle(false)
     }
+    // Het formulier gaat ook zonder token weg en de server beslist. Hoe vaak
+    // dat voorkomt, zegt of het vinkje tegen robots mensen ophoudt.
+    if (!token && TURNSTILE_SITEKEY) push('kennismaking_robot_geen_token', { form: 'kennismaking_venster' })
     // Het moment staat leesbaar in het bericht (de Hub bewaart en mailt alleen
     // het bericht) en als apart veld voor de latere koppeling.
     // Een event-ID voor de hele inzending: de Hub meldt de aanvraag ermee aan
@@ -605,6 +615,7 @@ export default function KennismakingVenster({
           setKlaar(gelukt)
           break
         case 'vergeven':
+          push('kennismaking_fout_bezet', { form: 'kennismaking_venster' })
           setFout(uit.melding || FOUT_VERGEVEN)
           if (moment) {
             focusNa.current = 'slot'
@@ -616,11 +627,13 @@ export default function KennismakingVenster({
           const veld = Object.prototype.hasOwnProperty.call(SERVERVELD, uit.veld) ? SERVERVELD[uit.veld] : undefined
           setFoutVelden(veld ? [veld] : [])
           setFout(uit.melding || FOUT_VELDEN)
+          push('kennismaking_fout_veld', { form: 'kennismaking_venster' })
           return
         }
         default:
           // Niets bewaard, ook niet via de terugval. De velden blijven staan;
           // vanaf het tabblad met het moment kan het nog als gegevens.
+          push('kennismaking_fout_server', { form: 'kennismaking_venster' })
           setFout(uit.melding || FOUT_VERSTUREN)
           setTerugval(modus === 'boek')
           return
