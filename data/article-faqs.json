@@ -188,5 +188,27 @@
       "question": "Wat kost WordPress onderhoud?",
       "answer": "Aanbieders noemen voor een basispakket met updates, back ups en bewaking ruwweg 30 tot 75 euro per maand, en voor een standaardpakket 75 tot 200 euro. Dat zijn prijzen van de aanbieders zelf, geen onafhankelijke meting. Vraag altijd wat er precies in het pakket zit en wie de beheerder is."
     }
+  ],
+  "wat-kost-google-ads-uitbesteden": [
+    {
+      "question": "Wat kost Google Ads uitbesteden?",
+      "answer": "Je betaalt een bureau voor het beheer en Google voor de advertenties. Vijf bureaus die bovenaan staan als je zoekt op wat Google Ads uitbesteden kost, noemden op 29 november 2026 op hun eigen site beheerprijzen van €300, €385, €450 en €495 per maand, en een van €1.500. Het advertentiebudget komt daar los bovenop; de meeste bureaus adviseren om te beginnen met €500 tot €1.000 per maand."
+    },
+    {
+      "question": "Is een vast bedrag of een percentage van mijn budget beter?",
+      "answer": "Sommige bureaus rekenen 10 tot 20 procent van je advertentiebudget. Dan betaal je meer zodra je meer uitgeeft, ook als het werk niet meer wordt: bij 15 procent is dat €450 bij een budget van €3.000 en €1.500 bij €10.000. Een vast bedrag hangt af van het werk, niet van je budget."
+    },
+    {
+      "question": "Wat zit er in een Google Ads-pakket van een paar honderd euro?",
+      "answer": "Meestal zoekwoorden, advertentieteksten, biedingen en een maandrapport, vaak ook het meten van formulieren of telefoontjes. Wat we op de pagina's van bureaus niet tegenkwamen: Google laten weten welke aanvraag een klant werd. Dat bepaalt waar Google je budget op stuurt."
+    },
+    {
+      "question": "Wanneer is een goedkoop Google Ads-pakket genoeg?",
+      "answer": "Als je meting al klopt, je account eenvoudig is (een paar campagnes, een regio) en je budget rond €500 tot €1.000 per maand zit. Heb je meer kanalen, duurt het weken of maanden voordat een aanvraag een opdracht wordt, of weet je niet zeker of je meting klopt, dan zit het werk in het fundament."
+    },
+    {
+      "question": "Wat kost Google Ads uitbesteden bij Stevin.AI?",
+      "answer": "Vanaf €1.399 per maand, excl. btw, bij jaarbetaling, en €1.499 als je per maand betaalt. Google Ads valt daaronder, samen met je andere kanalen. Je advertentiebudget betaal je zelf aan Google, zonder marge, en het account staat op naam van jouw bedrijf."
+    }
   ]
 }
