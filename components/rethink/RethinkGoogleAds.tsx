@@ -125,6 +125,7 @@ export default function RethinkGoogleAds() {
           { label: 'Klantcase: Hans Schepers Stoffering', href: '/case-studies/hans-schepers', d: 'Bijna drie keer zoveel aanvragen, voor het werk dat hij het liefst doet.' },
           { label: 'Klantcase: Sterker Witgoed', href: '/case-studies/sterker-witgoed', d: '667 handelingen in acht weken, elk met bewijs vastgelegd.' },
           { label: 'Google Ads-conversies meten', href: '/blog/google-ads-conversies-meten', d: 'Vier fouten die je cijfers waardeloos maken, en hoe je ze nakijkt.' },
+          { label: 'Wat kost Google Ads uitbesteden?', href: '/blog/wat-kost-google-ads-uitbesteden', d: 'Wat bureaus vragen, wat erin zit, en wat je vraagt voordat je tekent.' },
         ]}
       />
 

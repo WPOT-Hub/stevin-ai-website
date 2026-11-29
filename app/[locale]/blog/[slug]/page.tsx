@@ -358,7 +358,11 @@ export default async function ArticlePage({
           {article.format === 'editorial' && article.slug === 'wat-is-marketing-intelligence' && (
             <ArticleMarketingIntelligenceBody />
           )}
+          {article.format === 'editorial' && article.slug === 'wat-kost-google-ads-uitbesteden' && (
+            <ArticleKostenUitbestedenBody />
+          )}
           {article.format === 'editorial' &&
+            article.slug !== 'wat-kost-google-ads-uitbesteden' &&
             article.slug !== 'wat-is-marketing-intelligence' &&
             article.slug !== 'wat-is-first-party-data' &&
             article.slug !== 'crm-koppelen-aan-je-website' &&
@@ -10859,6 +10863,157 @@ function ArticleMarketingIntelligenceBody() {
           {
             pct: '01',
             text: <>Zoek het besluit dat je nu op gevoel neemt, en bepaal welke cijfers dat besluit zouden veranderen. Daar begint marketing intelligence, nog voor je een tool kiest.</>,
+          },
+        ]}
+      />
+
+      <EndRule />
+    </>
+  )
+}
+
+// W-923 (29 nov 2026): uitlegstuk bij "wat kost google ads uitbesteden" (SEO-
+// onderzoek W-910, hoofdstuk 5 en 9). De SERP (google.nl, 29 nov) is gemengd:
+// prijspagina's van bureaus en uitlegstukken, met in het AI-overzicht een
+// bandbreedte voor beheer. Elk blok begint met een antwoord dat op zichzelf
+// staat (ook in data/article-faqs.json, dus samen wijzigen). De bureauprijzen
+// zijn op 29 nov op de eigen pagina's van de bureaus gelezen; welke pagina's
+// staat in de PR. Bewust zonder bureaunamen: het gaat om de bandbreedte.
+// Koen besloot op 12 okt dat /tarieven geen marktprijzen meer toont naast
+// "vanaf 1.399"; dit stuk doet dat wel, met datum en bron, op zijn go van
+// 29 nov ("Ja prima" op precies die invalshoek).
+function ArticleKostenUitbestedenBody() {
+  return (
+    <>
+      <p className="lead-para">
+        Google Ads uitbesteden kost je twee dingen: het beheer, dat je aan het bureau betaalt, en het advertentiebudget, dat naar Google gaat. Voor het beheer vragen bureaus op hun eigen site meestal tussen de €300 en €500 per maand, en sommige een veelvoud daarvan. Daar komt je budget bovenop, vaak €500 tot €1.000 per maand om mee te beginnen. Wat zo&apos;n bedrag waard is, hangt af van wat er wel en niet in zit. Dit stuk zet de prijzen op een rij, rekent ze door over een jaar, en geeft de vragen die je stelt voordat je tekent.
+      </p>
+
+      <H2 num="01">Wat kost Google Ads uitbesteden?</H2>
+
+      <p>
+        <b>Je betaalt een bureau voor het beheer en Google voor de advertenties. Vijf bureaus die bovenaan staan als je zoekt op wat Google Ads uitbesteden kost, noemen op hun eigen site beheerprijzen van €300, €385, €450 en €495 per maand, en een van €1.500. Het advertentiebudget komt daar los bovenop.</b>
+      </p>
+
+      <p>
+        Die prijzen hebben we op 29 november 2026 op de pagina&apos;s van de bureaus zelf gelezen. De meeste zijn vanafprijzen: wie meer campagnes, kanalen of regio&apos;s heeft, betaalt meer. Opstartkosten noemt niet elk bureau. Waar ze genoemd worden, lopen ze uiteen van niets tot een paar duizend euro voor het inrichten van het account en de meting.
+      </p>
+
+      <p>
+        Voor het advertentiebudget adviseren de meeste bureaus om te beginnen met €500 tot €1.000 per maand. Dat geld betaal je aan Google, niet aan het bureau.
+      </p>
+
+      <p>
+        Reken het daarom altijd door over twaalf maanden. Beheer van €450 met een budget van €1.000 is €1.450 per maand, en dus €17.400 per jaar. Pas met dat bedrag in je hoofd kun je zeggen of de opbrengst het waard is.
+      </p>
+
+      <H2 num="02">Vast bedrag of een percentage van je budget?</H2>
+
+      <p>
+        <b>Sommige bureaus rekenen geen vast bedrag, maar 10 tot 20 procent van je advertentiebudget. Dan betaal je meer zodra je meer uitgeeft, ook als het werk niet meer wordt.</b>
+      </p>
+
+      <p>
+        Een rekenvoorbeeld. Bij 15 procent en een budget van €3.000 betaal je €450 per maand voor het beheer. Groeit je budget naar €10.000, dan is dat €1.500, terwijl een groter budget niet altijd meer werk betekent. Een account met een paar goede campagnes kost ongeveer evenveel tijd, of er nu €3.000 of €10.000 doorheen gaat.
+      </p>
+
+      <p>
+        Er zit nog een kant aan. Het bureau dat je adviseert hoeveel je moet uitgeven, verdient bij een percentage zelf meer aan een hoger advies. Dat hoeft niet tot slecht advies te leiden, maar het is goed om te weten.
+      </p>
+
+      <p>
+        Vraag ook na of het bureau je budget zelf aan Google betaalt en het daarna bij jou in rekening brengt. Dan kun je niet zien hoeveel er echt bij Google aankomt. Betaal je Google rechtstreeks vanaf je eigen account, dan heb je dat probleem niet.
+      </p>
+
+      <H2 num="03">Wat zit er in een pakket van een paar honderd euro?</H2>
+
+      <p>
+        <b>In de pakketten die we bekeken zitten bijna altijd zoekwoorden, advertentieteksten, biedingen en een maandrapport. De meeste noemen ook het meten van formulieren of telefoontjes. Wat we op geen van die pagina&apos;s tegenkwamen: Google laten weten welke aanvraag een klant werd.</b>
+      </p>
+
+      <p>
+        Dat laatste klinkt als een detail, maar het bepaalt waar je geld heen gaat. Google past je biedingen aan op wat jij als conversie telt. Telt elk ingevuld formulier als succes, ook het spamformulier en de aanvraag die nooit iets wordt, dan levert Google je juist meer van die aanvragen. Weet Google welke aanvragen een opdracht werden, dan kan het daarop sturen.
+      </p>
+
+      <p>
+        Let ook op wat er niet in staat. Landingspagina&apos;s horen bij het ene bureau bij de prijs en bij het andere niet. Over de opzegtermijn zijn sommige pagina&apos;s duidelijk (maandelijks, een maand opzeggen) en andere niet. En bij een paar honderd euro per maand is er ook niet veel tijd per maand voor jouw account.
+      </p>
+
+      <H2 num="04">Waarom de goedkoopste optie duur kan uitvallen</H2>
+
+      <p>
+        <b>De beheerprijs is meestal het kleinste deel van wat je uitgeeft. Klopt de meting niet, dan stuurt Google je hele budget op verkeerde cijfers, en dat kost meer dan het verschil tussen twee bureaus.</b>
+      </p>
+
+      <p>
+        Een voorbeeld: een formulier dat dubbel telt, of een conversie die al meetelt als iemand de pagina opent in plaats van als het formulier verstuurd is. Het rapport ziet er dan goed uit, terwijl Google leert dat elke klik converteert. Hoe je zulke fouten zelf nakijkt, staat in <a href="/blog/google-ads-conversies-meten">vier fouten die je cijfers waardeloos maken</a>.
+      </p>
+
+      <p>
+        Daarom is de eerste vraag niet wat het beheer kost, maar of iemand nakijkt of de cijfers kloppen voordat er geld bij gaat.
+      </p>
+
+      <H2 num="05">Wanneer een goedkoper pakket genoeg is</H2>
+
+      <p>
+        <b>Klopt je meting al, is je account eenvoudig (een paar campagnes, een regio) en zit je budget rond €500 tot €1.000 per maand, dan hoeft het beheer niet meer te kosten dan een paar honderd euro.</b>
+      </p>
+
+      <p>
+        Bij zo&apos;n account valt er per maand weinig te doen: zoektermen nalopen, slechte uitsluiten, advertenties bijwerken. Daar heb je geen uitgebreide aanpak voor nodig. Het wordt anders als je meer kanalen hebt, als aanvragen pas na weken of maanden een opdracht worden, of als je niet zeker weet of je meting klopt. Dan zit het werk in het fundament en niet in het wekelijkse bijsturen.
+      </p>
+
+      <H2 num="06">Wat Stevin.AI kost, en waarom het meer is</H2>
+
+      <p>
+        <b>Bij Stevin.AI betaal je vanaf €1.399 per maand, excl. btw, bij jaarbetaling, en €1.499 als je per maand betaalt. Dat is meer dan de meeste pakketten hierboven. Google Ads valt daaronder, samen met je andere kanalen, en je advertentiebudget betaal je zelf aan Google, zonder marge.</b>
+      </p>
+
+      <p>
+        Met een budget van €1.000 per maand kom je zo op €2.399 per maand. Daarvoor zetten we eerst de meting goed, zodat elke aanvraag telt, en koppelen we je CRM, zodat Google hoort welke aanvraag een opdracht werd. Pas daarna gaat er extra budget naar campagnes. Dan beheren we zoektermen, biedingen, advertenties en landingspagina&apos;s, en ook kanalen als Meta en je website.
+      </p>
+
+      <p>
+        Elke wijziging staat met datum en reden in een logboek dat je zelf kunt inzien. Het account staat op naam van jouw bedrijf. De opstart is maatwerk, en de prijs daarvan hoor je vooraf. Staat alles goed en wil je het daarna zelf doen, dan kan dat vanaf €399 per maand.
+      </p>
+
+      <p>
+        Wat het oplevert, lees je in twee klantcases. <a href="/case-studies/hans-schepers">Hans Schepers Stoffering</a> kreeg bijna drie keer zoveel aanvragen, voor het werk dat hij het liefst doet. Bij <a href="/case-studies/sterker-witgoed">Sterker Witgoed</a> staan 667 handelingen in acht weken vastgelegd, elk met bewijs. Hoe we werken staat op <a href="/google-ads-uitbesteden">Google Ads uitbesteden</a>, en alle bedragen op <a href="/tarieven">tarieven</a>.
+      </p>
+
+      <H2 num="07">Vragen die je stelt voordat je tekent</H2>
+
+      <p>
+        <b>Op wiens naam staat het account, en betaal ik Google zelf?</b> Het goede antwoord: het account staat op naam van jouw bedrijf, met jou als beheerder, en de rekening van Google ook. Anders begin je bij een overstap opnieuw, zonder historie. Wat je doet als je bureau moeilijk doet over toegang, lees je in <a href="/blog/bureau-geen-toegang-advertentieaccount">wat je bureau zegt als je om toegang vraagt</a>.
+      </p>
+
+      <p>
+        <b>Rekenen jullie een percentage of marge op mijn budget?</b> Vraag het letterlijk, en laat het antwoord op papier zetten.
+      </p>
+
+      <p>
+        <b>Wat meten jullie als succes?</b> Klikken, formulieren, of welke aanvraag een klant werd? Hoe dichter bij omzet, hoe beter Google kan sturen.
+      </p>
+
+      <p>
+        <b>Kan ik zien wat er elke maand in mijn account is veranderd?</b> De wijzigingsgeschiedenis in Google Ads laat dat zien. Kijk daar zelf naar de afgelopen negentig dagen bij je huidige bureau.
+      </p>
+
+      <p>
+        <b>Wat is de opzegtermijn, en wat neem ik mee als ik stop?</b> Accounts, data en historie horen bij jou te blijven.
+      </p>
+
+      <p>
+        <b>Wanneer beoordelen we of het werkt?</b> Pas als je hele aankoopcyclus voorbij is. Duurt het twee maanden voordat een aanvraag een opdracht wordt, dan zegt een oordeel na vier weken weinig.
+      </p>
+
+      <Takeaways
+        label="DE KERN"
+        title="Wat je hiervan onthoudt"
+        items={[
+          {
+            pct: '01',
+            text: <>Vergelijk niet alleen de beheerprijs, maar wat je in een jaar uitgeeft aan beheer en budget samen, en vraag wat er gemeten wordt. Een goedkoop pakket op een meting die niet klopt, is duurder dan het lijkt.</>,
           },
         ]}
       />

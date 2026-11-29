@@ -1,7 +1,7 @@
 {
   "acm-strengere-regels-duurzaamheidsclaims": [
     "bureau-geen-toegang-advertentieaccount",
-    "wat-is-marketing-intelligence",
+    "wat-kost-google-ads-uitbesteden",
     "google-ads-introduceert-ingebouwd-lead-management-dashboard"
   ],
   "ai-tool-werkt-echt-holdout-bureau": [
@@ -10,9 +10,9 @@
     "autonome-agents-90-dagen"
   ],
   "ai-tools-organisatielaag-marketing": [
-    "wat-is-first-party-data",
     "last-click-is-een-gewoonte",
-    "ai-tool-werkt-echt-holdout-bureau"
+    "wat-is-first-party-data",
+    "wat-kost-google-ads-uitbesteden"
   ],
   "autonome-agents-90-dagen": [
     "ai-tool-werkt-echt-holdout-bureau",
@@ -26,23 +26,23 @@
   ],
   "bureau-geen-toegang-advertentieaccount": [
     "wie-is-eigenaar-van-je-advertentiedata",
-    "acm-strengere-regels-duurzaamheidsclaims",
-    "cannes-mist-de-realiteit-ai-heeft-media-meer-nodig-dan-creativiteit"
+    "cannes-mist-de-realiteit-ai-heeft-media-meer-nodig-dan-creativiteit",
+    "acm-strengere-regels-duurzaamheidsclaims"
   ],
   "cannes-mist-de-realiteit-ai-heeft-media-meer-nodig-dan-creativiteit": [
     "bureau-geen-toegang-advertentieaccount",
-    "mmm-attributie-incrementality-welke-meet-wat",
-    "crm-koppelen-aan-je-website"
+    "wat-kost-google-ads-uitbesteden",
+    "mmm-attributie-incrementality-welke-meet-wat"
   ],
   "chatgpt-wordt-advertentieplatform": [
     "zichtbaar-in-ai-antwoorden-aeo-geo",
-    "google-shopping-verwijderd-uit-europa",
-    "ai-tool-werkt-echt-holdout-bureau"
+    "wat-kost-google-ads-uitbesteden",
+    "google-shopping-verwijderd-uit-europa"
   ],
   "crm-koppelen-aan-je-website": [
     "leadformulier-dat-echte-aanvragen-oplevert",
     "wat-is-first-party-data",
-    "wat-is-marketing-intelligence"
+    "bureau-geen-toegang-advertentieaccount"
   ],
   "derde-php-lek-controleer-je-website": [
     "wordpress-in-2026-voorbij-of-veiliger",
@@ -50,14 +50,14 @@
     "je-klantgegevens-staan-op-meer-plekken-dan-je-denkt"
   ],
   "google-ads-conversies-meten": [
+    "wat-kost-google-ads-uitbesteden",
     "wat-is-first-party-data",
-    "google-ads-kanaalprioriteit-display-search-partners",
     "beste-transcriptietool-2026"
   ],
   "google-ads-introduceert-ingebouwd-lead-management-dashboard": [
     "google-ads-kanaalprioriteit-display-search-partners",
     "bureau-geen-toegang-advertentieaccount",
-    "google-ads-conversies-meten"
+    "wat-kost-google-ads-uitbesteden"
   ],
   "google-ads-kanaalprioriteit-display-search-partners": [
     "google-ads-introduceert-ingebouwd-lead-management-dashboard",
@@ -66,7 +66,7 @@
   ],
   "google-bedrijfsprofiel-minder-vertoningen-europa": [
     "google-shopping-verwijderd-uit-europa",
-    "google-ads-conversies-meten",
+    "wat-kost-google-ads-uitbesteden",
     "chatgpt-wordt-advertentieplatform"
   ],
   "google-shopping-verwijderd-uit-europa": [
@@ -101,8 +101,8 @@
   ],
   "meta-product-browsing-standaard-aan-28-oktober": [
     "meta-invoert-onzichtbare-watermerken-voor-ai-content",
-    "wie-is-eigenaar-van-je-advertentiedata",
-    "bureau-geen-toegang-advertentieaccount"
+    "wat-kost-google-ads-uitbesteden",
+    "wie-is-eigenaar-van-je-advertentiedata"
   ],
   "mmm-attributie-incrementality-welke-meet-wat": [
     "mmm-is-een-hypothese",
@@ -127,7 +127,12 @@
   "wat-is-marketing-intelligence": [
     "wat-is-first-party-data",
     "google-ads-conversies-meten",
-    "google-bedrijfsprofiel-minder-vertoningen-europa"
+    "wat-kost-google-ads-uitbesteden"
+  ],
+  "wat-kost-google-ads-uitbesteden": [
+    "bureau-geen-toegang-advertentieaccount",
+    "google-ads-conversies-meten",
+    "chatgpt-wordt-advertentieplatform"
   ],
   "wie-is-eigenaar-van-je-advertentiedata": [
     "wie-is-eigenaar-van-je-domeinnaam",

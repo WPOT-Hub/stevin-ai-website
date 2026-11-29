@@ -188,6 +188,24 @@ const allArticles: Article[] = [
     posterTag: 'STRATEGIE',
     posterTopic: "Marketing intelligence, zonder de tool.",
   },
+  {
+    // W-923 (29 nov 2026): uitlegstuk bij "wat kost google ads uitbesteden"
+    // (SEO-onderzoek W-910). De dienstpagina /google-ads-uitbesteden blijft de
+    // plek voor wie het wil laten doen; dit stuk beantwoordt de prijsvraag.
+    slug: 'wat-kost-google-ads-uitbesteden',
+    format: 'editorial',
+    edition: '030',
+    category: 'Markt',
+    title: "Wat kost Google Ads uitbesteden in 2026? Prijzen en wat erin zit",
+    dek:
+      "Beheer, advertentiebudget en soms opstartkosten: wat bureaus vragen, wat er in een pakket van een paar honderd euro zit, en de vragen die je stelt voordat je tekent.",
+    publishedAt: '2026-11-29',
+    readMinutes: 7,
+    author: { name: 'Stevin Journal', role: 'Redactie' },
+    posterStyle: 'solid',
+    posterTag: 'MARKT',
+    posterTopic: "Google Ads uitbesteden: wat het kost.",
+  },
   /* ─── DISPATCHES ─── */
   {
     slug: 'ai-agents-muse-oppenclaw-instinct',
