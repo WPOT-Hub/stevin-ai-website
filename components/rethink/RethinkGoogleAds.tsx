@@ -50,7 +50,7 @@ const VRAGEN = [
   },
   {
     v: 'Blijft mijn Google Ads-account van mij?',
-    a: 'Ja. Het account staat op naam van jouw bedrijf en jij houdt beheerdersrechten. Stop je, dan neem je de historie en de leerdata mee. Vraag dit bij elke partij na en laat het op papier zetten.',
+    a: 'Ja. Het account staat op naam van jouw bedrijf en jij houdt beheerdersrechten. Stop je, dan neem je de historie en de leerdata mee. Check het zelf in drie schermen: sta jij als beheerder in Google Ads, heb jij de rol beheerder in GA4, en ben jij beheerder in Tag Manager? Kijk ook wie de advertenties betaalt: loopt dat via de factuur van je bureau, dan stoppen ze zodra je ontkoppelt. Vraag dit bij elke partij na en laat het op papier zetten.',
   },
   {
     v: 'Hoe weet ik of mijn huidige bureau het goed doet?',
