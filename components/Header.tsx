@@ -146,7 +146,10 @@ export default function Header() {
             : 'bg-white/0 border-white/0'
       }`}
     >
-      <div className="mx-auto max-w-[1760px] px-6 sm:px-8 lg:px-10">
+      {/* W-931: onder 360 breed een smallere zijmarge. Met px-6 bleef er op 320
+          breed 272px over voor logo (118), knop Kennismaken en menuknop, en dan
+          raakte het logo de knop. Raakt de vergrendelde kleurwissel (W-567) niet. */}
+      <div className="mx-auto max-w-[1760px] px-4 min-[360px]:px-6 sm:px-8 lg:px-10">
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex-shrink-0">
@@ -249,7 +252,7 @@ export default function Header() {
       {/* Mobile nav */}
       {mobileOpen && (
         <div className="lg:hidden bg-white border-t border-border">
-          <div className="px-6 py-6 space-y-1">
+          <div className="px-4 py-6 space-y-1 min-[360px]:px-6">
             {!isNieuweHome && (<>
             {/* Platform: gewone link, geen accordeon meer (W-042). */}
             <Link
