@@ -201,7 +201,7 @@ const allArticles: Article[] = [
       "Beheer, advertentiebudget en soms opstartkosten: wat bureaus vragen, wat er in een pakket van een paar honderd euro zit, en de vragen die je stelt voordat je tekent.",
     publishedAt: '2026-11-29',
     readMinutes: 7,
-    author: { name: 'Stevin Journal', role: 'Redactie' },
+    author: { name: 'Koen Hoogenboom', role: 'Oprichter Stevin.AI' },
     posterStyle: 'solid',
     posterTag: 'MARKT',
     posterTopic: "Google Ads uitbesteden: wat het kost.",
