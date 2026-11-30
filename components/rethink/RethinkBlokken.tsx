@@ -252,7 +252,8 @@ export function Kosten({ kop, kanaal }: { kop: string; kanaal: string }) {
       <h2 className="m-0 max-w-[20ch] text-balance font-display font-extrabold text-white" style={h2Stijl}>
         {kop}
       </h2>
-      <div className="mt-8 max-w-[680px] space-y-5 text-[18px] leading-[1.6]">
+      {/* W-931: flex met gap, want m-0 op de alinea's zet de marge van space-y uit (zelfde oplossing als W-916). */}
+      <div className="mt-8 flex max-w-[680px] flex-col gap-5 text-[18px] leading-[1.6]">
         <p className="m-0 text-white/75">
           Wij worden jouw bureau vanaf €1.399 per maand bij jaarbetaling, €1.499 als je per maand betaalt. {kanaal} valt daaronder,
           samen met je andere kanalen. Staat alles goed en wil je het zelf doen, of jouw agents het werk laten doen, dan is het vanaf €399
