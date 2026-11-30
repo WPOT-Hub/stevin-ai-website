@@ -5,6 +5,7 @@ import { getCampaignDomain } from './content/campaign-landings/domains'
 import gone from './data/gone-urls.json'
 import { PS5_CODE, PS5_COOKIE, PS5_OPEN, ps5CookieWaarde } from './lib/ps5Toegang'
 import { FLES_COOKIE, flesCookieVoorCode } from './lib/flesToegang'
+import { spiegelDoel } from './lib/spiegelDomein'
 
 const intlMiddleware = createMiddleware(routing)
 
@@ -388,7 +389,22 @@ export default async function middleware(request: NextRequest, event: NextFetchE
     return response
   }
 
+  // Op een echt verzenddomein (niet de dev-preview) gaat alles behalve de
+  // campagnepagina en de paden uit de koude mails met een 301 naar stevin.ai
+  // (W-938, zie lib/spiegelDomein.ts).
+  const echtVerzenddomein = getCampaignDomain(hostname)
+  if (echtVerzenddomein) {
+    const doel = spiegelDoel(request.nextUrl.pathname, request.nextUrl.search)
+    if (doel) {
+      const r = NextResponse.redirect(doel, 301)
+      r.headers.set('cache-control', 'public, max-age=0, s-maxage=3600, stale-while-revalidate=86400')
+      return r
+    }
+  }
+
   const response = intlMiddleware(request)
+  // Wat op het verzenddomein blijft (/audit), hoort niet in de index.
+  if (echtVerzenddomein) response.headers.set('X-Robots-Tag', 'noindex, nofollow')
   const ps5Pagina = PS5_PAD.test(request.nextUrl.pathname)
   const flesPagina = FLES_PAD.test(request.nextUrl.pathname)
 
