@@ -7,6 +7,7 @@ import ReadingProgress from '@/components/blog/ReadingProgress'
 import { metaOmschrijving } from '@/lib/seo'
 import { PosterWatermark } from '@/components/blog/PosterWatermark'
 import DomeinCheckAnimatie from '@/components/blog/DomeinCheckAnimatie'
+import { AUTEURS } from '@/lib/auteurs'
 
 // ── Publicatie-vangrail ─────────────────────────────────────────────────────
 // De auto-publish doet het in twee stappen: eerst het artikel-record, daarna
@@ -114,7 +115,17 @@ export default async function ArticlePage({
     datePublished: article.publishedAt,
     dateModified: article.updatedAt ?? article.publishedAt,
     author: isPersonAuthor
-      ? { '@type': 'Person', name: article.author.name, jobTitle: article.author.role }
+      ? {
+          '@type': 'Person',
+          name: article.author.name,
+          jobTitle: article.author.role,
+          ...(AUTEURS[article.author.name]
+            ? {
+                sameAs: [AUTEURS[article.author.name].profiel],
+                worksFor: { '@type': 'Organization', name: 'Stevin.AI', url: 'https://stevin.ai' },
+              }
+            : {}),
+        }
       : { '@type': 'Organization', name: 'Stevin' },
     publisher: {
       '@type': 'Organization',
