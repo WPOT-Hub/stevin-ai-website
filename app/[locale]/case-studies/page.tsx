@@ -105,7 +105,7 @@ export default async function CaseStudiesPage({ params }: Props) {
                   </h2>
                   <p className="text-[15px] text-muted leading-[1.6]">{cs.subtitle}</p>
                 </div>
-                <div className="flex-shrink-0">
+                <div className="flex-shrink-0 sm:w-[280px]">
                   <p className="text-4xl font-display font-extrabold text-[#3D8EFF]">{cs.metric}</p>
                   <p className="text-sm text-muted">{cs.metricLabel}</p>
                 </div>
