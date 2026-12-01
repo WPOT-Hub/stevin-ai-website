@@ -89,7 +89,7 @@ export const CASE: Case = {
           “Voor onze school heeft Koen een prachtige veilingwebsite gebouwd. De communicatie was geweldig: snel, prettig en duidelijk. Hij dacht proactief met ons mee, kwam met goede ideeën en zorgde voor een website die er niet alleen heel aantrekkelijk uitzag, maar ook ontzettend prettig en gebruiksvriendelijk werkte. We zijn ontzettend blij met het resultaat en de fijne samenwerking. Een absolute aanrader!”
         </p>
         <footer className="mt-4 text-[16px] leading-[1.55] text-[#2A3A54]">
-          Irene D’Achard Van Enschut, leerkracht groep 8.1 van KBS Laurentius, in haar Google-review van 1 december 2026
+          Irene D’Achard Van Enschut, in haar Google-review van 1 december 2026
         </footer>
       </blockquote>
       <figure className="m-0 mt-12">
