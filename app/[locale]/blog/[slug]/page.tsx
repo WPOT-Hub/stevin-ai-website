@@ -10970,21 +10970,57 @@ function ArticleZoektrendsEnergieBody() {
         De plaatstermen blijven klein. &quot;thuisbatterij arnhem&quot; komt op 26 per maand, voor &quot;thuisbatterij wijchen&quot; geeft Google geen cijfer, en &quot;zonnepanelen nijmegen&quot; zakte van 208 naar 92. Een pagina die alleen een plaatsnaam in de titel zet, mist dus het grootste deel van de vraag.
       </p>
 
-      <H2 num="04">Wat we daarmee deden voor Ecomy</H2>
+      <H2 num="04">Moet je als installateur een pagina per plaats maken?</H2>
+
+      <p>
+        <b>Alleen als die pagina iets zegt dat voor die plaats echt anders is, zoals de regelingen van de gemeente. Op een plaatsnaam alleen zoekt bijna niemand: &quot;thuisbatterij nijmegen&quot; komt op 14 zoekopdrachten per maand, tegen 13.658 voor &quot;thuisbatterij&quot; in heel Gelderland.</b>
+      </p>
+
+      <p>
+        Een pagina die per plaats alleen de naam verwisselt, geeft niemand een reden om juist daar te klikken. Een pagina die zegt welke lening of subsidie jouw gemeente heeft, wat je daarvoor moet doen en waar het staat, beantwoordt wel de vraag waar mensen mee zoeken. De grote vraag naar het product haal je met advertenties en met goede pagina&apos;s over het product zelf. De pagina per gemeente beantwoordt de vraag die daarna komt.
+      </p>
+
+      <H2 num="05">Wat we daarmee deden voor Ecomy</H2>
 
       <p>
         <b>Voor Ecomy, een installateur uit Wijchen, bouwden we een nieuwe site met per gemeente in de regio een pagina over wat die gemeente echt regelt voor zonnepanelen, thuisbatterij en laadpaal. De site staat sinds 21 november live, en in de eerste week kwamen de eerste twee aanvragen binnen, een daarvan via de pagina over de thuisbatterij.</b>
       </p>
 
       <p>
-        Het gaat om zes gemeenten: Wijchen, Nijmegen, Heumen, Druten, West Maas en Waal en Overbetuwe. Elke zin over een regeling is nagelezen bij de gemeente zelf, en elke week wordt opnieuw gecontroleerd of de bron nog hetzelfde zegt. Wie zoekt naar subsidie of kosten, krijgt zo een antwoord voor de eigen gemeente in plaats van een algemene tekst.
+        Het gaat om zeven gemeenten: <Ext href="https://ecomy.nl/subsidie/wijchen/">Wijchen</Ext>, <Ext href="https://ecomy.nl/subsidie/nijmegen/">Nijmegen</Ext>, <Ext href="https://ecomy.nl/subsidie/beuningen/">Beuningen</Ext>, <Ext href="https://ecomy.nl/subsidie/heumen/">Heumen</Ext>, <Ext href="https://ecomy.nl/subsidie/druten/">Druten</Ext>, <Ext href="https://ecomy.nl/subsidie/west-maas-en-waal/">West Maas en Waal</Ext> en <Ext href="https://ecomy.nl/subsidie/overbetuwe/">Overbetuwe</Ext>. Elke zin over een regeling is nagelezen bij de gemeente zelf, en elke dag wordt opnieuw gecontroleerd of de bron nog hetzelfde zegt. Wie zoekt naar subsidie of kosten, krijgt zo een antwoord voor de eigen gemeente in plaats van een algemene tekst.
+      </p>
+
+      <p>
+        Daarnaast staat er een eigen pagina voor de <Ext href="https://ecomy.nl/thuisbatterij/">thuisbatterij</Ext>, de <Ext href="https://ecomy.nl/zonnepanelen/">zonnepanelen</Ext> en de <Ext href="https://ecomy.nl/laadpaal/">laadpaal</Ext>. En <Ext href="https://ecomy.nl/check/">de check</Ext>: je vult je postcode en huisnummer in, de check tekent je dak van bovenaf en legt de panelen erop, en laat zien of een thuisbatterij past en welke lening jouw gemeente heeft. Elke aanvraag komt direct binnen op de telefoon van de installateur, met een knop om direct te appen. Hoe dat in een paar weken is neergezet, lees je in <a href="/case-studies/ecomy-energie">de klantcase van Ecomy</a>.
       </p>
 
       <p>
         Het verschil zit niet in de plaatsnaam in de titel, maar in het antwoord op de vraag wat jouw gemeente regelt. Wat er in 2027 verandert voor zonnepanelen, thuisbatterij en laadpaal, met bij elk punt de bron, staat op <Ext href="https://ecomy.nl/wat-verandert-er-in-2027/">de pagina van Ecomy over 2027</Ext>.
       </p>
 
-      <H2 num="05">Wat je hiermee kunt in een andere branche</H2>
+      <H2 num="06">Wat doet Stevin.AI voor installateurs?</H2>
+
+      <p>
+        <b>We zorgen dat je gevonden wordt op wat mensen echt zoeken, dat elke aanvraag meetelt en direct bij jou binnenkomt, en dat je advertenties sturen op aanvragen die een opdracht worden. Altijd in die volgorde: eerst de meting, dan pas meer budget.</b>
+      </p>
+
+      <p>
+        Voor een installateur in zonnepanelen, thuisbatterijen, laadpalen of warmtepompen betekent dat concreet:
+      </p>
+
+      <ol>
+        <li>Een site met pagina&apos;s over de producten waar mensen naar zoeken, en per gemeente de regelingen die daar gelden, nagelezen bij de bron.</li>
+        <li>Een meting die elke aanvraag telt, zodat je weet welke pagina en welke advertentie hem opleverde.</li>
+        <li>Elke aanvraag direct op je telefoon, zodat je belt terwijl de klant nog aan je denkt. Hoe dat werkt staat op <a href="/leadopvolging">leadopvolging</a>.</li>
+        <li>Google Ads op de termen die groeien, zoals subsidie, kosten en de merken die je voert, en geen budget op plaatsnamen waar bijna niemand op zoekt. Zie <a href="/google-ads-uitbesteden">Google Ads uitbesteden</a>.</li>
+        <li>Je budget op de piekmaanden: voor thuisbatterijen is dat maart, en dit jaar ook oktober.</li>
+      </ol>
+
+      <p>
+        Elke wijziging staat met datum en reden in een logboek dat je zelf kunt inzien, en de accounts staan op naam van jouw bedrijf. Wat het kost, staat op <a href="/tarieven">tarieven</a>. Wil je weten wat er in jouw regio en jouw vak gezocht wordt? <a href="/contact">Vraag het ons</a>, dan zetten we de cijfers voor je op een rij.
+      </p>
+
+      <H2 num="07">Wat je hiermee kunt in een andere branche</H2>
 
       <p>
         <b>Zoektermen met prijs en kosten erin zakken in bijna elke branche harder dan de branche zelf. Gerichte producttermen met een eigenschap groeien. Schrijf dus over het product dat iemand zoekt, met de eigenschap erbij, en niet alleen over je prijs.</b>
@@ -10998,7 +11034,7 @@ function ArticleZoektrendsEnergieBody() {
         Kijk daarnaast naar je piekmaand. Die verschilt sterk per branche: maart voor thuisbatterijen, dakdekkers en tuin, juni voor airco en warmtepompen en voor kozijnen, oktober voor meubels en vloeren, januari voor keukens en badkamers. Lees je aanvragen in die maanden ook op de datum waarop ze binnenkwamen, niet alleen op de datum van de klik.
       </p>
 
-      <H2 num="06">Hoe we dit gemeten hebben</H2>
+      <H2 num="08">Hoe we dit gemeten hebben</H2>
 
       <p>
         <b>De richting van een branche komt uit Google Trends, de verschuivingen tussen termen en de piekmaanden uit Google Keyword Planner. Beide gaan over Nederland, Nederlandstalig, en zijn opgehaald op 1 december 2026.</b>
@@ -11014,7 +11050,15 @@ function ArticleZoektrendsEnergieBody() {
         items={[
           {
             pct: '01',
-            text: <>Alleen energie groeit duidelijk, en daarbinnen vooral de thuisbatterij. Mensen zoeken het product en de regels, niet de installateur om de hoek. Een pagina die per gemeente zegt wat er geregeld is, sluit beter aan dan een plaatsnaam in de titel.</>,
+            text: <>Alleen energie groeit duidelijk, en daarbinnen vooral de thuisbatterij. Mensen zoeken het product en de regels, niet de installateur om de hoek.</>,
+          },
+          {
+            pct: '02',
+            text: <>Een pagina per plaats werkt alleen als hij iets zegt dat voor die plaats anders is, zoals de regelingen van de gemeente. Een plaatsnaam in de titel alleen levert weinig op.</>,
+          },
+          {
+            pct: '03',
+            text: <>Zet subsidie en kosten voorop, meet elke aanvraag, en zorg dat hij direct bij je binnenkomt. Pas daarna loont meer budget.</>,
           },
         ]}
       />
