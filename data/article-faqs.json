@@ -210,5 +210,23 @@
       "question": "Wat kost Google Ads uitbesteden bij Stevin.AI?",
       "answer": "Vanaf €1.399 per maand, excl. btw, bij jaarbetaling, en €1.499 als je per maand betaalt. Google Ads valt daaronder, samen met je andere kanalen. Je advertentiebudget betaal je zelf aan Google, zonder marge, en het account staat op naam van jouw bedrijf."
     }
+  ],
+  "zoektrends-2026-energie-groeit": [
+    {
+      "question": "Welke branches groeiden in 2026 in Google?",
+      "answer": "Energie is de enige branche waar beide bronnen een duidelijke groei laten zien. De thuisbatterij en de warmtepomp stijgen in Google Trends en in Keyword Planner: thuisbatterij +120 procent, airco +67 procent en warmtepomp +24 procent in Google Trends, dit jaar tegen vorig jaar. Wonen, dus keukens, badkamers, vloeren, tuin en kozijnen, staat in Google Trends ongeveer gelijk aan vorig jaar."
+    },
+    {
+      "question": "Wat zoeken mensen als ze een thuisbatterij zoeken?",
+      "answer": "Ze zoeken het product en de regels, niet de installateur om de hoek. \"thuisbatterij\" wordt landelijk 101.750 keer per maand gezocht. \"subsidie thuisbatterij\" ging van 1.867 naar 6.467 zoekopdrachten per maand en \"thuisbatterij kosten\" van 1.090 naar 3.308 (Google Keyword Planner, november 2025 tot en met oktober 2026 tegen het jaar daarvoor)."
+    },
+    {
+      "question": "Hoe vaak wordt er in Gelderland naar een thuisbatterij gezocht?",
+      "answer": "In Gelderland zoeken mensen 13.658 keer per maand naar een thuisbatterij, twee keer zoveel als een jaar eerder (6.858). Op \"thuisbatterij nijmegen\" zijn dat er 14 per maand. Het volume zit op het product en de regels, niet op de plaatsnaam."
+    },
+    {
+      "question": "Hoe zijn deze zoekcijfers gemeten?",
+      "answer": "De richting van een branche komt uit Google Trends, de verschuivingen tussen termen en de piekmaanden uit Google Keyword Planner. Beide gaan over Nederland, Nederlandstalig, en zijn opgehaald op 1 december 2026. Dit jaar is november 2025 tot en met oktober 2026, vorig jaar de twaalf maanden daarvoor."
+    }
   ]
 }
