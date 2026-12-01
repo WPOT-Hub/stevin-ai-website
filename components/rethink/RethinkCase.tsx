@@ -20,6 +20,8 @@ export type Case = {
   cijfers: { getal: string; uitleg: string }[]
   bron: string
   knop: string
+  /** Blok boven het label in de kop, bijvoorbeeld het logo van de klant (W-946). */
+  boven?: ReactNode
   /** Beeld direct onder de kop (W-860). */
   beeld?: ReactNode
   /** Beeld in de band 'wat we deden'. */
@@ -58,7 +60,9 @@ export default function RethinkCase({ c, advertentie }: { c: Case; advertentie?:
               </p>
               <p className={`m-0 mt-3 ${tekst}`}>{advertentie.brug}</p>
             </div>
-          ) : undefined
+          ) : (
+            c.boven
+          )
         }
       />
 

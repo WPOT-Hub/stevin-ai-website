@@ -1,4 +1,5 @@
 import { PrivacyRij, Tellers, Tijdlijn, WieZietWat } from '@/components/rethink/CaseVisuals'
+import Image from 'next/image'
 import type { Case } from '@/components/rethink/RethinkCase'
 
 // W-946. Case van de lustrumveiling van KBS Laurentius (1 dec 2026, Koen: "case
@@ -23,6 +24,22 @@ export const CASE: Case = {
   accent: 'Zonder dat ouders gevolgd werden.',
   knop: 'case_laurentius_kop',
   lede: 'Voor het lustrum van KBS Laurentius bouwden we een online veiling voor het schoolreisje. Ouders boden met hun eigen naam en mailadres, dus de privacy moest kloppen voordat het eerste bod viel. Op 30 november sloot de veiling om 19:00. Alle 129 kavels hadden een bod.',
+  boven: (
+    <div className="mb-10 inline-flex max-w-full flex-wrap items-center gap-x-8 gap-y-4 rounded-2xl border border-border bg-white px-6 py-5 shadow-[0_8px_30px_rgba(10,22,40,0.08)]">
+      <Image
+        src="/images/cases/kbs-laurentius-logo.png"
+        alt="Logo van KBS Laurentius, met de tekst Met zin naar school"
+        width={900}
+        height={386}
+        className="h-auto w-[170px] sm:w-[210px]"
+        priority
+      />
+      <div className="border-l-4 border-[#38B048] pl-5">
+        <p className="m-0 font-display text-[13px] font-bold uppercase tracking-[0.1em] text-[#024773]">Lustrumveiling voor het schoolreisje</p>
+        <p className="m-0 mt-1 text-[15px] text-[#2A3A54]">13 tot 30 november 2026, gebouwd door Stevin.AI</p>
+      </div>
+    </div>
+  ),
   beeld: <WieZietWat voorbeeld="Voorbeeld met verzonnen gegevens: zo ziet een bod er voor een andere ouder uit, en zo voor de commissie." />,
   probleemKop: 'Waar de school mee zat.',
   problemen: [
@@ -106,6 +123,19 @@ export const CASE: Case = {
           ]}
         />
       </div>
+      <figure className="m-0 mt-12 flex flex-col gap-6 sm:flex-row sm:items-center">
+        <Image
+          src="/images/cases/kbs-laurentius-albert-heijn.jpg"
+          alt="Het team van Albert Heijn Valkeniersplein voor de winkel"
+          width={387}
+          height={516}
+          className="h-auto w-full max-w-[240px] rounded-2xl object-cover shadow-[0_8px_30px_rgba(10,22,40,0.08)]"
+        />
+        <figcaption className="max-w-[460px] text-[16px] leading-[1.55] text-[#2A3A54]">
+          <strong className="block font-display text-[18px] text-primary">Ook de buurt deed mee.</strong>
+          Albert Heijn Valkeniersplein is een trouwe sponsor van de school dit schooljaar. Het team stond op de foto die de school op de veilingsite zette.
+        </figcaption>
+      </figure>
     </div>
   ),
   cijfers: [
