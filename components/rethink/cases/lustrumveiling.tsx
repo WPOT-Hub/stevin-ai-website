@@ -1,4 +1,4 @@
-import { Tellers } from '@/components/rethink/CaseVisuals'
+import { PrivacyRij, Tellers, Tijdlijn, WieZietWat } from '@/components/rethink/CaseVisuals'
 import type { Case } from '@/components/rethink/RethinkCase'
 
 // W-946. Case van de lustrumveiling van KBS Laurentius (1 dec 2026, Koen: "case
@@ -23,6 +23,7 @@ export const CASE: Case = {
   accent: 'Zonder dat ouders gevolgd werden.',
   knop: 'case_laurentius_kop',
   lede: 'Voor het lustrum van KBS Laurentius bouwden we een online veiling voor het schoolreisje. Ouders boden met hun eigen naam en mailadres, dus de privacy moest kloppen voordat het eerste bod viel. Op 30 november sloot de veiling om 19:00. Alle 129 kavels hadden een bod.',
+  beeld: <WieZietWat voorbeeld="Voorbeeld met verzonnen gegevens: zo ziet een bod er voor een andere ouder uit, en zo voor de commissie." />,
   probleemKop: 'Waar de school mee zat.',
   problemen: [
     {
@@ -74,15 +75,38 @@ export const CASE: Case = {
       d: 'De school is verantwoordelijk voor de gegevens. Wij verwerken ze in opdracht van de school, in een database in Frankfurt. De veiligheidskopie staat versleuteld op een computer van ons in Nederland. Na de overdracht aan de winnaars, uiterlijk eind december 2026, wissen we alles, ook die kopie.',
     },
   ],
-  uitkomstKop: 'Wat het opleverde.',
-  uitkomstBeeld: (
-    <Tellers
+  aanpakBeeld: (
+    <PrivacyRij
       items={[
-        { getal: '129 van 129', label: 'kavels kregen een bod' },
-        { getal: '500', label: 'geldige biedingen in zeventien dagen' },
-        { getal: '77', label: 'winnaars, die de school zelf mailt over ophalen en betalen' },
+        { icoon: 'slot', getal: 'Inlog', label: 'voor elke pagina en elke foto' },
+        { icoon: 'oog', getal: '0', label: 'trackers en heatmaps' },
+        { icoon: 'koekje', getal: '1', label: 'cookie, alleen voor de inlog' },
+        { icoon: 'database', getal: 'Dicht', label: 'voor de openbare sleutel, alleen de server erbij' },
+        { icoon: 'klok', getal: 'Eind dec', label: 'alle gegevens gewist, ook de kopie' },
       ]}
     />
+  ),
+  uitkomstKop: 'Wat het opleverde.',
+  uitkomstBeeld: (
+    <div>
+      <Tellers
+        items={[
+          { getal: '129 van 129', label: 'kavels kregen een bod' },
+          { getal: '500', label: 'geldige biedingen in zeventien dagen' },
+          { getal: '77', label: 'winnaars, die de school zelf mailt over ophalen en betalen' },
+        ]}
+      />
+      <div className="mt-12">
+        <Tijdlijn
+          stappen={[
+            { datum: '13 november', t: 'Open', d: 'Ouders komen binnen met de veilingcode, om 15:00.' },
+            { datum: '30 november', t: 'Dicht', d: 'Om 19:00 precies op de klok van de site. Laatste bod om 18:59:59.' },
+            { datum: '1 tot 9 december', t: 'Betalen en ophalen', d: 'Op school. De school mailt de winnaars zelf.' },
+            { datum: 'Eind december', t: 'Alles gewist', d: 'Database, foto’s en de veiligheidskopie.' },
+          ]}
+        />
+      </div>
+    </div>
   ),
   cijfers: [
     {
