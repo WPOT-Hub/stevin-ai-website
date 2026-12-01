@@ -225,6 +225,14 @@
       "answer": "In Gelderland zoeken mensen 13.658 keer per maand naar een thuisbatterij, twee keer zoveel als een jaar eerder (6.858). Op \"thuisbatterij nijmegen\" zijn dat er 14 per maand. Het volume zit op het product en de regels, niet op de plaatsnaam."
     },
     {
+      "question": "Moet je als installateur een pagina per plaats maken?",
+      "answer": "Alleen als die pagina iets zegt dat voor die plaats echt anders is, zoals de regelingen van de gemeente. Op een plaatsnaam alleen zoekt bijna niemand: \"thuisbatterij nijmegen\" komt op 14 zoekopdrachten per maand, tegen 13.658 voor \"thuisbatterij\" in heel Gelderland."
+    },
+    {
+      "question": "Wat doet Stevin.AI voor installateurs?",
+      "answer": "Stevin.AI zorgt dat je gevonden wordt op wat mensen echt zoeken, dat elke aanvraag meetelt en direct bij jou binnenkomt, en dat je advertenties sturen op aanvragen die een opdracht worden. Altijd in die volgorde: eerst de meting, dan pas meer budget. Voor Ecomy, een installateur uit Wijchen, bouwden we zo een site met per gemeente de regelingen voor zonnepanelen, thuisbatterij en laadpaal."
+    },
+    {
       "question": "Hoe zijn deze zoekcijfers gemeten?",
       "answer": "De richting van een branche komt uit Google Trends, de verschuivingen tussen termen en de piekmaanden uit Google Keyword Planner. Beide gaan over Nederland, Nederlandstalig, en zijn opgehaald op 1 december 2026. Dit jaar is november 2025 tot en met oktober 2026, vorig jaar de twaalf maanden daarvoor."
     }

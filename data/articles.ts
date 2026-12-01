@@ -215,9 +215,9 @@ const allArticles: Article[] = [
     category: 'Markt',
     title: "Zoektrends 2026: energie is de enige branche die echt groeit",
     dek:
-      "We legden de zoekcijfers van twaalf branches naast elkaar. Bijna alles staat stil, behalve energie. Wat er verschuift, wat het in Gelderland betekent, en wat we ermee deden voor een installateur uit Wijchen.",
+      "We legden de zoekcijfers van twaalf branches naast elkaar. Bijna alles staat stil, behalve energie. Waarom de thuisbatterij eruit springt, wat dat in Gelderland betekent, en wat we ermee deden voor een installateur uit Wijchen.",
     publishedAt: '2026-12-01',
-    readMinutes: 6,
+    readMinutes: 8,
     author: { name: 'Koen Hoogenboom', role: 'Oprichter Stevin.AI' },
     posterStyle: 'solid',
     posterTag: 'MARKT',

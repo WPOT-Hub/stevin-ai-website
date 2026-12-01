@@ -2,7 +2,7 @@
   "acm-strengere-regels-duurzaamheidsclaims": [
     "bureau-geen-toegang-advertentieaccount",
     "wat-kost-google-ads-uitbesteden",
-    "google-ads-introduceert-ingebouwd-lead-management-dashboard"
+    "wat-is-marketing-intelligence"
   ],
   "ai-tool-werkt-echt-holdout-bureau": [
     "chatgpt-wordt-advertentieplatform",
@@ -42,7 +42,7 @@
   "crm-koppelen-aan-je-website": [
     "leadformulier-dat-echte-aanvragen-oplevert",
     "wat-is-first-party-data",
-    "bureau-geen-toegang-advertentieaccount"
+    "wat-is-marketing-intelligence"
   ],
   "derde-php-lek-controleer-je-website": [
     "wordpress-in-2026-voorbij-of-veiliger",
@@ -66,13 +66,13 @@
   ],
   "google-bedrijfsprofiel-minder-vertoningen-europa": [
     "google-shopping-verwijderd-uit-europa",
-    "wat-kost-google-ads-uitbesteden",
+    "wat-is-marketing-intelligence",
     "chatgpt-wordt-advertentieplatform"
   ],
   "google-shopping-verwijderd-uit-europa": [
     "wat-is-feed-management",
-    "google-ads-kanaalprioriteit-display-search-partners",
-    "chatgpt-wordt-advertentieplatform"
+    "zoektrends-2026-energie-groeit",
+    "google-ads-kanaalprioriteit-display-search-partners"
   ],
   "je-klantgegevens-staan-op-meer-plekken-dan-je-denkt": [
     "wat-is-first-party-data",
@@ -117,12 +117,12 @@
   "wat-is-feed-management": [
     "google-shopping-verwijderd-uit-europa",
     "wat-is-first-party-data",
-    "google-ads-kanaalprioriteit-display-search-partners"
+    "zoektrends-2026-energie-groeit"
   ],
   "wat-is-first-party-data": [
     "wat-is-marketing-intelligence",
     "google-ads-conversies-meten",
-    "wat-is-feed-management"
+    "zoektrends-2026-energie-groeit"
   ],
   "wat-is-marketing-intelligence": [
     "wat-is-first-party-data",
@@ -132,7 +132,7 @@
   "wat-kost-google-ads-uitbesteden": [
     "bureau-geen-toegang-advertentieaccount",
     "google-ads-conversies-meten",
-    "chatgpt-wordt-advertentieplatform"
+    "zoektrends-2026-energie-groeit"
   ],
   "wie-is-eigenaar-van-je-advertentiedata": [
     "wie-is-eigenaar-van-je-domeinnaam",
@@ -152,11 +152,11 @@
   "zichtbaar-in-ai-antwoorden-aeo-geo": [
     "chatgpt-wordt-advertentieplatform",
     "ai-tool-werkt-echt-holdout-bureau",
-    "google-shopping-verwijderd-uit-europa"
+    "zoektrends-2026-energie-groeit"
   ],
   "zoektrends-2026-energie-groeit": [
     "wat-kost-google-ads-uitbesteden",
-    "google-ads-conversies-meten",
-    "leadformulier-dat-echte-aanvragen-oplevert"
+    "google-shopping-verwijderd-uit-europa",
+    "wat-is-first-party-data"
   ]
 }
