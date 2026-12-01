@@ -88,9 +88,9 @@ export const CASE: Case = {
         <Image
           src="/images/cases/kbs-laurentius-veilingsite.png"
           alt="De veilingsite van KBS Laurentius na sluiting: bovenaan de som van de hoogste biedingen, daaronder de categorieën en de eerste kavels"
-          width={1115}
-          height={750}
-          className="h-auto w-full rounded-2xl border border-[#d6dde8]"
+          width={1204}
+          height={992}
+          className="h-auto w-full max-w-[720px] rounded-2xl border border-[#d6dde8]"
         />
         <figcaption className="mt-4 max-w-[560px] text-[16px] leading-[1.55] text-[#2A3A54]">
           De veilingsite op 1 december, na sluiting. Alleen kavels en bedragen, geen namen van ouders.
