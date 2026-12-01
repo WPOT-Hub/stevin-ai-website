@@ -32,6 +32,10 @@
 //   mbe-ecomy/logo/ecomy-logobundel/logo/ecomy-logo-donkergroen.png), lege
 //   rand eraf en verkleind naar 160 hoog. Met negen logo's klopt de
 //   rijindeling hieronder weer: telefoon 2, 3, 2, 2, tablet 5 en 4.
+// 1 dec 2026: KBS Laurentius (Breda) erbij, op Koens verzoek, alleen het
+// logo. kbs-laurentius.webp stond al op de Breda-pagina (officieel logo van
+// de school, transparant, groen); hier grijs zoals de rest. Tien logo's:
+// telefoon 2, 3, 3, tablet 5 en 5, desktop een regel zolang die past.
 
 type Klant = { src: string; naam: string; h: number; o: number }
 
@@ -51,6 +55,7 @@ const KLANTEN: Klant[] = [
   { src: '/logos/klanten/rigo-bouw.webp', naam: 'Rigo Bouw', h: 42, o: 0.7 },
   { src: '/logos/klanten/sterker-witgoed.webp', naam: 'Sterker Witgoed', h: 44, o: 0.65 },
   { src: '/logos/klanten/ecomy.webp', naam: 'Ecomy Energie', h: 25, o: 0.6 },
+  { src: '/logos/klanten/kbs-laurentius.webp', naam: 'KBS Laurentius', h: 42, o: 0.95 },
 ]
 
 const COPY = {
@@ -78,7 +83,7 @@ export default function KlantLogos({ locale }: { locale: string }) {
             (samen ca. 790px logo plus 8 keer 40px ruimte). Daarom nu op een
             telefoon 2, 3, 2, 2, van tablet tot 1280 5 en 4, en vanaf xl een
             regel. Breekpunt tussen is hier niet meer nodig. */}
-        <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-6 sm:gap-x-12 sm:gap-y-8 xl:gap-x-10">
+        <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-6 sm:gap-x-12 sm:gap-y-8 xl:gap-x-7">
           {KLANTEN.map((k, i) => [
             // eslint-disable-next-line @next/next/no-img-element
             <img
