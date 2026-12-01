@@ -621,7 +621,13 @@ a:hover { color: var(--link-hover); text-decoration: underline; text-underline-o
     .dk-stage{min-height:330px}
     .acts{flex-wrap:wrap;gap:10px}
     .dk-rail{flex-wrap:wrap;gap:6px}
-    .dk-rail .r{padding:4px 9px;font-size:11px}}
+    .dk-rail .r{padding:4px 9px;font-size:11px}
+    /* W-949: op een smal scherm hangt de toelichting aan de prijsregel in plaats van aan het i-tje, en staat het logoblok in de voettekst op een eigen rij; anders wordt de pagina breder dan het scherm */
+    .pcard .pp{position:relative}
+    .info-i{position:static}
+    .info-pop{left:0;right:0;width:auto;max-width:none;transform:none}
+    .info-pop::after{display:none}
+    .foot-top>div:first-child{grid-column:1/-1}}
   @media(prefers-reduced-motion:reduce){.rv{transition:none;opacity:1;transform:none}}
 </style>
 </head>
