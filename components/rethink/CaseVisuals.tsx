@@ -1,4 +1,3 @@
-import { Clock, Cookie, Database, Eye, EyeOff, Lock } from 'lucide-react'
 import Image from 'next/image'
 
 // Beeldbouwstenen voor de klantcases (W-860). Alleen echte beelden en cijfers
@@ -163,60 +162,5 @@ export function Insluiting({ src, titel, hoogte = 760, bijschrift }: { src: stri
         </a>
       </figcaption>
     </figure>
-  )
-}
-
-/**
- * Wie ziet wat bij een bod (W-946). Twee kaarten naast elkaar: wat een andere ouder
- * ziet en wat alleen de commissie ziet. Het voorbeeld is verzonnen en zo gelabeld.
- */
-export function WieZietWat({ voorbeeld }: { voorbeeld: string }) {
-  const kaart = 'rounded-2xl border border-border bg-[#F7F8FA] p-6 sm:p-8'
-  const regel = 'flex items-center justify-between gap-4 border-t border-border py-3 text-[15px] text-[#2A3A54]'
-  return (
-    <figure className="m-0">
-      <div className="grid gap-4 sm:grid-cols-2">
-        <div className={kaart}>
-          <div className="flex items-center gap-3 font-display text-[13px] font-bold uppercase tracking-[0.1em] text-accent">
-            <Eye className="h-5 w-5" aria-hidden="true" /> Andere ouders zien
-          </div>
-          <div className="mt-5">
-            <div className={regel}><span>Naam</span><strong className="text-primary">Anna B.</strong></div>
-            <div className={regel}><span>Bedrag</span><strong className="text-primary">€ 45</strong></div>
-            <div className={regel}><span>Tijdstip</span><strong className="text-primary">zondag 18:42</strong></div>
-          </div>
-        </div>
-        <div className="rounded-2xl bg-primary p-6 text-white sm:p-8">
-          <div className="flex items-center gap-3 font-display text-[13px] font-bold uppercase tracking-[0.1em] text-white/80">
-            <Lock className="h-5 w-5" aria-hidden="true" /> Alleen de commissie ziet
-          </div>
-          <div className="mt-5">
-            <div className="flex items-center justify-between gap-4 border-t border-white/15 py-3 text-[15px] text-white/75"><span>Volledige naam</span><strong className="text-white">Anna Bakker</strong></div>
-            <div className="flex items-center justify-between gap-4 border-t border-white/15 py-3 text-[15px] text-white/75"><span>Mailadres</span><strong className="text-white">anna@voorbeeld.nl</strong></div>
-            <div className="flex items-center justify-between gap-4 border-t border-white/15 py-3 text-[15px] text-white/75"><span>Telefoonnummer</span><strong className="text-white/60">wordt niet gevraagd</strong></div>
-          </div>
-        </div>
-      </div>
-      <figcaption className="mt-4 text-[14px] text-[#5B6B85]">{voorbeeld}</figcaption>
-    </figure>
-  )
-}
-
-/** Een rij van korte privacyfeiten met een icoon, voor op een donkere achtergrond (W-946). */
-export function PrivacyRij({ items }: { items: { icoon: 'slot' | 'oog' | 'koekje' | 'database' | 'klok'; getal: string; label: string }[] }) {
-  const iconen = { slot: Lock, oog: EyeOff, koekje: Cookie, database: Database, klok: Clock }
-  return (
-    <ul className="m-0 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-5">
-      {items.map((x) => {
-        const Icoon = iconen[x.icoon]
-        return (
-          <li key={x.label} className="rounded-xl border border-white/15 bg-white/5 px-5 py-6">
-            <Icoon className="h-6 w-6 text-accent" aria-hidden="true" />
-            <div className="mt-4 font-display text-[28px] font-extrabold leading-none text-white" style={{ letterSpacing: '-0.02em' }}>{x.getal}</div>
-            <div className="mt-2 text-[14px] leading-[1.45] text-white/75">{x.label}</div>
-          </li>
-        )
-      })}
-    </ul>
   )
 }
