@@ -372,8 +372,12 @@ export default async function ArticlePage({
           {article.format === 'editorial' && article.slug === 'wat-kost-google-ads-uitbesteden' && (
             <ArticleKostenUitbestedenBody />
           )}
+          {article.format === 'editorial' && article.slug === 'zoektrends-2026-energie-groeit' && (
+            <ArticleZoektrendsEnergieBody />
+          )}
           {article.format === 'editorial' &&
             article.slug !== 'wat-kost-google-ads-uitbesteden' &&
+            article.slug !== 'zoektrends-2026-energie-groeit' &&
             article.slug !== 'wat-is-marketing-intelligence' &&
             article.slug !== 'wat-is-first-party-data' &&
             article.slug !== 'crm-koppelen-aan-je-website' &&
@@ -10874,6 +10878,143 @@ function ArticleMarketingIntelligenceBody() {
           {
             pct: '01',
             text: <>Zoek het besluit dat je nu op gevoel neemt, en bepaal welke cijfers dat besluit zouden veranderen. Daar begint marketing intelligence, nog voor je een tool kiest.</>,
+          },
+        ]}
+      />
+
+      <EndRule />
+    </>
+  )
+}
+
+// W-940 (1 dec 2026): datastuk bij de zoekjaaroverzichten 2026 (Stevin-Hub
+// docs/kennis/zoekjaaroverzichten-2026/) met de Ecomy-case, op Koens vraag
+// "pak de Ecomy case uit" en "zet live" (website, niet alleen LinkedIn). Elk
+// getal staat in die overzichten of in het Ecomy-dossier (ZOEKCIJFERS_2026.md):
+// Google Trends en Keyword Planner, opgehaald 1 dec 2026. Elk blok begint met
+// een antwoord dat op zichzelf staat (ook in data/article-faqs.json, dus samen
+// wijzigen). Ecomy bij naam op Koens go; geen namen van mensen.
+function ArticleZoektrendsEnergieBody() {
+  return (
+    <>
+      <p className="lead-para">
+        Waar zocht Nederland in 2026 meer naar dan een jaar eerder? We legden de zoekcijfers van twaalf branches naast elkaar, van keukens en badkamers tot witgoed en tuin. Bijna alles beweegt nauwelijks. Energie wel: in Google Trends ligt de interesse in de thuisbatterij 120 procent hoger dan vorig jaar, in airco 67 procent en in de warmtepomp 24 procent. Dit stuk zet de cijfers op een rij, laat zien wat ze in Gelderland betekenen, en wat we ermee deden voor Ecomy, een installateur uit Wijchen.
+      </p>
+
+      <H2 num="01">Welke branches groeiden in 2026?</H2>
+
+      <p>
+        <b>Energie is de enige branche waar beide bronnen een duidelijke groei laten zien. De thuisbatterij en de warmtepomp stijgen in Google Trends en in Keyword Planner. Wonen, dus keukens, badkamers, vloeren, tuin en kozijnen, staat in Google Trends ongeveer gelijk aan vorig jaar.</b>
+      </p>
+
+      <p>
+        Per branche zie je hieronder de hoofdterm in Google Trends, dit jaar tegen vorig jaar en de laatste drie maanden tegen dezelfde maanden in 2025, plus het totaal van alle zoektermen van die branche in Keyword Planner.
+      </p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Branche</th>
+            <th>Term in Google Trends</th>
+            <th>Dit jaar</th>
+            <th>Aug t/m okt</th>
+            <th>Keyword Planner, hele branche</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Thuisbatterijen</td><td>thuisbatterij</td><td>+120%</td><td>+183%</td><td>+18%</td></tr>
+          <tr><td>Warmtepompen en airco</td><td>airco</td><td>+67%</td><td>+44%</td><td>+39%</td></tr>
+          <tr><td></td><td>warmtepomp</td><td>+24%</td><td>+55%</td><td></td></tr>
+          <tr><td>Zonnepanelen</td><td>zonnepanelen</td><td>+7%</td><td>+31%</td><td>-22%</td></tr>
+          <tr><td>Meubels</td><td>bank kopen</td><td>+25%</td><td>+13%</td><td>-8%</td></tr>
+          <tr><td>Kozijnen en zonwering</td><td>kozijnen</td><td>+3%</td><td>-1%</td><td>-17%</td></tr>
+          <tr><td>Tuin</td><td>hovenier</td><td>+2%</td><td>-2%</td><td>-16%</td></tr>
+          <tr><td>E-bikes en fietsen</td><td>elektrische fiets</td><td>+2%</td><td>-2%</td><td>-7%</td></tr>
+          <tr><td>Keukens</td><td>keuken</td><td>+1%</td><td>-8%</td><td>-15%</td></tr>
+          <tr><td>Badkamers</td><td>badkamer</td><td>-1%</td><td>-3%</td><td>-15%</td></tr>
+          <tr><td>Dakdekkers</td><td>dakdekker</td><td>-2%</td><td>-11%</td><td>-23%</td></tr>
+          <tr><td>Vloeren</td><td>laminaat</td><td>-4%</td><td>-13%</td><td>-11%</td></tr>
+          <tr><td>Witgoed</td><td>witgoed</td><td>-10%</td><td>-12%</td><td>-9%</td></tr>
+        </tbody>
+      </table>
+
+      <p>
+        Twee rijen vragen uitleg. Zonnepanelen staat in Keyword Planner lager, maar in Google Trends hoger, en in de laatste drie maanden zelfs 31 procent hoger. Meubels lijkt te groeien op &quot;bank kopen&quot;, maar Keyword Planner geeft voor de hele branche 8 procent minder. Bij die twee wijzen de bronnen dus niet dezelfde kant op. Bij de thuisbatterij en de warmtepomp wel.
+      </p>
+
+      <H2 num="02">Wat zoeken mensen als ze een thuisbatterij zoeken?</H2>
+
+      <p>
+        <b>Ze zoeken het product en de regels, niet de installateur om de hoek. &quot;thuisbatterij&quot; wordt landelijk 101.750 keer per maand gezocht. &quot;subsidie thuisbatterij&quot; ging van 1.867 naar 6.467 zoekopdrachten per maand en &quot;thuisbatterij kosten&quot; van 1.090 naar 3.308.</b>
+      </p>
+
+      <p>
+        Wie zoekt, wil dus eerst weten wat het kost en of er subsidie is. Ook de kleinere maten groeien: &quot;thuisbatterij 5 kwh&quot; verdubbelde van 1.160 naar 2.317 per maand. Zoeken op de salderingsregeling halveerde bijna, van 18.783 naar 9.883 per maand. Die regeling voor zonnepanelen stopt op 1 januari 2027, en dat valt samen met de verschuiving naar de batterij.
+      </p>
+
+      <p>
+        Bij airco zie je iets anders. Daar zoeken mensen vooral om te kopen, vaak bij een winkel: &quot;mobiele airco kopen&quot; ging van 2.862 naar 21.637 per maand. In juni zocht Nederland 205 procent vaker naar warmtepompen, airco en cv dan een jaar eerder.
+      </p>
+
+      <H2 num="03">Wat betekent dat in Gelderland?</H2>
+
+      <p>
+        <b>In Gelderland zoeken mensen nu 13.658 keer per maand naar een thuisbatterij, twee keer zoveel als een jaar eerder (6.858). Op &quot;thuisbatterij nijmegen&quot; zijn dat er 14 per maand. Het volume zit op het product en de regels, niet op de plaatsnaam.</b>
+      </p>
+
+      <p>
+        Google Trends voor Gelderland laat hetzelfde zien: thuisbatterij 122 procent hoger dan vorig jaar, en 192 procent in augustus tot en met oktober. Oktober 2026 was in Gelderland de drukste maand in twee jaar. &quot;subsidie thuisbatterij&quot; ging in de provincie van 238 naar 865 zoekopdrachten per maand, &quot;thuisbatterij kosten&quot; van 151 naar 420.
+      </p>
+
+      <p>
+        De plaatstermen blijven klein. &quot;thuisbatterij arnhem&quot; komt op 26 per maand, voor &quot;thuisbatterij wijchen&quot; geeft Google geen cijfer, en &quot;zonnepanelen nijmegen&quot; zakte van 208 naar 92. Een pagina die alleen een plaatsnaam in de titel zet, mist dus het grootste deel van de vraag.
+      </p>
+
+      <H2 num="04">Wat we daarmee deden voor Ecomy</H2>
+
+      <p>
+        <b>Voor Ecomy, een installateur uit Wijchen, bouwden we een nieuwe site met per gemeente in de regio een pagina over wat die gemeente echt regelt voor zonnepanelen, thuisbatterij en laadpaal. De site staat sinds 21 november live, en in de eerste week kwamen de eerste twee aanvragen binnen, een daarvan via de pagina over de thuisbatterij.</b>
+      </p>
+
+      <p>
+        Het gaat om zes gemeenten: Wijchen, Nijmegen, Heumen, Druten, West Maas en Waal en Overbetuwe. Elke zin over een regeling is nagelezen bij de gemeente zelf, en elke week wordt opnieuw gecontroleerd of de bron nog hetzelfde zegt. Wie zoekt naar subsidie of kosten, krijgt zo een antwoord voor de eigen gemeente in plaats van een algemene tekst.
+      </p>
+
+      <p>
+        Het verschil zit niet in de plaatsnaam in de titel, maar in het antwoord op de vraag wat jouw gemeente regelt. Wat er in 2027 verandert voor zonnepanelen, thuisbatterij en laadpaal, met bij elk punt de bron, staat op <Ext href="https://ecomy.nl/wat-verandert-er-in-2027/">de pagina van Ecomy over 2027</Ext>.
+      </p>
+
+      <H2 num="05">Wat je hiermee kunt in een andere branche</H2>
+
+      <p>
+        <b>Zoektermen met prijs en kosten erin zakken in bijna elke branche harder dan de branche zelf. Gerichte producttermen met een eigenschap groeien. Schrijf dus over het product dat iemand zoekt, met de eigenschap erbij, en niet alleen over je prijs.</b>
+      </p>
+
+      <p>
+        Een paar voorbeelden uit Keyword Planner: zoektermen met prijs en kosten daalden bij badkamers 38 procent, in de tuin 35 procent, bij vloeren en kozijnen 31 procent, bij dakdekkers 31 procent en bij keukens 25 procent. De thuisbatterij is de uitzondering, daar groeit &quot;thuisbatterij kosten&quot; juist. Ook aanbieding, outlet en tweedehands zakken in witgoed, tuin en fietsen. Termen als &quot;zonder boren&quot;, &quot;met vriezer&quot; en &quot;inclusief montage&quot; groeien.
+      </p>
+
+      <p>
+        Kijk daarnaast naar je piekmaand. Die verschilt sterk per branche: maart voor thuisbatterijen, dakdekkers en tuin, juni voor airco en warmtepompen en voor kozijnen, oktober voor meubels en vloeren, januari voor keukens en badkamers. Lees je aanvragen in die maanden ook op de datum waarop ze binnenkwamen, niet alleen op de datum van de klik.
+      </p>
+
+      <H2 num="06">Hoe we dit gemeten hebben</H2>
+
+      <p>
+        <b>De richting van een branche komt uit Google Trends, de verschuivingen tussen termen en de piekmaanden uit Google Keyword Planner. Beide gaan over Nederland, Nederlandstalig, en zijn opgehaald op 1 december 2026.</b>
+      </p>
+
+      <p>
+        &quot;Dit jaar&quot; is november 2025 tot en met oktober 2026, &quot;vorig jaar&quot; de twaalf maanden daarvoor. In Keyword Planner gaat het per branche om 1.513 tot 5.071 zoektermen. Die bron ligt in bijna elke branche lager dan Trends en heeft in september 2025 een uitschieter, daarom tellen we een daling in Keyword Planner pas als daling wanneer Trends dezelfde kant op wijst. Google rondt de aantallen af; kijk bij kleine termen naar de orde van grootte, niet naar het precieze getal. De cijfers voor Gelderland komen uit dezelfde bronnen, met de provincie als gebied.
+      </p>
+
+      <Takeaways
+        label="DE KERN"
+        title="Wat je hiervan onthoudt"
+        items={[
+          {
+            pct: '01',
+            text: <>Alleen energie groeit duidelijk, en daarbinnen vooral de thuisbatterij. Mensen zoeken het product en de regels, niet de installateur om de hoek. Een pagina die per gemeente zegt wat er geregeld is, sluit beter aan dan een plaatsnaam in de titel.</>,
           },
         ]}
       />

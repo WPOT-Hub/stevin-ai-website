@@ -206,6 +206,23 @@ const allArticles: Article[] = [
     posterTag: 'MARKT',
     posterTopic: "Google Ads uitbesteden: wat het kost.",
   },
+  {
+    // W-940 (1 dec 2026): datastuk bij de zoekjaaroverzichten 2026, met de
+    // Ecomy-case. Cijfers uit Stevin-Hub docs/kennis/zoekjaaroverzichten-2026/.
+    slug: 'zoektrends-2026-energie-groeit',
+    format: 'editorial',
+    edition: '031',
+    category: 'Markt',
+    title: "Zoektrends 2026: energie is de enige branche die echt groeit",
+    dek:
+      "We legden de zoekcijfers van twaalf branches naast elkaar. Bijna alles staat stil, behalve energie. Wat er verschuift, wat het in Gelderland betekent, en wat we ermee deden voor een installateur uit Wijchen.",
+    publishedAt: '2026-12-01',
+    readMinutes: 6,
+    author: { name: 'Koen Hoogenboom', role: 'Oprichter Stevin.AI' },
+    posterStyle: 'solid',
+    posterTag: 'MARKT',
+    posterTopic: "Zoektrends 2026: alleen energie groeit.",
+  },
   /* ─── DISPATCHES ─── */
   {
     slug: 'ai-agents-muse-oppenclaw-instinct',
