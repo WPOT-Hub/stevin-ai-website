@@ -84,16 +84,16 @@ export const CASE: Case = {
           { getal: '77', label: 'winnaars' },
         ]}
       />
-      <figure className="m-0 mt-12 flex flex-col gap-6 sm:flex-row sm:items-center">
+      <figure className="m-0 mt-12">
         <Image
-          src="/images/cases/kbs-laurentius-albert-heijn.jpg"
-          alt="Het team van Albert Heijn Valkeniersplein voor de winkel"
-          width={387}
-          height={516}
-          className="h-auto w-full max-w-[220px] rounded-2xl object-cover"
+          src="/images/cases/kbs-laurentius-veilingsite.png"
+          alt="De veilingsite van KBS Laurentius na sluiting: bovenaan de som van de hoogste biedingen, daaronder de categorieën en de eerste kavels"
+          width={1115}
+          height={750}
+          className="h-auto w-full rounded-2xl border border-[#d6dde8]"
         />
-        <figcaption className="max-w-[460px] text-[16px] leading-[1.55] text-[#2A3A54]">
-          Albert Heijn Valkeniersplein is dit schooljaar een trouwe sponsor van de school.
+        <figcaption className="mt-4 max-w-[560px] text-[16px] leading-[1.55] text-[#2A3A54]">
+          De veilingsite op 1 december, na sluiting. Alleen kavels en bedragen, geen namen van ouders.
         </figcaption>
       </figure>
     </div>
