@@ -101,7 +101,7 @@ const KLANTEN = [
 const VRAGEN = [
   {
     v: 'Zitten jullie echt in Breda?',
-    a: 'Ja. Ons kantoor staat aan de Claudius Prinsenlaan 12 in Breda. We werken voor ondernemers in Breda en de rest van West-Brabant, en ook daarbuiten. Kennismaken kan op kantoor, bij jou of in een videogesprek.',
+    a: 'Ja. Ons kantoor staat aan de Claudius Prinsenlaan 12 in Breda. We werken voor ondernemers in Breda en daarbuiten. Kennismaken kan op kantoor, bij jou of in een videogesprek.',
   },
   {
     v: 'Wat doet een marketingbureau dat ook koppelt en automatiseert?',
