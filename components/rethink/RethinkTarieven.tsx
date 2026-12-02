@@ -1,6 +1,6 @@
 import { Link } from '@/i18n/navigation'
 import NodeWatermerk from './NodeWatermerk'
-import { PaginaKop } from './RethinkBlokken'
+import { Garantie, PaginaKop } from './RethinkBlokken'
 
 // De nieuwe /tarieven (W-535), in de stijl van de homepage. Koen, 11 okt
 // 23:40: "deze pagina als volgende aanpakken", en twee pakketten zoals op de
@@ -54,7 +54,7 @@ const BUDGET = {
   kop: 'Je prijs groeit niet mee met je advertentiebudget.',
   alineas: [
     'Veel bureaus rekenen 10 tot 20 procent van wat je bij Google en Meta uitgeeft. Dan verdient je bureau meer zodra jij meer uitgeeft, en het is ook je bureau dat zegt hoeveel je moet uitgeven.',
-    'Bovendien zegt je budget weinig over hoeveel werk het is. Een campagne van 2.000 euro kan lastiger zijn dan een van 10.000.',
+    'Je budget zegt ook weinig over hoeveel werk het is. Een campagne van 2.000 euro kan lastiger zijn dan een van 10.000.',
     // Geen "vast bedrag": de prijs is vanaf en hangt af van het werk (Koen, 11 okt 23:55).
     'Wij rekenen naar het werk dat er ligt, niet naar je budget. Wat je bij Google en Meta uitgeeft, gaat naar Google en Meta.',
   ],
@@ -222,6 +222,8 @@ export default function RethinkTarieven() {
           </dl>
         </div>
       </section>
+
+      <Garantie />
 
       {/* ── 5. VRAGEN ── */}
       <section className="px-6 pb-24">

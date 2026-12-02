@@ -1,5 +1,5 @@
 import { Link } from '@/i18n/navigation'
-import { DonkerBlok, Kennismaken, LeesVerder, PaginaKop, Punten, Vragen, h2Stijl, tekst } from './RethinkBlokken'
+import { DonkerBlok, Garantie, Kennismaken, LeesVerder, PaginaKop, Punten, Vragen, h2Stijl, tekst } from './RethinkBlokken'
 
 // De nieuwe /leadopvolging (W-535), in de stijl van de homepage. Tekst uit
 // data/seo-landing-pages.ts (slug leadopvolging), ingekort. Titel,
@@ -144,16 +144,7 @@ export default function RethinkLeadopvolging({ kop, accent }: { kop: string; acc
         </div>
       </section>
 
-      <section className="px-6" style={{ paddingTop: 80, paddingBottom: 32 }}>
-        <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
-            Niet tevreden? Dan betaal je niet.
-          </h2>
-          <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
-            Ben je na de eerste maand niet tevreden, dan betaal je die maand niet.
-          </p>
-        </div>
-      </section>
+      <Garantie />
 
       <section className="px-6" style={{ paddingTop: 80, paddingBottom: 32 }}>
         <div className="mx-auto max-w-[1152px]">

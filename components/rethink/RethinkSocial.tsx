@@ -1,4 +1,4 @@
-import { DonkerBlok, Kennismaken, Kosten, LeesVerder, PaginaKop, Punten, Vragen, h2Stijl, tekst } from './RethinkBlokken'
+import { DonkerBlok, Garantie, Kennismaken, Kosten, LeesVerder, PaginaKop, Punten, Vragen, h2Stijl, tekst } from './RethinkBlokken'
 
 // De nieuwe /social-media-uitbesteden (W-535), in de stijl van de homepage.
 // Zoekterm "social media uitbesteden" (docs/zoekintentie/stevin.ai.md in
@@ -121,7 +121,7 @@ export default function RethinkSocial() {
             Het gaat ons om opdrachten, niet om klikken.
           </h2>
           <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
-            We meten tot omzet: van klik naar aanvraag, telefoontje, offerte, opdracht en omzet. Daarom vertellen we Meta welke aanvraag
+            We meten tot omzet: van klik naar aanvraag, telefoontje, offerte, opdracht en omzet. We vertellen Meta welke aanvraag
             een opdracht werd.
           </p>
         </div>
@@ -138,6 +138,8 @@ export default function RethinkSocial() {
           { label: 'Google Ads uitbesteden', href: '/google-ads-uitbesteden', d: 'Hetzelfde werk, voor je zoekadvertenties.' },
         ]}
       />
+
+      <Garantie />
 
       <Kennismaken />
     </main>

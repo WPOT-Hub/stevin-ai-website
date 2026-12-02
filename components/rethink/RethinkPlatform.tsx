@@ -1,5 +1,5 @@
 import { ChevronRight } from 'lucide-react'
-import { DonkerBlok, Kennismaken, PaginaKop, h2Stijl, tekst } from './RethinkBlokken'
+import { DonkerBlok, Garantie, Kennismaken, PaginaKop, Punten, h2Stijl, tekst } from './RethinkBlokken'
 
 // De nieuwe /platform, "Zo werkt Stevin" (W-535), in de stijl van de homepage.
 // Tekst uit de oude pagina (W-042, getoetst aan draaiende code) en de lagen
@@ -63,7 +63,7 @@ export default function RethinkPlatform() {
             ))}
           </ol>
           <div className={`mt-10 max-w-[680px] space-y-5 ${tekst}`}>
-            <p className="m-0">We meten door tot omzet. Daarom vertellen we Google en Meta welke aanvraag een opdracht werd.</p>
+            <p className="m-0">We meten door tot omzet. We vertellen Google en Meta welke aanvraag een opdracht werd.</p>
           </div>
         </div>
       </section>
@@ -83,6 +83,24 @@ export default function RethinkPlatform() {
         </ol>
         <p className="m-0 mt-10 max-w-[620px] text-[18px] leading-[1.6] text-white">We beginnen altijd bij de basis. Pas als die klopt, heeft AI zin.</p>
       </DonkerBlok>
+
+      <section className="px-6" style={{ paddingTop: 104, paddingBottom: 32 }}>
+        <div className="mx-auto max-w-[1152px]">
+          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+            Wat je van ons krijgt
+          </h2>
+          <Punten
+            kolommen={3}
+            items={[
+              { t: 'Eigen ontwikkelteam, versterkt met AI', d: 'Wat we inzetten bouwen we zelf, en AI doet het werk dat zich herhaalt. Zo blijft er tijd over voor wat jouw bedrijf nodig heeft.' },
+              { t: 'Geen gemiste aanvraag, ook buiten kantooruren', d: 'Formulier, telefoon en chat komen samen. Ook als niemand kan opnemen, is er iemand die de vraag aanneemt.' },
+              { t: 'Gestuurd op opdrachten, niet op klikken', d: 'We volgen elke aanvraag tot offerte, opdracht en omzet, en sturen daarop bij.' },
+            ]}
+          />
+        </div>
+      </section>
+
+      <Garantie />
 
       <Kennismaken />
     </main>

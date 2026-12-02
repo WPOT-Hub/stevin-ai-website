@@ -5,6 +5,7 @@ import { Link, usePathname } from '@/i18n/navigation'
 import Logo from './Logo'
 import { ConsentSettingsButton } from './ConsentBanner'
 import TrustBadges from './TrustBadges'
+import GarantieBadge from './GarantieBadge'
 import { TELEFOON } from '@/lib/telefoon'
 
 export default function Footer() {
@@ -223,6 +224,7 @@ export default function Footer() {
             {/* Artikel 3:15d BW: naam, KVK- en btw-nummer horen op een zakelijke
                 site makkelijk, rechtstreeks en permanent vindbaar te zijn. De
                 onderbalk staat op elke pagina, dus daar. */}
+            {locale === 'nl' ? <GarantieBadge size={44} donker className="mr-1" /> : null}
             <p className="text-xs text-slate-500">
               {t('company_details')}
             </p>
