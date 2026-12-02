@@ -116,8 +116,8 @@ const VRAGEN = [
     a: 'Soms. AI is handig voor werk dat vaak terugkomt en waar een fout niet duur is: aanvragen sorteren, spam eruit halen, een eerste antwoord klaarzetten, cijfers naast elkaar leggen. Voor een offerte of een klantgesprek blijf jij nodig. We beginnen bij wat jou tijd kost, niet bij de techniek.',
   },
   {
-    v: 'Waarom zou ik het niet zelf met Claude doen?',
-    a: 'Probeer het gerust. Wij werken er zelf ook elke dag mee. Een campagne opzetten lukt je er vast mee. Het werk zit in wat erna komt: elke week bijsturen, zien welke aanvraag een opdracht wordt en welke niet, en weten wanneer je moet ingrijpen. Daar zit 20+ jaar ervaring in. Heb je daar geen tijd voor, dan doen wij het voor je. En wil je het toch zelf blijven volgen: binnenkort vraag je Stevin rechtstreeks in Claude hoe je campagnes lopen.',
+    v: 'Waarom zou ik het niet zelf met ChatGPT of Claude doen?',
+    a: 'Probeer het gerust. Wij werken elke dag met verschillende AI-modellen, en kiezen per taak het model dat het beste werk levert. Een campagne opzetten lukt je er vast mee. Het werk zit in wat erna komt: elke week bijsturen, zien welke aanvraag een opdracht wordt en welke niet, en weten wanneer je moet ingrijpen. Daar zit 20+ jaar ervaring in. Heb je daar geen tijd voor, dan doen wij het voor je. En wil je het toch zelf blijven volgen: binnenkort vraag je Stevin rechtstreeks in ChatGPT of Claude hoe je campagnes lopen.',
   },
   {
     v: 'Van wie zijn de accounts en de data, en zit ik ergens aan vast?',
