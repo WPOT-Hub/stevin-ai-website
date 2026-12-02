@@ -94,7 +94,7 @@ const KLANTEN = [
   {
     src: '/logos/klanten/kbs-laurentius.webp',
     naam: 'KBS Laurentius',
-    d: 'Basisschool in Breda. Voor het lustrum bouwden we de veilingsite. De opbrengst gaat naar het schoolreisje.',
+    d: 'Basisschool in Breda. Voor het lustrum bouwde Stevin de veilingsite. De opbrengst gaat naar het schoolreisje.',
   },
 ]
 
