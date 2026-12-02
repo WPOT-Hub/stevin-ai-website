@@ -107,6 +107,7 @@ export default function RethinkTarieven() {
       {/* ── 1. ANTWOORD ── Het brein als kop met Verkoop open: omzet per bron
           (Koen, 12 okt 07:48, nodes per pagina). */}
       <PaginaKop
+        brein="verkoop"
         eyebrow="Tarieven"
         kop="Wat kost het uitbesteden van je marketing?"
         knop="tarieven_kop"
