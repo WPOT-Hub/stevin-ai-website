@@ -69,11 +69,11 @@ const MARKT = {
   vragen: [
     {
       v: 'Op wiens naam staan de accounts?',
-      a: 'Bij ons op de jouwe, en de rekening van Google en Meta ook.',
+      a: 'Op jouw naam. Dat geldt ook voor de rekening bij Google en Meta.',
     },
     {
       v: 'Wat neem je mee als je stopt?',
-      a: 'Bij ons je accounts, je data en het dossier met elk besluit en de reden erbij.',
+      a: 'Je accounts, je data en het dossier met elk besluit en de reden erbij. Alles is van jou.',
     },
     {
       v: 'Wanneer wordt het werk beoordeeld?',
