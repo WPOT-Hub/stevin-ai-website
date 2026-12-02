@@ -1,4 +1,5 @@
 import { Link } from '@/i18n/navigation'
+import { KOPPELING_LIVE } from './RethinkIntegraties'
 import KlantLogos from '@/components/KlantLogos'
 import CaseCarousel from './CaseCarousel'
 import VraagChat from './VraagChat'
@@ -141,7 +142,12 @@ export default function RethinkHome() {
                 het geval waarin het bureau bij Meta betaalt is niet de
                 standaardklant. */}
             <p className={`${tekst} m-0 max-w-[620px]`}>
-              Je hoeft niets te vervangen. Een deel koppelen we meteen, de rest richten we voor je in.
+              Je hoeft niets te vervangen. Een deel koppelen we meteen, de rest richten we voor je in.{' '}
+              {KOPPELING_LIVE && (
+                <Link href="/integraties#chatgpt-claude" className="font-semibold text-accent underline underline-offset-4">
+                  Stevin koppel je ook aan ChatGPT of Claude.
+                </Link>
+              )}
             </p>
           </div>
         </div>
