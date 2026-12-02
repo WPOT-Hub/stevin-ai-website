@@ -85,21 +85,20 @@ export default async function GoogleAdGrantsNederlandPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }} />
 
       {/* HERO */}
-      <section className="bg-primary -mt-[72px]" style={{ padding: 'calc(96px + 72px) 24px 96px' }}>
+      <section className="bg-white px-6 pb-16 pt-28 sm:pt-32">
         <div className="mx-auto max-w-[1200px]">
-          <p className="text-[#3D8EFF] text-[13px] font-display font-bold tracking-[0.08em] uppercase mb-8 flex items-center gap-[14px]">
-            <span className="inline-block w-7 h-px bg-[#3D8EFF] opacity-60 flex-shrink-0" aria-hidden="true" />
+          <p className="m-0 mb-5 font-display text-[12px] font-bold uppercase tracking-[0.12em] text-accent">
             GOOGLE AD GRANTS · NEDERLAND
           </p>
 
           <h1
-            className="font-display font-extrabold text-white leading-[1.06] tracking-[-0.03em]"
-            style={{ fontWeight: 700, fontSize: 'clamp(40px, 4.6vw, 64px)', maxWidth: '18ch' }}
+            className="m-0 text-balance font-display font-extrabold text-primary"
+            style={{ fontSize: 'clamp(34px, 4vw, 56px)', letterSpacing: '-0.03em', lineHeight: '1.08', maxWidth: '18ch' }}
           >
-            Google Ad Grants aanvragen voor je <span className="text-[#3D8EFF]">stichting of vereniging</span>
+            Google Ad Grants aanvragen voor je <span className="text-accent">stichting of vereniging</span>
           </h1>
 
-          <p className="text-white/70 leading-[1.55] mt-8" style={{ fontSize: '20px', maxWidth: '640px' }}>
+          <p className="m-0 mt-6 max-w-[640px] text-[18px] leading-[1.6] text-[#2A3A54]">
             Veel non-profits kunnen tot 10.000 USD per maand aan gratis zoekadvertentiebudget aanvragen via Google Ad Grants. Stevin checkt je status, scant je website en zet je aanvraag klaar.
           </p>
 
@@ -112,13 +111,13 @@ export default async function GoogleAdGrantsNederlandPage({ params }: Props) {
             </a>
             <a
               href="#aanvraag"
-              className="inline-flex items-center gap-2 border border-white/20 text-white font-display font-semibold text-[15px] px-7 py-3.5 rounded-lg hover:border-white/40 hover:bg-white/5 transition-colors"
+              className="inline-flex items-center gap-2 border border-border text-primary font-display font-semibold text-[15px] px-7 py-3.5 rounded-lg hover:border-primary/40 hover:bg-primary/5 transition-colors"
             >
               Start de aanvraagcheck
             </a>
           </div>
 
-          <p className="text-white/40 text-sm mt-8">
+          <p className="text-muted text-sm mt-8">
             Voor stichtingen, verenigingen, ANBI&apos;s, SBBI&apos;s, musea en goede doelen.
           </p>
         </div>
@@ -128,7 +127,6 @@ export default async function GoogleAdGrantsNederlandPage({ params }: Props) {
       <section className="bg-surface" style={{ padding: '96px 24px' }}>
         <div className="mx-auto max-w-[900px]">
           <p className="text-accent text-[12px] font-display font-bold tracking-[0.12em] uppercase mb-4 flex items-center gap-[14px]">
-            <span className="inline-block w-6 h-px bg-accent flex-shrink-0" aria-hidden="true" />
             HET PROBLEEM
           </p>
           <h2
@@ -149,7 +147,6 @@ export default async function GoogleAdGrantsNederlandPage({ params }: Props) {
       <section className="bg-white" style={{ padding: '96px 24px' }}>
         <div className="mx-auto max-w-[1200px]">
           <p className="text-accent text-[12px] font-display font-bold tracking-[0.12em] uppercase mb-4 flex items-center gap-[14px]">
-            <span className="inline-block w-6 h-px bg-accent flex-shrink-0" aria-hidden="true" />
             WAT STEVIN DOET
           </p>
           <h2
@@ -181,7 +178,6 @@ export default async function GoogleAdGrantsNederlandPage({ params }: Props) {
       <section id="check" className="bg-surface" style={{ padding: '96px 24px' }}>
         <div className="mx-auto max-w-[900px]">
           <p className="text-accent text-[12px] font-display font-bold tracking-[0.12em] uppercase mb-4 flex items-center gap-[14px]">
-            <span className="inline-block w-6 h-px bg-accent flex-shrink-0" aria-hidden="true" />
             KOMT JOUW ORGANISATIE IN AANMERKING?
           </p>
           <h2
@@ -237,7 +233,6 @@ export default async function GoogleAdGrantsNederlandPage({ params }: Props) {
       <section id="aanvraag" className="bg-white" style={{ padding: '96px 24px' }}>
         <div className="mx-auto max-w-[900px]">
           <p className="text-accent text-[12px] font-display font-bold tracking-[0.12em] uppercase mb-4 flex items-center gap-[14px]">
-            <span className="inline-block w-6 h-px bg-accent flex-shrink-0" aria-hidden="true" />
             VRAAG EEN GRATIS CHECK AAN
           </p>
           <h2
@@ -262,7 +257,6 @@ export default async function GoogleAdGrantsNederlandPage({ params }: Props) {
       <section className="bg-surface" style={{ padding: '96px 24px' }}>
         <div className="mx-auto max-w-[900px]">
           <p className="text-accent text-[12px] font-display font-bold tracking-[0.12em] uppercase mb-4 flex items-center gap-[14px]">
-            <span className="inline-block w-6 h-px bg-accent flex-shrink-0" aria-hidden="true" />
             VEELGESTELDE VRAGEN
           </p>
           <h2
