@@ -723,12 +723,16 @@ section {
 .journal-body thead th { font-weight: 600; border-bottom-width: 2px; }
 .journal-body tbody th { font-weight: 600; }
 
-/* USP-balk (W-962): op mobiel een lopende regel, op brede schermen vier vaste punten. */
-@keyframes usp-loop { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+/* USP-balk (W-962): op mobiel een punt tegelijk, vanaf lg alle vier vast. */
+@keyframes usp-wissel { 0% { opacity: 0; } 4% { opacity: 1; } 22% { opacity: 1; } 26% { opacity: 0; } 100% { opacity: 0; } }
 @media (max-width: 1023px) {
-  .usp-spoor { animation: usp-loop 28s linear infinite; }
+  .usp-punt { opacity: 0; animation: usp-wissel 14s linear infinite; animation-delay: calc(var(--usp-i) * 3.5s); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .usp-spoor { animation: none; }
-  .usp-balk { overflow-x: auto; }
+  .usp-punt { animation: none; }
+  .usp-punt:first-child { opacity: 1; }
 }
+
+/* USP-topbar: header en pagina 32px omlaag zolang de balk er is. */
+body:has(.usp-balk) header.fixed { top: 32px; }
+body:has(.usp-balk) .shell-main { padding-top: 104px; }
