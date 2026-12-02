@@ -181,15 +181,22 @@ export default function RethinkBreda({ advertentie = false }: { advertentie?: bo
               Ik ben Koen. Ik heb Stevin.AI opgericht.
             </h2>
             <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
-              Ik zit twintig jaar in online marketing. Ik werkte onder meer voor Etex, Hyundai, Cirque du Soleil, Goossens
-              Wonen &amp; Slapen, JBL en Leen Bakker. Daar bouwde ik voor grote bedrijven wat ik nu voor ondernemers in Breda
-              bouw. Zij betaalden er tienduizenden euro&apos;s per jaar voor, en dan had je de uren van de consultants en de
-              kosten van de invoering nog niet. AI heeft het bouwen zo veel goedkoper gemaakt dat het nu ook voor een gewone
-              ondernemer kan.
+              Ik kom uit een ondernemersfamilie en heb altijd een fascinatie gehad voor bedrijven, marketing en sales. Ik zit
+              twintig jaar in online marketing. Ik werkte onder meer voor Etex, Hyundai, Cirque du Soleil, Goossens Wonen
+              &amp; Slapen, JBL en Leen Bakker. Daar bouwde ik voor grote bedrijven wat ik nu voor ondernemers in Breda bouw.
+              Zij betaalden er tienduizenden euro&apos;s per jaar voor, in uren, tech-fees en marges. AI heeft het bouwen zo
+              veel goedkoper gemaakt dat het nu ook voor een gewone ondernemer kan.
+            </p>
+            <p className={`m-0 mt-5 max-w-[680px] ${tekst}`}>
+              Ik ging soms met lood in mijn schoenen naar mijn eigen bedrijf, om weer een collega te overtuigen waarom
+              bepaalde kanalen voor een klant niet werkten. De afgelopen jaren vroeg ik me af waar ik echt blij van word. Dat
+              is samen resultaat boeken. Ondernemers helpen met hun groei, en met alles wat daarna komt: de aanvraag, de
+              opvolging, de opdracht, de aftersales.
             </p>
             <p className={`m-0 mt-5 max-w-[680px] ${tekst}`}>
               Ik wil niet het grootste bureau worden. Ik wil het beste werk leveren. Je werkt met de mensen die het zelf
-              bouwen, niet met een accountmanager die het doorgeeft. Ik ken Breda en de ondernemers hier.
+              bouwen, niet met een accountmanager die het doorgeeft. Vraag het onze klanten, die vertellen je graag waar
+              Stevin voor staat.
             </p>
           </div>
         </div>
