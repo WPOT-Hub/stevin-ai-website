@@ -1,7 +1,6 @@
 import type { ReactNode } from 'react'
 import { Link } from '@/i18n/navigation'
 import NodeWatermerk from './NodeWatermerk'
-import GarantieBadge from '@/components/GarantieBadge'
 import HeroUniversum, { type Kies } from './HeroUniversum'
 
 /**
@@ -253,8 +252,7 @@ export function Kennismaken({
 export function Garantie() {
   return (
     <section className="px-6" style={{ paddingTop: 80, paddingBottom: 32 }}>
-      <div className="mx-auto flex max-w-[1152px] flex-col gap-8 rounded-[20px] bg-[#F3F7FF] px-8 py-10 sm:flex-row sm:items-center sm:gap-12 sm:px-12">
-        <GarantieBadge size={230} />
+      <div className="mx-auto flex max-w-[1152px] rounded-[20px] bg-[#F3F7FF] px-8 py-10 sm:px-12">
         <div>
         <p className="m-0 text-[13px] font-semibold uppercase tracking-[0.08em] text-accent">Starten zonder zorgen</p>
         <h2 className="m-0 mt-3 max-w-[22ch] font-display font-extrabold text-primary" style={h2Stijl}>
