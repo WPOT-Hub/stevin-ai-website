@@ -1,4 +1,5 @@
 import { ChevronRight } from 'lucide-react'
+import RethinkLogboek from './RethinkLogboek'
 import { DonkerBlok, Garantie, Kennismaken, PaginaKop, Punten, h2Stijl, tekst } from './RethinkBlokken'
 
 // De nieuwe /platform, "Zo werkt Stevin" (W-535), in de stijl van de homepage.
@@ -83,6 +84,8 @@ export default function RethinkPlatform() {
         </ol>
         <p className="m-0 mt-10 max-w-[620px] text-[18px] leading-[1.6] text-white">We beginnen altijd bij de basis. Pas als die klopt, heeft AI zin.</p>
       </DonkerBlok>
+
+      <RethinkLogboek />
 
       <section className="px-6" style={{ paddingTop: 104, paddingBottom: 32 }}>
         <div className="mx-auto max-w-[1152px]">
