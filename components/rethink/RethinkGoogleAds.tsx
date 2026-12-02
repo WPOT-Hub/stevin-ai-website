@@ -1,4 +1,4 @@
-import { DonkerBlok, Kennismaken, Kosten, LeesVerder, PaginaKop, Punten, Vragen, h2Stijl, tekst } from './RethinkBlokken'
+import { DonkerBlok, Garantie, Kennismaken, Kosten, LeesVerder, PaginaKop, Punten, Vragen, h2Stijl, tekst } from './RethinkBlokken'
 
 // De nieuwe /google-ads-uitbesteden (W-535), in de stijl van de homepage.
 // Zoekterm "ads uitbesteden" (docs/zoekintentie/stevin.ai.md in Stevin-Hub):
@@ -110,7 +110,7 @@ export default function RethinkGoogleAds() {
             Het gaat ons om opdrachten, niet om klikken.
           </h2>
           <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
-            We meten tot omzet: van klik naar aanvraag, telefoontje, offerte, opdracht en omzet. Daarom vertellen we Google welke aanvraag
+            We meten tot omzet: van klik naar aanvraag, telefoontje, offerte, opdracht en omzet. We vertellen Google welke aanvraag
             een opdracht werd.
           </p>
         </div>
@@ -128,6 +128,8 @@ export default function RethinkGoogleAds() {
           { label: 'Wat kost Google Ads uitbesteden?', href: '/blog/wat-kost-google-ads-uitbesteden', d: 'Wat bureaus vragen, wat erin zit, en wat je vraagt voordat je tekent.' },
         ]}
       />
+
+      <Garantie />
 
       <Kennismaken />
     </main>

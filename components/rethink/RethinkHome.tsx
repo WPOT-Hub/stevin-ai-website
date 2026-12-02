@@ -5,6 +5,7 @@ import VraagChat from './VraagChat'
 import HeroUniversum from './HeroUniversum'
 import ScrollStappen from './ScrollStappen'
 import NodeWatermerk from './NodeWatermerk'
+import { Garantie } from './RethinkBlokken'
 
 /**
  * De Nederlandse homepage, W-535 (briefing Koen 10 okt 2026, "Rethink your
@@ -213,7 +214,7 @@ export default function RethinkHome() {
                   09:27: "tuurlijk doen we dat straks wel"). */}
               <div className="mx-auto mt-8 flex max-w-[640px] flex-col items-center gap-5 text-center">
                 <p className={`${tekst} m-0 text-balance`}>
-                  Het gaat ons om opdrachten, niet om klikken. Daarom vertellen we Google en Meta welke aanvraag een opdracht werd.
+                  Het gaat ons om opdrachten, niet om klikken. We vertellen Google en Meta welke aanvraag een opdracht werd.
                 </p>
                 <Link
                   href="/kennismaking"
@@ -247,6 +248,8 @@ export default function RethinkHome() {
       </section>
 
       {/* ── 5. KENNISMAKEN ── */}
+      <Garantie />
+
       <section id="kennismaken" className="relative overflow-hidden scroll-mt-24 bg-primary text-white" style={{ padding: '112px 24px' }}>
         <NodeWatermerk seed={97} thema="donker" />
         <div className="relative mx-auto max-w-[880px]">

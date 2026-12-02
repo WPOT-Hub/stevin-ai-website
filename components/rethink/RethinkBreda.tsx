@@ -1,7 +1,7 @@
 import Image from 'next/image'
 import { Link } from '@/i18n/navigation'
 import { TELEFOON } from '@/lib/telefoon'
-import { DonkerBlok, Kennismaken, LeesVerder, PaginaKop, Punten, Vragen, h2Stijl, tekst } from './RethinkBlokken'
+import { DonkerBlok, Garantie, Kennismaken, LeesVerder, PaginaKop, Punten, Vragen, h2Stijl, tekst } from './RethinkBlokken'
 import CaseCarousel from './CaseCarousel'
 
 // /marketingbureau-breda (W-860). Gemeten vraag (Keyword Planner, NL, 19 nov
@@ -326,6 +326,8 @@ export default function RethinkBreda({ advertentie = false }: { advertentie?: bo
           ]}
         />
       )}
+
+      <Garantie />
 
       <Kennismaken
         kop="Geloof je ons niet? Prima."

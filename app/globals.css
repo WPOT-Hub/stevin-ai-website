@@ -722,3 +722,13 @@ section {
 }
 .journal-body thead th { font-weight: 600; border-bottom-width: 2px; }
 .journal-body tbody th { font-weight: 600; }
+
+/* USP-balk (W-962): op mobiel een lopende regel, op brede schermen vier vaste punten. */
+@keyframes usp-loop { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (max-width: 1023px) {
+  .usp-spoor { animation: usp-loop 28s linear infinite; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .usp-spoor { animation: none; }
+  .usp-balk { overflow-x: auto; }
+}

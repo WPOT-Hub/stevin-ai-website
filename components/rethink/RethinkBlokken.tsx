@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import { Link } from '@/i18n/navigation'
 import NodeWatermerk from './NodeWatermerk'
+import GarantieBadge from '@/components/GarantieBadge'
 import HeroUniversum, { type Kies } from './HeroUniversum'
 
 /**
@@ -243,6 +244,37 @@ export function Kennismaken({
 }
 
 /**
+ * De tevredenheidsgarantie, op elke pagina waar iemand kiest (Koen, 2 dec 2026:
+ * "ja dan moet hij overal", "100% tevredenheidsgarantie"). Een tekst, zodat de
+ * zin en de afbakening nergens uit elkaar lopen. De afbakening staat in Koens
+ * voorstelmail van 2 dec: maandbedrag van de eerste maand, niet de opstartkosten,
+ * en het advertentiebudget gaat rechtstreeks naar Google of Meta.
+ */
+export function Garantie() {
+  return (
+    <section className="px-6" style={{ paddingTop: 80, paddingBottom: 32 }}>
+      <div className="mx-auto flex max-w-[1152px] flex-col gap-8 rounded-[20px] bg-[#F3F7FF] px-8 py-10 sm:flex-row sm:items-center sm:gap-12 sm:px-12">
+        <GarantieBadge size={150} />
+        <div>
+        <p className="m-0 text-[13px] font-semibold uppercase tracking-[0.08em] text-accent">Starten zonder zorgen</p>
+        <h2 className="m-0 mt-3 max-w-[22ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          100% tevredenheidsgarantie
+        </h2>
+        <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
+          Je campagne draait een maand. Het voelt niet goed? Kan gebeuren. Ben je na de eerste maand niet tevreden, dan betaal je die
+          maand niet.
+        </p>
+        <p className="m-0 mt-4 max-w-[680px] text-[14px] leading-[1.55] text-[#5A6A85]">
+          Geldt voor het maandbedrag van de eerste maand. Niet voor de opstartkosten en niet voor je advertentiebudget, want dat gaat
+          rechtstreeks naar Google of Meta.
+        </p>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+/**
  * De kosten, gelijk aan /tarieven en de homepage. Een plek, zodat de bedragen
  * op de dienstpagina's niet uit elkaar kunnen lopen.
  */
@@ -262,7 +294,7 @@ export function Kosten({ kop, kanaal }: { kop: string; kanaal: string }) {
         {/* Zelfde uitleg als het budgetblok op /tarieven (BUDGET in RethinkTarieven.tsx). */}
         <p className="m-0 text-white/75">
           Veel bureaus rekenen 10 tot 20 procent van wat je bij Google en Meta uitgeeft. Dan verdient je bureau meer zodra jij meer
-          uitgeeft. Bovendien zegt je budget weinig over hoeveel werk het is.
+          uitgeeft. Je budget zegt ook weinig over hoeveel werk het is.
         </p>
         <p className="m-0 text-white">
           Je prijs groeit niet mee met je advertentiebudget. Wat je precies betaalt hangt af van het werk. Je advertentiebudget betaal je
