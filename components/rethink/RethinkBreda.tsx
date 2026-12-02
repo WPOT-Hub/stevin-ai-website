@@ -117,7 +117,7 @@ const VRAGEN = [
   },
   {
     v: 'Waarom zou ik het niet zelf met ChatGPT of Claude doen?',
-    a: 'Probeer het gerust. Wij werken zelf ook elke dag met AI. Een campagne opzetten lukt je er vast mee. Het werk zit in wat erna komt: elke week bijsturen, zien welke aanvraag een opdracht wordt en welke niet, en weten wanneer je moet ingrijpen. Daar zit 20+ jaar ervaring in. Heb je die tijd of ervaring niet, dan doen wij het voor je. En wil je het toch zelf blijven volgen: binnenkort koppel je Stevin direct aan ChatGPT, Claude, Gemini of een ander model.',
+    a: 'Probeer het gerust. Een campagne opzetten lukt je er vast mee. Het werk zit in wekelijks bijsturen en weten welke aanvraag een opdracht wordt. Daar zit 20+ jaar ervaring in. Geen tijd? Dan doen wij het. Je koppelt Stevin ook gewoon aan ChatGPT of Claude.',
   },
   {
     v: 'Van wie zijn de accounts en de data, en zit ik ergens aan vast?',
