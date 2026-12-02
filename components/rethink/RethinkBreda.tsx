@@ -117,7 +117,7 @@ const VRAGEN = [
   },
   {
     v: 'Waarom zou ik het niet zelf met Claude doen?',
-    a: 'Probeer het gerust. Wij werken er zelf ook elke dag mee. Een campagne opzetten lukt je er vast mee. Het werk zit in wat erna komt: elke week bijsturen, zien welke aanvraag een opdracht wordt en welke niet, en weten wanneer je moet ingrijpen. Daar zit 20+ jaar ervaring in. Heb je daar zelf de tijd voor, doe het. Heb je die niet, dan doen wij het voor je.',
+    a: 'Probeer het gerust. Wij werken er zelf ook elke dag mee. Een campagne opzetten lukt je er vast mee. Het werk zit in wat erna komt: elke week bijsturen, zien welke aanvraag een opdracht wordt en welke niet, en weten wanneer je moet ingrijpen. Daar zit 20+ jaar ervaring in. Heb je daar geen tijd voor, dan doen wij het voor je. En wil je het toch zelf blijven volgen: binnenkort vraag je Stevin rechtstreeks in Claude hoe je campagnes lopen.',
   },
   {
     v: 'Van wie zijn de accounts en de data, en zit ik ergens aan vast?',
