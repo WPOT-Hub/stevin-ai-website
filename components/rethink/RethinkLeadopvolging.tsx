@@ -31,17 +31,32 @@ const ROUTE = [
   { t: 'Lead binnen', d: 'Formulieren, telefoontjes en campagneleads op een plek, met bron, pagina en campagne erbij.' },
   { t: 'Aangevuld', d: 'Bedrijf, kanaal en vraag erbij, zodat je team weet wie er belt of mailt, en waarom.' },
   { t: 'Doorgestuurd', d: 'Naar de juiste persoon, vestiging of pijplijn in je CRM.' },
-  { t: 'Opvolging bewaakt', d: 'Staat een lead te lang op nieuw, dan krijgt je team een seintje. Niets valt stil tussen systemen.' },
+  { t: 'Opvolging in beeld', d: 'Je ziet welke aanvragen zijn opgepakt en welke nog wachten. Niets valt stil tussen systemen.' },
+]
+
+const OPNEMEN = [
+  {
+    t: 'Er neemt altijd iemand op',
+    d: 'Kun jij of je team niet opnemen, ook buiten kantooruren, dan doet de telefoonassistent het. Ze vraagt waar het over gaat en legt de gegevens vast.',
+  },
+  {
+    t: 'Bezoekers krijgen antwoord',
+    d: 'De chat op je website beantwoordt vragen, vraagt door en zet een kennismaking klaar. Wie liever appt, kan dat ook.',
+  },
+  {
+    t: 'Niemand valt weg',
+    d: 'Wie belt en niemand spreekt, hoeft niet nog eens te bellen. Het gesprek en de gegevens staan de volgende ochtend voor je klaar.',
+  },
 ]
 
 const VRAGEN = [
   {
     v: 'Wat kost leadopvolging uitbesteden?',
-    a: 'Als wij jouw bureau zijn, hoort leadopvolging bij het werk, vanaf €1.399 per maand. Doe je het zelf of laat je jouw agents het werk doen, dan is het vanaf €399 per maand. Beide bedragen zijn exclusief btw. Wat je precies betaalt hangt af van het werk.',
+    a: 'Als wij jouw bureau zijn, hoort leadopvolging bij het werk, vanaf €1.399 per maand. Doe je het zelf of laat je jouw agents het werk doen, dan is het vanaf €399 per maand. Beide bedragen zijn exclusief btw. Wat je precies betaalt hangt af van het werk. Ben je na de eerste maand niet tevreden, dan betaal je die maand niet.',
   },
   {
     v: 'Hoe snel wordt een lead doorgestuurd?',
-    a: 'Direct. Zodra een formulier binnenkomt of een telefoontje wordt geregistreerd, krijgt de juiste persoon een melding en staat de lead in je CRM of leadlijst.',
+    a: 'Direct. Zodra een formulier binnenkomt of er is gebeld, staat de aanvraag bij de juiste persoon en in je CRM of leadlijst.',
   },
   {
     v: 'Werkt dit met mijn CRM?',
@@ -53,7 +68,11 @@ const VRAGEN = [
   },
   {
     v: 'Wat gebeurt er met leads buiten kantooruren?',
-    a: 'Die worden gewoon geregistreerd en doorgestuurd. Je team ziet de volgende ochtend precies wat er binnenkwam en wat voorgaat.',
+    a: 'Die gaan niet verloren. De telefoonassistent neemt op en de chat op je website blijft antwoorden. Je team ziet de volgende ochtend precies wat er binnenkwam en wat voorgaat.',
+  },
+  {
+    v: 'Kan ik het zelf proberen?',
+    a: 'Ja, met ons eigen systeem. Bel +31 76 201 0000 en praat met de telefoonassistent. Stel een vraag in de chat op deze site. Of stuur een appje naar hetzelfde nummer.',
   },
 ]
 
@@ -69,7 +88,7 @@ export default function RethinkLeadopvolging({ kop, accent }: { kop: string; acc
         lede={
           <p className="m-0">
             Wie zijn leadopvolging wil automatiseren, wil twee dingen: sneller reageren en niets missen. Wij brengen formulieren, telefoontjes
-            en aanvragen uit al je bronnen samen en zorgen dat elke lead bij de juiste persoon of in je CRM landt.
+            chatberichten en aanvragen uit al je bronnen samen en zorgen dat elke lead bij de juiste persoon of in je CRM landt. Ook als niemand kan opnemen.
           </p>
         }
       />
@@ -95,11 +114,54 @@ export default function RethinkLeadopvolging({ kop, accent }: { kop: string; acc
 
       <section className="px-6" style={{ paddingTop: 104, paddingBottom: 32 }}>
         <div className="mx-auto max-w-[1152px]">
+          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+            Ook als niemand kan opnemen
+          </h2>
+          <Punten items={OPNEMEN} kolommen={3} />
+        </div>
+      </section>
+
+      <section className="px-6" style={{ paddingTop: 80, paddingBottom: 32 }}>
+        <div className="mx-auto max-w-[1152px] rounded-[20px] bg-[#F3F7FF] px-8 py-10 sm:px-12">
+          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+            Probeer het zelf
+          </h2>
+          <p className={`m-0 mt-5 max-w-[680px] ${tekst}`}>
+            Dit werkt bij ons net zo. Hoor en lees zelf wat een beller of bezoeker meemaakt.
+          </p>
+          <p className="m-0 mt-6 flex flex-wrap gap-x-8 gap-y-3 text-[16px]">
+            <a href="tel:+31762010000" className="text-accent underline underline-offset-4 transition-colors hover:text-accent-dark">
+              Bel +31 76 201 0000
+            </a>
+            <a
+              href="https://wa.me/31762010000?text=Hoi%2C%20ik%20kom%20van%20de%20pagina%20leadopvolging%20op%20stevin.ai."
+              className="text-accent underline underline-offset-4 transition-colors hover:text-accent-dark"
+            >
+              Stuur een appje
+            </a>
+            <span className="text-[#2A3A54]">Of stel een vraag in de chat op deze site.</span>
+          </p>
+        </div>
+      </section>
+
+      <section className="px-6" style={{ paddingTop: 80, paddingBottom: 32 }}>
+        <div className="mx-auto max-w-[1152px]">
+          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+            Niet tevreden? Dan betaal je niet.
+          </h2>
+          <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
+            Ben je na de eerste maand niet tevreden, dan betaal je die maand niet.
+          </p>
+        </div>
+      </section>
+
+      <section className="px-6" style={{ paddingTop: 80, paddingBottom: 32 }}>
+        <div className="mx-auto max-w-[1152px]">
           <h2 className="m-0 max-w-[18ch] font-display font-extrabold text-primary" style={h2Stijl}>
             Het gaat ons om opdrachten, niet om klikken.
           </h2>
           <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
-            We volgen elke aanvraag tot offerte, opdracht en omzet. Daarom vertellen we Google en Meta welke aanvraag een opdracht werd. Zo
+            We volgen elke aanvraag tot offerte, opdracht en omzet. We vertellen Google en Meta welke aanvraag een opdracht werd. Zo
             weet je welke campagne klanten oplevert, en niet alleen klikken.
           </p>
           <p className="m-0 mt-6 text-[15px]">
