@@ -153,10 +153,10 @@ export default function RethinkIntegraties() {
       <section className="bg-white px-6 py-20 sm:py-24">
         <div className="mx-auto max-w-[1152px]">
           <h2 className="m-0 max-w-[22ch] font-display font-extrabold text-primary" style={h2Stijl}>
-            Gebruik je een van deze? Dan koppelen we hem.
+            Dit koppelen we ook.
           </h2>
           <p className={`m-0 mt-5 max-w-[620px] ${tekst}`}>
-            Deze draaien nog niet elke dag voor elke klant. Gebruik je er een, dan bouwen we de koppeling voor je.
+            Gebruik je een van deze? Dan zetten we de koppeling voor je aan.
           </p>
           <ul className="m-0 mt-10 flex list-none flex-wrap gap-3 p-0">
             {OP_VERZOEK.map((k) => (
