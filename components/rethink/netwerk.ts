@@ -62,7 +62,7 @@ export const BRONNEN: NetwerkNode<BronId>[] = [
 export const BREIN: NetwerkNode = {
   id: 'brein',
   label: 'Stevin-brein',
-  uitleg: 'Legt de bronnen naast elkaar en naast wat je wilt bereiken.',
+  uitleg: 'Kent jouw bedrijf, je cijfers en je doel. En vergeet niets.',
 }
 
 export const ADVISOR: NetwerkNode = {
