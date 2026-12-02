@@ -117,7 +117,7 @@ const VRAGEN = [
   },
   {
     v: 'Waarom zou ik het niet zelf met ChatGPT of Claude doen?',
-    a: 'Probeer het gerust. Een campagne opzetten lukt je er vast mee. Het werk zit in wekelijks bijsturen en weten welke aanvraag een opdracht wordt. Daar zit 20+ jaar ervaring in. Geen tijd? Dan doen wij het. Je koppelt Stevin ook gewoon aan ChatGPT of Claude.',
+    a: 'Kan. Maar ChatGPT ziet niet dat je concurrent gisteren zijn bod verdubbelde, of dat de helft van je aanvragen particulieren zijn terwijl je zakelijk wilt. Dat zien wij, elke week, met 20+ jaar ervaring. Daarnaast koppel je Stevin ook gewoon aan ChatGPT of Claude.',
   },
   {
     v: 'Van wie zijn de accounts en de data, en zit ik ergens aan vast?',
