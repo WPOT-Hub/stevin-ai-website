@@ -31,7 +31,7 @@ const ROUTE = [
   { t: 'Lead binnen', d: 'Formulieren, telefoontjes en campagneleads op een plek, met bron, pagina en campagne erbij.' },
   { t: 'Aangevuld', d: 'Bedrijf, kanaal en vraag erbij, zodat je team weet wie er belt of mailt, en waarom.' },
   { t: 'Doorgestuurd', d: 'Naar de juiste persoon, vestiging of pijplijn in je CRM.' },
-  { t: 'Opvolging in beeld', d: 'Je ziet welke aanvragen zijn opgepakt en welke nog wachten. Niets valt stil tussen systemen.' },
+  { t: 'Opvolging bijgehouden', d: 'Wij houden bij welke aanvragen zijn opgepakt en welke nog wachten. Niets valt stil tussen systemen.' },
 ]
 
 const OPNEMEN = [
