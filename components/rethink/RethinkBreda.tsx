@@ -116,6 +116,10 @@ const VRAGEN = [
     a: 'Soms. AI is handig voor werk dat vaak terugkomt en waar een fout niet duur is: aanvragen sorteren, spam eruit halen, een eerste antwoord klaarzetten, cijfers naast elkaar leggen. Voor een offerte of een klantgesprek blijf jij nodig. We beginnen bij wat jou tijd kost, niet bij de techniek.',
   },
   {
+    v: 'Waarom zou ik het niet zelf met Claude doen?',
+    a: 'Probeer het gerust. Wij werken er zelf ook elke dag mee. Een campagne opzetten lukt je er vast mee. Het werk zit in wat erna komt: elke week bijsturen, zien welke aanvraag een opdracht wordt en welke niet, en weten wanneer je moet ingrijpen. Daar zit 20+ jaar ervaring in. Heb je daar zelf de tijd voor, doe het. Heb je die niet, dan doen wij het voor je.',
+  },
+  {
     v: 'Van wie zijn de accounts en de data, en zit ik ergens aan vast?',
     a: 'Van jou. Advertentieaccounts, Analytics en de koppelingen staan op naam van jouw bedrijf en jij houdt beheerdersrechten. Betaal je per maand, dan stop je wanneer je wilt, en dan neem je alles mee.',
   },
