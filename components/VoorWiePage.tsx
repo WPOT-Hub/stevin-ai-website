@@ -84,7 +84,7 @@ export default function VoorWiePage({ locale, c, melding, feed, secHref = '/tari
             <div>
               <p className="text-xs font-mono uppercase tracking-[0.14em] text-white/50">{c.eyebrow}</p>
               <h1 className="mt-4 text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-balance">
-                {c.h1_line} <span className="text-accent">{c.h1_accent}</span>
+                {c.h1_line} <span className="text-white">{c.h1_accent}</span>
               </h1>
               <p className="mt-6 text-lg text-white/70 max-w-2xl leading-relaxed">{c.sub}</p>
               <div className="mt-10 flex flex-wrap items-center gap-3">

@@ -150,7 +150,7 @@ export default async function BlackFridayPage({ params }: Props) {
             className="m-0 max-w-[20ch] text-balance font-display font-extrabold text-white"
             style={{ ...h2Stijl, fontSize: 'clamp(34px, 4.4vw, 60px)' }}
           >
-            Een jaar Stevin.AI, en je nieuwe website <span className="text-accent">krijg je erbij.</span>
+            Een jaar Stevin.AI, en je nieuwe website <span className="text-white">krijg je erbij.</span>
           </h1>
           <p className="m-0 mt-6 max-w-[640px] text-[18px] leading-[1.55] text-white/75">
             Teken tot en met 30 november voor een jaar met Stevin.AI als jouw bureau, dan bouwen wij de website waar je

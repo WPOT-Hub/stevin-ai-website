@@ -147,7 +147,7 @@ export default async function FlesPage({ params, searchParams }: Props) {
             className="m-0 text-balance font-display font-extrabold italic text-white"
             style={{ ...h2Stijl, fontSize: 'clamp(44px, 6.4vw, 92px)', lineHeight: 1 }}
           >
-            Spiegheling <span className="text-accent">en daet.</span>
+            Spiegheling <span className="text-white">en daet.</span>
           </h1>
           <p className="m-0 mt-7 max-w-[640px] text-[18px] leading-[1.55] text-white/75">
             Je hebt een fles van ons gekregen. Hier lees je waarom, wat erop staat en welke muziek erbij hoort.
