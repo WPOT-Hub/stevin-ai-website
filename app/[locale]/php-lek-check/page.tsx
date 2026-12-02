@@ -153,7 +153,7 @@ export default async function PhpLekCheckPage({ params }: Props) {
             className="m-0 max-w-[20ch] text-balance font-display font-extrabold text-white"
             style={{ ...h2Stijl, fontSize: 'clamp(34px, 4.4vw, 60px)' }}
           >
-            Staat de update tegen het <span className="text-accent">PHP-lek</span> al op je website?
+            Staat de update tegen het <span className="text-white">PHP-lek</span> al op je website?
           </h1>
           <p className="m-0 mt-6 max-w-[640px] text-[18px] leading-[1.55] text-white/75">
             In oktober werden drie lekken in PHP bekend, en hosters haalden sites offline. Vul je website in en zie in een paar seconden

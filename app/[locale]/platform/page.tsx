@@ -230,7 +230,7 @@ export default async function PlatformPage({ params }: Props) {
           <p className="text-xs font-mono uppercase tracking-[0.14em] text-white/50">{t.eyebrow}</p>
           <h1 className="mt-4 text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight max-w-4xl text-balance">
             {t.h1_line}{' '}
-            <span className="text-accent">{t.h1_accent}</span>
+            <span className="text-white">{t.h1_accent}</span>
           </h1>
           <p className="mt-6 text-lg text-white/70 max-w-2xl leading-relaxed">{t.sub}</p>
           <div className="mt-10 flex flex-wrap gap-3">
