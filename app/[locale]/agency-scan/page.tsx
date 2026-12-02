@@ -35,25 +35,23 @@ export default async function AgencyScanPage({ params }: Props) {
   return (
     <>
       {/* ── HERO ── */}
-      <section className="bg-primary -mt-[72px]" style={{ padding: 'calc(96px + 72px) 24px 80px' }}>
+      <section className="bg-white px-6 pb-16 pt-28 sm:pt-32">
         <div className="mx-auto max-w-[1200px]">
 
-          <p className="text-[#3D8EFF] text-[13px] font-display font-bold tracking-[0.08em] uppercase mb-8 flex items-center gap-[14px]">
-            <span className="inline-block w-7 h-px bg-[#3D8EFF] opacity-60 flex-shrink-0" aria-hidden="true" />
+          <p className="m-0 mb-5 font-display text-[12px] font-bold uppercase tracking-[0.12em] text-accent">
             {t('hero_eyebrow')}
           </p>
 
           <h1
-            className="font-display font-extrabold text-white leading-[1.06] tracking-[-0.03em]"
-            style={{ fontWeight: 700, fontSize: 'clamp(40px, 4.6vw, 64px)', maxWidth: '18ch' }}
+            className="m-0 text-balance font-display font-extrabold text-primary"
+            style={{ fontSize: 'clamp(34px, 4vw, 56px)', letterSpacing: '-0.03em', lineHeight: '1.08', maxWidth: '18ch' }}
           >
             {t('hero_h1')}{' '}
-            <span className="text-[#3D8EFF]">{t('hero_h1_accent')}</span>
+            <span className="text-accent">{t('hero_h1_accent')}</span>
           </h1>
 
           <p
-            className="text-white/60 leading-[1.55] mt-8"
-            style={{ fontSize: '19px', maxWidth: '520px' }}
+            className="m-0 mt-6 max-w-[640px] text-[18px] leading-[1.6] text-[#2A3A54]"
           >
             {t('hero_sub')}
           </p>
@@ -74,7 +72,6 @@ export default async function AgencyScanPage({ params }: Props) {
         <div className="mx-auto max-w-[1200px]">
 
           <p className="text-accent text-[12px] font-display font-bold tracking-[0.12em] uppercase mb-10 flex items-center gap-[14px]">
-            <span className="inline-block w-6 h-px bg-accent flex-shrink-0" aria-hidden="true" />
             {t('pain_eyebrow')}
           </p>
 
@@ -114,7 +111,6 @@ export default async function AgencyScanPage({ params }: Props) {
 
             <div>
               <p className="text-accent text-[12px] font-display font-bold tracking-[0.12em] uppercase mb-6 flex items-center gap-[14px]">
-                <span className="inline-block w-6 h-px bg-accent flex-shrink-0" aria-hidden="true" />
                 {t('how_eyebrow')}
               </p>
 
@@ -205,7 +201,6 @@ export default async function AgencyScanPage({ params }: Props) {
         <div className="mx-auto max-w-[1200px]">
 
           <p className="text-accent text-[12px] font-display font-bold tracking-[0.12em] uppercase mb-10 flex items-center gap-[14px]">
-            <span className="inline-block w-6 h-px bg-accent flex-shrink-0" aria-hidden="true" />
             {t('dare_eyebrow')}
           </p>
 

@@ -82,7 +82,6 @@ export default async function BedrijvenPage({ params }: Props) {
         <div className="mx-auto max-w-[1120px]">
           <VentureLabNav locale={locale} />
           <p className="text-[#3D8EFF] text-[13px] font-display font-bold tracking-[0.08em] uppercase mb-6 flex items-center gap-[14px]">
-            <span className="inline-block w-7 h-px bg-[#3D8EFF] opacity-60 flex-shrink-0" aria-hidden="true" />
             {c.eyebrow}
           </p>
           <h1 className="font-display font-extrabold text-white leading-[1.04] tracking-[-0.03em]" style={{ fontWeight: 700, fontSize: 'clamp(40px, 4.6vw, 64px)', maxWidth: '17ch' }}>

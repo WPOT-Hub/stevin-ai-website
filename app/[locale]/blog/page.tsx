@@ -39,27 +39,26 @@ export default function BlogIndex() {
         }))}
       />
       {/* Header, navy, editorial */}
-      <header className="bg-[var(--navy)] text-white" style={{ padding: '96px 24px 64px' }}>
+      <header className="bg-white px-6 pb-16 pt-28 sm:pt-32">
         <div className="mx-auto" style={{ maxWidth: '1200px' }}>
           <p
             style={{
-              fontFamily: 'JetBrains Mono, monospace',
+              fontFamily: 'var(--font-display), Inter, sans-serif', fontWeight: 700, color: '#3D8EFF',
               fontSize: '12px',
               letterSpacing: '0.12em',
               textTransform: 'uppercase',
-              color: 'rgba(255,255,255,0.55)',
-              marginBottom: '16px',
+                            marginBottom: '16px',
             }}
           >
             JOURNAL · 2026
           </p>
           <h1
-            className="font-display font-extrabold text-white m-0"
+            className="font-display font-extrabold text-primary m-0"
             style={{
-              fontSize: 'clamp(40px, 5vw, 76px)',
+              fontSize: 'clamp(34px, 4vw, 56px)',
               lineHeight: '1.04',
               letterSpacing: '-0.03em',
-              maxWidth: '18ch',
+              maxWidth: '20ch',
             }}
           >
             Wat er speelt in marketing, en wat je ermee moet.
@@ -67,12 +66,12 @@ export default function BlogIndex() {
           <p
             style={{
               fontFamily: 'Inter, sans-serif',
-              fontSize: '20px',
-              lineHeight: '1.55',
-              color: 'rgba(255,255,255,0.78)',
+              fontSize: '18px',
+              lineHeight: '1.6',
+              color: '#2A3A54',
               maxWidth: '60ch',
               marginTop: '24px',
-              fontWeight: 300,
+              fontWeight: 400,
             }}
           >
             Het vaknieuws van de week, kort en met wat het voor jou betekent. En hoe je ziet wat je

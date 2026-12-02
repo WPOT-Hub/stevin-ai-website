@@ -126,7 +126,6 @@ export default async function ProgrammaPage({ params }: Props) {
         <div className="mx-auto max-w-[1120px]">
           <VentureLabNav locale={locale} />
           <p className="text-[#3D8EFF] text-[13px] font-display font-bold tracking-[0.08em] uppercase mb-6 flex items-center gap-[14px]">
-            <span className="inline-block w-7 h-px bg-[#3D8EFF] opacity-60 flex-shrink-0" aria-hidden="true" />
             {c.eyebrow}
           </p>
           <h1
@@ -145,7 +144,6 @@ export default async function ProgrammaPage({ params }: Props) {
       <section className="bg-surface" style={{ padding: '96px 24px' }}>
         <div className="mx-auto max-w-[1120px]">
           <p className="text-accent text-[13px] font-display font-bold tracking-[0.08em] uppercase mb-12 flex items-center gap-[14px]">
-            <span className="inline-block w-7 h-px bg-accent opacity-60 flex-shrink-0" aria-hidden="true" />
             {c.phasesH}
           </p>
           <div className="space-y-5">
