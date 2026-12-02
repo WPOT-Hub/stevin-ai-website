@@ -104,7 +104,7 @@ const VRAGEN = [
     a: 'Ja. Ons kantoor staat aan de Claudius Prinsenlaan 12 in Breda. We werken voor ondernemers in Breda en daarbuiten. Kennismaken kan op kantoor, bij jou of in een videogesprek.',
   },
   {
-    v: 'Wat doet een AI-marketingbureau?',
+    v: 'Wat doet een marketingbureau in Breda dat meedenkt van klik tot opdracht?',
     a: 'Hetzelfde als een ander bureau, plus wat erna komt. We beheren je advertenties en je vindbaarheid, en we zorgen dat een aanvraag goed binnenkomt, wordt opgevolgd en als opdracht terug te zien is in je cijfers. Daarvoor koppelen we je site, je formulier, je CRM of webshop en je advertentieaccounts aan elkaar.',
   },
   {
