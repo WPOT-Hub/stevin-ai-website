@@ -388,7 +388,7 @@ export const seoLandingPages: SeoLandingPageContent[] = [
         },
         {
           title: 'Meten wat het oplevert',
-          desc: 'Elke aanvraag met bron en campagne erbij, zodat je ziet welke campagne echte leads oplevert in plaats van klikken.',
+          desc: 'Elke aanvraag met bron en campagne erbij, zodat je ziet welke campagne opdrachten oplevert in plaats van klikken.',
         },
       ],
     },
