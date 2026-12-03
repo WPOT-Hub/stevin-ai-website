@@ -2,7 +2,7 @@ import { Link } from '@/i18n/navigation'
 import { KOPPELING_LIVE } from './RethinkIntegraties'
 import KlantLogos from '@/components/KlantLogos'
 import CaseCarousel from './CaseCarousel'
-import VraagChat from './VraagChat'
+import { LogboekBlok } from './RethinkLogboek'
 import HeroUniversum from './HeroUniversum'
 import ScrollStappen from './ScrollStappen'
 import NodeWatermerk from './NodeWatermerk'
@@ -200,19 +200,13 @@ export default function RethinkHome() {
         style={{ padding: '112px 24px 104px' }}
       >
         <NodeWatermerk seed={23} thema="licht" />
-        <div className="relative mx-auto max-w-[1200px]">
+        <div className="relative mx-auto max-w-[1360px]">
           {/* Geen eyebrow en geen lege alinea's; het label Voorbeeld staat in
               het paneel zelf. De kop staat mee vast met het paneel, als die
               samen op het scherm passen. */}
-              <VraagChat
-                kop={
-                  // In het midden, op dezelfde as als het paneel en de zin en
-                  // knop eronder. Links stond hij op een breed scherm los van
-                  // het paneel (1440: kop op 144px, paneel vanaf 400px).
-                  <h2 className={`${h2} mx-auto text-center`} style={{ ...h2Stijl, maxWidth: '18ch' }}>
-                    Geen rapportje achteraf.
-                  </h2>
-                }
+              <LogboekBlok
+                kop="Wat deed jouw bureau in november?"
+                intro="Een hele maand, elke handeling. Met wie akkoord gaf, het bewijs en hoe je het terugdraait. Ook het werk dat we niet doorrekenen staat erin."
               />
               {/* Onder het paneel een zin en dezelfde knop als in de hero, in
                   de hoofdstijl (logoblauw met witte tekst). Google en
@@ -220,7 +214,7 @@ export default function RethinkHome() {
                   09:27: "tuurlijk doen we dat straks wel"). */}
               <div className="mx-auto mt-8 flex max-w-[640px] flex-col items-center gap-5 text-center">
                 <p className={`${tekst} m-0 text-balance`}>
-                  Het gaat ons om opdrachten, niet om klikken. We vertellen Google en Meta welke aanvraag een opdracht werd.
+                  Het gaat ons om opdrachten, niet om klikken.
                 </p>
                 <Link
                   href="/kennismaking"
