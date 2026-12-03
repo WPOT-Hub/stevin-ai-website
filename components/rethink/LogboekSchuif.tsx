@@ -5,8 +5,8 @@ import { useEffect, useRef } from 'react'
 // W-964 (3 dec 2026, Koen: "moet snel net als in de video, en stoppen bij een
 // aantal dingen steeds"). Het logboek schiet snel door de maand en blijft even
 // staan op elke regel met data-stop. Daarna terug naar boven en opnieuw.
-// Stil bij prefers-reduced-motion, bij de knop Beweging uit (data-beweging op
-// html), onder de muis of toetsenbordfocus, en zolang het blok niet in beeld is.
+// Stil bij de knop Beweging uit (data-beweging op html), bij toetsenbordfocus
+// en zolang het blok niet in beeld is. Onder prefers-reduced-motion springt hij.
 
 // De regels staan hier, in het clientcomponent, zodat ze in de JS-bundel
 // meegaan en niet nog eens als boom in de pagina-data (snelheidsgrens).
@@ -216,7 +216,10 @@ export function LogboekSchuif() {
     let vorige = 0
     let actief: Element | null = null
 
-    const stil = () => reduceer.matches || document.documentElement.dataset.beweging === 'uit'
+    // Alleen de knop Beweging uit zet hem echt stil. Onder prefers-reduced-motion
+    // springt hij van stop naar stop zonder te schuiven (Koen 3 dec: op zijn Mac
+    // stond hij helemaal stil).
+    const stil = () => document.documentElement.dataset.beweging === 'uit'
     const stops = () => Array.from(s.querySelectorAll<HTMLElement>('[data-stop]'))
     const max = () => Math.max(0, s.scrollHeight - v.clientHeight)
     const zet = (n: number) => {
@@ -235,7 +238,7 @@ export function LogboekSchuif() {
       doel = el ? Math.min(max(), Math.max(0, el.offsetTop - v.clientHeight * 0.3)) : 0
       van = y
       ritStart = nu
-      ritDuur = Math.max(MIN_RIT, Math.abs(doel - van) / SNELHEID) * 1000
+      ritDuur = reduceer.matches ? 1 : Math.max(MIN_RIT, Math.abs(doel - van) / SNELHEID) * 1000
       markeer(null)
     }
 
@@ -280,9 +283,9 @@ export function LogboekSchuif() {
     })
     kijker.observe(v)
     const op = () => (vast = true)
-    const af = () => (vast = v.matches(':hover') || v.contains(document.activeElement))
-    v.addEventListener('mouseenter', op)
-    v.addEventListener('mouseleave', af)
+    // Alleen toetsenbordfocus pauzeert, de muis niet: het blok is bijna
+    // schermbreed, dus de muis staat er vrijwel altijd boven.
+    const af = () => (vast = v.contains(document.activeElement))
     v.addEventListener('focusin', op)
     const los = () => setTimeout(af, 0)
     v.addEventListener('focusout', los)
@@ -292,8 +295,6 @@ export function LogboekSchuif() {
     return () => {
       cancelAnimationFrame(frame)
       kijker.disconnect()
-      v.removeEventListener('mouseenter', op)
-      v.removeEventListener('mouseleave', af)
       v.removeEventListener('focusin', op)
       v.removeEventListener('focusout', los)
       markeer(null)
