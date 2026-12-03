@@ -93,6 +93,20 @@ export default function RethinkLeadopvolging({ kop, accent }: { kop: string; acc
         }
       />
 
+      {/* W-964: Koens verhaal over AI en klantvriendelijkheid, 3 dec 2026. */}
+      <section className="px-6 pt-20 sm:pt-24">
+        <div className="mx-auto max-w-[1152px]">
+          <p className="m-0 max-w-[820px] font-display text-[22px] font-bold leading-[1.45] text-primary sm:text-[26px]">
+            AI op de juiste manier is juist klantvriendelijk.
+          </p>
+          <p className={`m-0 mt-5 max-w-[720px] ${tekst}`}>
+            Iedereen vindt het normaal dat je na 23:00 een storing niet meer doorbelt. Toch fijn als jouw klant dan geholpen wordt. Op zo&apos;n
+            moment is AI klantvriendelijk, en gaat je dure aanvraag niet verloren. Grote bedrijven automatiseren hun aftersales al jaren. Nu kun
+            jij dat ook.
+          </p>
+        </div>
+      </section>
+
       <section className="px-6 pb-24 pt-20 sm:pt-24">
         <div className="mx-auto max-w-[1152px]">
           <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
