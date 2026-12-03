@@ -245,7 +245,11 @@ export function LogboekSchuif() {
       vorige = nu
       if (stil()) {
         // De klassen in STIJL maken het venster dan met de hand scrollbaar.
-        if (y !== 0) zet(0)
+        // Opnieuw beginnen bovenaan zodra beweging weer mag, zonder sprong.
+        y = 0
+        stap = -1
+        ritDuur = 0
+        wachtTot = nu + BOVEN_PAUZE
         s.style.transform = ''
         markeer(null)
         return
