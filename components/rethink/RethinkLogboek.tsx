@@ -57,19 +57,19 @@ function Lijst() {
   return (
     <div>
       {DAGEN.map((d) => (
-        <div key={d.dag} className="lb-dag">
-          <p className="lb-datum">{d.dag}</p>
-          <ul className="lb-lijst">
+        <div key={d.dag} className="lgb-dag">
+          <p className="lgb-datum">{d.dag}</p>
+          <ul className="lgb-lijst">
             {d.regels.map((r) => (
-              <li key={d.dag + r.tijd + r.wat} className="lb-rij">
+              <li key={d.dag + r.tijd + r.wat} className="lgb-rij">
                 <div>
-                  <p className="lb-kop">
+                  <p className="lgb-kop">
                     <b>{r.tijd}</b>
                     <span>{r.kanaal}</span>
                   </p>
-                  <p className="lb-wat">{r.wat}</p>
+                  <p className="lgb-wat">{r.wat}</p>
                 </div>
-                <dl className="lb-velden">
+                <dl className="lgb-velden">
                   <div><dt>Akkoord</dt><dd>{r.go}</dd></div>
                   <div><dt>Bewijs</dt><dd>{r.bewijs}</dd></div>
                   <div><dt>Terugdraaien</dt><dd>{r.terug}</dd></div>
@@ -86,25 +86,27 @@ function Lijst() {
 // De stijl staat in een keer hier, niet als klassen op elke regel: de gebouwde
 // homepage mag niet boven de snelheidsgrens uit (scripts/check-snelheid.ts).
 const STIJL = `
-  .lb-venster { height: 520px; overflow: hidden; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 36px, #000 calc(100% - 36px), transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 36px, #000 calc(100% - 36px), transparent 100%); }
-  @media (min-width: 640px) { .lb-venster { height: 480px; } }
-  @keyframes lb-schuif { from { transform: translateY(0); } to { transform: translateY(calc(-100% + 480px)); } }
-  .lb-spoor { animation: lb-schuif 60s ease-in-out infinite alternate; will-change: transform; }
-  .lb-venster:hover .lb-spoor, .lb-venster:focus-within .lb-spoor { animation-play-state: paused; }
-  @media (prefers-reduced-motion: reduce) { .lb-venster { overflow-y: auto; } .lb-spoor { animation: none; } }
-  .lb-datum { margin: 0; padding: 4px 4px 8px; font: 700 13px var(--font-display, inherit); color: #5A6B82; }
-  .lb-dag { padding-bottom: 12px; }
-  .lb-lijst { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
-  .lb-rij { display: grid; gap: 12px 24px; padding: 16px; border: 1px solid #D6DDE8; border-radius: 12px; background: #F7F8FA; }
-  .lb-kop { margin: 0; display: flex; align-items: center; gap: 12px; }
-  .lb-kop b { font-size: 15px; color: #0A1628; }
-  .lb-kop span { padding: 2px 10px; border-radius: 999px; background: #fff; box-shadow: inset 0 0 0 1px #D6DDE8; font-size: 12px; font-weight: 700; color: #2A3A54; }
-  .lb-wat { margin: 8px 0 0; font-size: 16px; line-height: 1.5; color: #0A1628; }
-  .lb-velden { margin: 0; display: grid; gap: 12px; padding-top: 12px; border-top: 1px solid #D6DDE8; }
-  .lb-velden dt { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #5A6B82; }
-  .lb-velden dd { margin: 4px 0 0; font-size: 14px; line-height: 1.4; color: #2A3A54; }
-  @media (min-width: 640px) { .lb-velden { grid-template-columns: repeat(3, 1fr); } }
-  @media (min-width: 1024px) { .lb-rij { grid-template-columns: 1.35fr 1fr; align-items: center; } .lb-velden { padding: 0 0 0 24px; border-top: 0; border-left: 1px solid #D6DDE8; } }
+  .lgb-venster { height: 520px; overflow: hidden; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 36px, #000 calc(100% - 36px), transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 36px, #000 calc(100% - 36px), transparent 100%); }
+  @media (min-width: 640px) { .lgb-venster { height: 480px; } }
+  @keyframes lgb-schuif { from { transform: translateY(0); } to { transform: translateY(calc(-100% + 480px)); } }
+  .lgb-spoor { animation: lgb-schuif 60s ease-in-out infinite alternate; will-change: transform; }
+  .lgb-venster:hover .lgb-spoor, .lgb-venster:focus-within .lgb-spoor { animation-play-state: paused; }
+  @media (prefers-reduced-motion: reduce) { .lgb-venster { overflow-y: auto; } .lgb-spoor { animation: none; } }
+  [data-beweging="uit"] .lgb-venster { overflow-y: auto; }
+  [data-beweging="uit"] .lgb-spoor { animation: none; }
+  .lgb-datum { margin: 0; padding: 4px 4px 8px; font: 700 13px var(--font-display, inherit); color: #5A6B82; }
+  .lgb-dag { padding-bottom: 12px; }
+  .lgb-lijst { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+  .lgb-rij { display: grid; gap: 12px 24px; padding: 16px; border: 1px solid #D6DDE8; border-radius: 12px; background: #F7F8FA; }
+  .lgb-kop { margin: 0; display: flex; align-items: center; gap: 12px; }
+  .lgb-kop b { font-size: 15px; color: #0A1628; }
+  .lgb-kop span { padding: 2px 10px; border-radius: 999px; background: #fff; box-shadow: inset 0 0 0 1px #D6DDE8; font-size: 12px; font-weight: 700; color: #2A3A54; }
+  .lgb-wat { margin: 8px 0 0; font-size: 16px; line-height: 1.5; color: #0A1628; }
+  .lgb-velden { margin: 0; display: grid; gap: 12px; padding-top: 12px; border-top: 1px solid #D6DDE8; }
+  .lgb-velden dt { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #5A6B82; }
+  .lgb-velden dd { margin: 4px 0 0; font-size: 14px; line-height: 1.4; color: #2A3A54; }
+  @media (min-width: 640px) { .lgb-velden { grid-template-columns: repeat(3, 1fr); } }
+  @media (min-width: 1024px) { .lgb-rij { grid-template-columns: 1.35fr 1fr; align-items: center; } .lgb-velden { padding: 0 0 0 24px; border-top: 0; border-left: 1px solid #D6DDE8; } }
 `
 
 export function LogboekBlok({ kop, intro }: { kop: string; intro: string }) {
@@ -121,8 +123,8 @@ export function LogboekBlok({ kop, intro }: { kop: string; intro: string }) {
           <p className="m-0 font-display text-[17px] font-bold text-primary">Logboek van een klant</p>
           <p className="m-0 text-[14px] text-muted">Echte regels uit november, zonder namen en bedragen</p>
         </div>
-        <div className="lb-venster" tabIndex={0} aria-label="Logboek van een klant, scrolt vanzelf">
-          <div className="lb-spoor">
+        <div className="lgb-venster" tabIndex={0} aria-label="Logboek van een klant, scrolt vanzelf">
+          <div className="lgb-spoor">
             <Lijst />
           </div>
         </div>
