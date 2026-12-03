@@ -15,7 +15,6 @@ const STIJL = `
   .lgb-venster { height: 520px; overflow: hidden; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 36px, #000 calc(100% - 36px), transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 36px, #000 calc(100% - 36px), transparent 100%); }
   @media (min-width: 640px) { .lgb-venster { height: 480px; } }
   .lgb-spoor { position: relative; will-change: transform; }
-  @media (prefers-reduced-motion: reduce) { .lgb-venster { overflow-y: auto; } .lgb-spoor { transform: none !important; } }
   [data-beweging="uit"] .lgb-venster { overflow-y: auto; }
   [data-beweging="uit"] .lgb-spoor { transform: none !important; }
   .lgb-rij { transition: border-color .25s ease, background-color .25s ease, box-shadow .25s ease; }
