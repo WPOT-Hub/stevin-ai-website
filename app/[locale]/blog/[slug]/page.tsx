@@ -11166,7 +11166,7 @@ function ArticleKostenUitbestedenBody() {
       </p>
 
       <p>
-        Met een budget van €1.000 per maand kom je zo op €2.399 per maand. Daarvoor zetten we eerst de meting goed, zodat elke aanvraag telt, en koppelen we je CRM, zodat Google hoort welke aanvraag een opdracht werd. Pas daarna gaat er extra budget naar campagnes. Dan beheren we zoektermen, biedingen, advertenties en landingspagina&apos;s, en ook kanalen als Meta en je website.
+        Met een budget van €1.000 per maand kom je zo op €2.399 per maand. Daarvoor zetten we eerst de meting goed, zodat elke aanvraag telt, en koppelen we je CRM, zodat je ziet welke aanvraag een opdracht werd. Pas daarna gaat er extra budget naar campagnes. Dan beheren we zoektermen, biedingen, advertenties en landingspagina&apos;s, en ook kanalen als Meta en je website.
       </p>
 
       <p>
