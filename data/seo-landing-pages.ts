@@ -388,7 +388,7 @@ export const seoLandingPages: SeoLandingPageContent[] = [
         },
         {
           title: 'Meten wat het oplevert',
-          desc: 'Conversies stromen terug naar je campagnes, zodat Google en Meta leren op echte leads in plaats van klikken.',
+          desc: 'Elke aanvraag met bron en campagne erbij, zodat je ziet welke campagne echte leads oplevert in plaats van klikken.',
         },
       ],
     },
@@ -400,7 +400,7 @@ export const seoLandingPages: SeoLandingPageContent[] = [
         'Formulieren met campagnecontext, dus je weet welke advertentie de lead bracht',
         'Gemiste telefoontjes die alsnog als lead geregistreerd worden',
         'Een leadlijst per vestiging of team, zonder handmatig doorsturen',
-        'Conversiedata terug naar Google Ads en Meta voor beter bieden',
+        'Elke aanvraag met bron en campagne, zodat je ziet wat klanten oplevert',
       ],
     },
     ctaSlot: {
@@ -661,7 +661,7 @@ export const seoLandingPages: SeoLandingPageContent[] = [
         },
         {
           title: 'Activeer in campagnes',
-          desc: 'Gehashte klantlijsten en conversies terug naar Google en Meta voor beter bieden, lookalikes en uitsluitingen.',
+          desc: 'Klantlijsten en conversies per bron in beeld, voor beter bieden en uitsluitingen.',
         },
         {
           title: 'Meet en verbeter',
@@ -766,7 +766,7 @@ export const seoLandingPages: SeoLandingPageContent[] = [
         },
         {
           title: 'Data die klopt',
-          desc: 'Elke lead met bron en campagne, conversies terug naar de platformen, tracking-gaten gesignaleerd voordat ze sturen op ruis.',
+          desc: 'Elke lead met bron en campagne, tracking-gaten gesignaleerd voordat ze sturen op ruis.',
         },
         {
           title: 'Snelle opvolging',

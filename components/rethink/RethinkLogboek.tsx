@@ -1,4 +1,3 @@
-import { RotateCcw, ShieldCheck, FileCheck2 } from 'lucide-react'
 import { h2Stijl, tekst } from './RethinkBlokken'
 
 // Logboekanimatie op de homepage (W-964, 3 dec 2026, Koen: "een lichte animatie
@@ -54,39 +53,27 @@ const DAGEN: Dag[] = [
   },
 ]
 
-function Veld({ icoon: Icoon, label, children }: { icoon: typeof RotateCcw; label: string; children: string }) {
-  return (
-    <div className="min-w-0">
-      <p className="m-0 flex items-center gap-1.5 font-display text-[11px] font-bold uppercase tracking-[0.1em] text-muted">
-        <Icoon className="h-3.5 w-3.5" strokeWidth={1.9} aria-hidden="true" />
-        {label}
-      </p>
-      <p className="m-0 mt-1 text-[14px] leading-[1.4] text-[#2A3A54]">{children}</p>
-    </div>
-  )
-}
-
 function Lijst() {
   return (
     <div>
       {DAGEN.map((d) => (
-        <div key={d.dag} className="pb-3">
-          <p className="m-0 px-1 pb-2 pt-1 font-display text-[13px] font-bold text-muted">{d.dag}</p>
-          <ul className="m-0 list-none space-y-2.5 p-0">
+        <div key={d.dag} className="lb-dag">
+          <p className="lb-datum">{d.dag}</p>
+          <ul className="lb-lijst">
             {d.regels.map((r) => (
-              <li key={d.dag + r.tijd + r.wat} className="grid gap-x-6 gap-y-3 rounded-[12px] border border-border bg-[#F7F8FA] p-4 lg:grid-cols-[1.35fr_1fr] lg:items-center">
-                <div className="min-w-0">
-                  <div className="flex items-center gap-x-3">
-                    <span className="font-display text-[15px] font-bold text-primary">{r.tijd}</span>
-                    <span className="rounded-full bg-white px-2.5 py-0.5 font-display text-[12px] font-bold text-[#2A3A54] ring-1 ring-border">{r.kanaal}</span>
-                  </div>
-                  <p className="m-0 mt-2 text-[16px] leading-[1.5] text-primary">{r.wat}</p>
+              <li key={d.dag + r.tijd + r.wat} className="lb-rij">
+                <div>
+                  <p className="lb-kop">
+                    <b>{r.tijd}</b>
+                    <span>{r.kanaal}</span>
+                  </p>
+                  <p className="lb-wat">{r.wat}</p>
                 </div>
-                <div className="grid gap-3 border-t border-border pt-3 sm:grid-cols-3 lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0">
-                  <Veld icoon={ShieldCheck} label="Akkoord">{r.go}</Veld>
-                  <Veld icoon={FileCheck2} label="Bewijs">{r.bewijs}</Veld>
-                  <Veld icoon={RotateCcw} label="Terugdraaien">{r.terug}</Veld>
-                </div>
+                <dl className="lb-velden">
+                  <div><dt>Akkoord</dt><dd>{r.go}</dd></div>
+                  <div><dt>Bewijs</dt><dd>{r.bewijs}</dd></div>
+                  <div><dt>Terugdraaien</dt><dd>{r.terug}</dd></div>
+                </dl>
               </li>
             ))}
           </ul>
@@ -96,20 +83,34 @@ function Lijst() {
   )
 }
 
+// De stijl staat in een keer hier, niet als klassen op elke regel: de gebouwde
+// homepage mag niet boven de snelheidsgrens uit (scripts/check-snelheid.ts).
+const STIJL = `
+  .lb-venster { height: 520px; overflow: hidden; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 36px, #000 calc(100% - 36px), transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 36px, #000 calc(100% - 36px), transparent 100%); }
+  @media (min-width: 640px) { .lb-venster { height: 480px; } }
+  @keyframes lb-schuif { from { transform: translateY(0); } to { transform: translateY(calc(-100% + 480px)); } }
+  .lb-spoor { animation: lb-schuif 60s ease-in-out infinite alternate; will-change: transform; }
+  .lb-venster:hover .lb-spoor, .lb-venster:focus-within .lb-spoor { animation-play-state: paused; }
+  @media (prefers-reduced-motion: reduce) { .lb-venster { overflow-y: auto; } .lb-spoor { animation: none; } }
+  .lb-datum { margin: 0; padding: 4px 4px 8px; font: 700 13px var(--font-display, inherit); color: #5A6B82; }
+  .lb-dag { padding-bottom: 12px; }
+  .lb-lijst { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+  .lb-rij { display: grid; gap: 12px 24px; padding: 16px; border: 1px solid #D6DDE8; border-radius: 12px; background: #F7F8FA; }
+  .lb-kop { margin: 0; display: flex; align-items: center; gap: 12px; }
+  .lb-kop b { font-size: 15px; color: #0A1628; }
+  .lb-kop span { padding: 2px 10px; border-radius: 999px; background: #fff; box-shadow: inset 0 0 0 1px #D6DDE8; font-size: 12px; font-weight: 700; color: #2A3A54; }
+  .lb-wat { margin: 8px 0 0; font-size: 16px; line-height: 1.5; color: #0A1628; }
+  .lb-velden { margin: 0; display: grid; gap: 12px; padding-top: 12px; border-top: 1px solid #D6DDE8; }
+  .lb-velden dt { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #5A6B82; }
+  .lb-velden dd { margin: 4px 0 0; font-size: 14px; line-height: 1.4; color: #2A3A54; }
+  @media (min-width: 640px) { .lb-velden { grid-template-columns: repeat(3, 1fr); } }
+  @media (min-width: 1024px) { .lb-rij { grid-template-columns: 1.35fr 1fr; align-items: center; } .lb-velden { padding: 0 0 0 24px; border-top: 0; border-left: 1px solid #D6DDE8; } }
+`
+
 export function LogboekBlok({ kop, intro }: { kop: string; intro: string }) {
   return (
     <div className="mx-auto w-full max-w-[1360px]">
-      <style>{`
-        @keyframes logboek-schuif { from { transform: translateY(0); } to { transform: translateY(-50%); } }
-        .logboek-venster { -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 36px, #000 calc(100% - 36px), transparent 100%); mask-image: linear-gradient(to bottom, transparent 0, #000 36px, #000 calc(100% - 36px), transparent 100%); }
-        .logboek-spoor { animation: logboek-schuif 70s linear infinite; will-change: transform; }
-        .logboek-venster:hover .logboek-spoor, .logboek-venster:focus-within .logboek-spoor { animation-play-state: paused; }
-        @media (prefers-reduced-motion: reduce) {
-          .logboek-venster { overflow-y: auto; }
-          .logboek-spoor { animation: none; }
-          .logboek-kopie { display: none; }
-        }
-      `}</style>
+      <style>{STIJL}</style>
       <h2 className="m-0 max-w-[22ch] font-display font-extrabold text-primary" style={h2Stijl}>
         {kop}
       </h2>
@@ -120,12 +121,9 @@ export function LogboekBlok({ kop, intro }: { kop: string; intro: string }) {
           <p className="m-0 font-display text-[17px] font-bold text-primary">Logboek van een klant</p>
           <p className="m-0 text-[14px] text-muted">Echte regels uit november, zonder namen en bedragen</p>
         </div>
-        <div className="logboek-venster h-[520px] overflow-hidden sm:h-[480px]" tabIndex={0} aria-label="Logboek van een klant, scrolt vanzelf">
-          <div className="logboek-spoor">
+        <div className="lb-venster" tabIndex={0} aria-label="Logboek van een klant, scrolt vanzelf">
+          <div className="lb-spoor">
             <Lijst />
-            <div className="logboek-kopie" aria-hidden="true">
-              <Lijst />
-            </div>
           </div>
         </div>
       </div>

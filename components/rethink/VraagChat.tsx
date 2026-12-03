@@ -100,7 +100,7 @@ function slotTekst(opdrachten: number, nogNiet: number) {
   // 11 okt). Na een Ja: Google en Meta (Koen, 11 okt 09:27).
   return [
     opdrachten > 0
-      ? 'Mooi. Dat geven we door aan Google en Meta, dan zoeken ze meer van zulke klanten.'
+      ? 'Mooi. Dat noteren we bij de aanvraag.'
       : nogNiet === 0
         ? 'Genoteerd. Dat nemen we mee in je campagnes.'
         : '',
