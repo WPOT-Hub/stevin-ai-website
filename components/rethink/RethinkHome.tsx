@@ -214,7 +214,7 @@ export default function RethinkHome() {
                   09:27: "tuurlijk doen we dat straks wel"). */}
               <div className="mx-auto mt-8 flex max-w-[640px] flex-col items-center gap-5 text-center">
                 <p className={`${tekst} m-0 text-balance`}>
-                  Het gaat ons om opdrachten, niet om klikken.
+                  Het gaat ons om omzet en groei voor onze klanten.
                 </p>
                 <Link
                   href="/kennismaking"
