@@ -1,9 +1,13 @@
-import { Stippen, VoorNaBalken } from '@/components/rethink/CaseVisuals'
+import { Stippen, Tellers, VoorNaBalken } from '@/components/rethink/CaseVisuals'
 import type { Case } from '@/components/rethink/RethinkCase'
 
 // W-860. Live sinds 26 nov 2026: Koen meldt dat Faysal akkoord heeft gegeven.
 // Indexeerbaar, in de sitemap en met een eigen canonical. Zonder citaat tot
 // Faysal de exacte zin goedkeurt.
+// CONCEPT 3 dec 2026 (W-860): resultaatblok erbij (kosten per verkoop -49 procent,
+// verkopen per dag +82 procent). NIET LIVE ZETTEN ZONDER AKKOORD VAN FAYSAL op deze
+// cijfers en zonder dat Koen de cijfers opnieuw uit de bron heeft laten trekken.
+// Bewust niet in de tekst: de omzet per advertentie-euro (+84 procent), de strategie.
 // Bron: Stevin-company/legal/klanten/sterker-witgoed (logboek 30 sep tot 22 nov 2026)
 // en de feedmeting van 21 tot 23 nov. Geen bedragen. Bewust geen groeicijfer:
 // de nieuwe opzet draait nog geen vier weken (eerst rond 14 december).
@@ -11,8 +15,8 @@ import type { Case } from '@/components/rethink/RethinkCase'
 // casepagina en de advertentieversie (/lp/case/...) dezelfde tekst tonen.
 export const CASE: Case = {
   eyebrow: 'Klantcase: Sterker Witgoed',
-  kop: '667 handelingen in acht weken.',
-  accent: 'Elk met bewijs vastgelegd.',
+  kop: 'Bijna de helft minder kosten per verkoop.',
+  accent: 'En elke handeling met bewijs vastgelegd.',
   knop: 'case_sterker_kop',
   lede: 'Sterker Witgoed verkoopt nieuw en refurbished witgoed in een webwinkel. Faysal betaalde elke maand veel aan advertenties en zag er te weinig voor terug. Wij keken eerst naar zijn winkel, niet naar Google: wat verkoopt hij echt, en welke klikken leveren niets op?',
   beeld: (
@@ -55,9 +59,17 @@ export const CASE: Case = {
       />
     </div>
   ),
-  uitkomstKop: 'Wat je er zelf van ziet.',
+  uitkomstKop: 'Wat het oplevert.',
+  uitkomstBeeld: (
+    <Tellers
+      items={[
+        { getal: '-49%', label: 'kosten per verkoop in de webwinkel' },
+        { getal: '+82%', label: 'meer verkopen per dag' },
+        { getal: '667', label: 'handelingen in acht weken, elk met bewijs vastgelegd' },
+      ]}
+    />
+  ),
   cijfers: [
-    { getal: '667', uitleg: 'vastgelegde handelingen in acht weken, ongeveer 85 per week' },
     { getal: '11', uitleg: 'incidenten rond de nieuwe site gevonden en vastgelegd met bewijs' },
     { getal: '1 van 128', uitleg: 'Shopping-klikken ging na het herstel nog naar een apparaat dat als nieuw stond' },
   ],
@@ -66,7 +78,7 @@ export const CASE: Case = {
     label: 'Lees over Google Ads uitbesteden',
     href: '/google-ads-uitbesteden',
   },
-  bron: 'Bron: logboek, Google Ads en de webwinkel van Sterker Witgoed, 30 september tot en met 23 november 2026. Een groeicijfer volgt als de nieuwe opzet vier weken draait.',
+  bron: 'Bron: logboek, Google Ads en de webwinkel van Sterker Witgoed, 30 september tot en met 23 november 2026. Kosten per verkoop is wat we aan Google Ads uitgaven, gedeeld door de verkopen in de webwinkel die uit een Google-klik kwamen. We vergelijken 1 tot en met 14 oktober, voor onze start, met 21 tot en met 30 november. In die laatste periode viel Black Friday. Over heel november tegenover heel oktober daalden de kosten per verkoop 18 procent.',
 }
 
 export const META = {
