@@ -34,6 +34,7 @@ export default async function CaseStudiesPage({ params }: Props) {
     slug: string
     openbaar?: boolean
     industry: string
+    pijler: 'Performance' | 'Brand'
     title: string
     subtitle: string
     metric: string
@@ -42,6 +43,7 @@ export default async function CaseStudiesPage({ params }: Props) {
     {
       slug: 'hans-schepers',
       industry: 'Stoffering',
+      pijler: 'Performance',
       title: 'Bijna drie keer zoveel aanvragen voor Hans.',
       subtitle: 'Advertenties gericht op herstofferen en reparatie, het werk dat hij het liefst doet.',
       metric: 'Bijna 3x',
@@ -50,6 +52,7 @@ export default async function CaseStudiesPage({ params }: Props) {
     {
       slug: 'ecomy-energie',
       industry: 'Energie',
+      pijler: 'Brand',
       title: 'Nieuw logo, nieuwe site en een check die je dak tekent.',
       subtitle: 'Een installateur in Wijchen kreeg in een paar weken het hele merk opnieuw.',
       metric: '342',
@@ -58,10 +61,11 @@ export default async function CaseStudiesPage({ params }: Props) {
     {
       slug: 'sterker-witgoed',
       industry: 'Webwinkel in witgoed',
-      title: '667 handelingen in acht weken, elk met bewijs vastgelegd.',
-      subtitle: 'Productfeed hersteld en een begeleide livegang van de nieuwe site.',
-      metric: '667',
-      metricLabel: 'handelingen in acht weken',
+      pijler: 'Performance',
+      title: 'Bijna de helft minder kosten per verkoop.',
+      subtitle: 'Productfeed hersteld, een begeleide livegang van de nieuwe site en elke handeling met bewijs vastgelegd.',
+      metric: '-49%',
+      metricLabel: 'kosten per verkoop',
     },
   ]
 
@@ -97,7 +101,7 @@ export default async function CaseStudiesPage({ params }: Props) {
               >
                 <div className="flex-1">
                   <span className="text-[#3D8EFF] text-[12px] font-display font-bold tracking-[0.08em] uppercase mb-4 block">
-                    {cs.industry}
+                    {cs.pijler} · {cs.industry}
                   </span>
                   <h2 className="text-[19px] font-display font-bold text-primary mb-2 leading-tight group-hover:text-[#3D8EFF] transition-colors">
                     {cs.title}
