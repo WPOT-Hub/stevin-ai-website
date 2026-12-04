@@ -50,8 +50,8 @@ export const BRANCHES: Branche[] = [
         d: 'Een review op je Google-bedrijfsprofiel staat bij jouw naam, ook als je morgen stopt met een platform. Dat is wat een nieuwe klant ziet voordat hij belt.',
       },
       {
-        t: 'Een aanvraag die alleen naar jou gaat',
-        d: 'Een aanvraag op je eigen site gaat naar jou, niet naar vier bedrijven tegelijk. Je weet ook welke advertentie hem opleverde en of het een opdracht werd.',
+        t: 'Weten welke advertentie een opdracht werd',
+        d: 'Een aanvraag via je eigen site komt bij jou binnen met erbij waar hij vandaan kwam. Zo zie je welke advertentie een opdracht opleverde en welke alleen geld kostte.',
       },
     ],
     case: {
