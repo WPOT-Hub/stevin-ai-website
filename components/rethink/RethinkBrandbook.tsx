@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import { DonkerBlok, Kennismaken, PaginaKop, Punten, h2Stijl, tekst } from './RethinkBlokken'
 
 // /brandbook (W-972). Tekst van Koen, 4 dec 2026. Nog niet live: Koen leest
@@ -57,49 +58,54 @@ export default function RethinkBrandbook() {
           </h2>
           <div className="mt-10 grid gap-8 lg:grid-cols-2">
             <figure className="m-0">
-              <div
-                className="relative flex aspect-[4/3] flex-col items-center justify-between overflow-hidden rounded-[14px] bg-[#FBEFD5] p-6 text-center sm:p-8"
-                role="img"
-                aria-label="Voorbeeldposter zonder huisstijl: veel kleuren, drie lettertypes, de sluitingstijd klein onderaan"
-              >
-                <span className="rounded-full bg-[#E4572E] px-4 py-1 font-serif text-[14px] italic text-white">Brood &amp; Co Breda</span>
-                <div>
-                  <p className="m-0 -rotate-2 font-serif text-[clamp(30px,4.6vw,52px)] font-black leading-[1] text-[#7A1F1F]">
-                    Wij zijn even dicht!
-                  </p>
-                  <p className="m-0 mt-3 font-sans text-[clamp(15px,1.8vw,20px)] font-bold text-[#2D6A4F]">
-                    Dankjewel voor je begrip &amp; tot snel!!
-                  </p>
-                </div>
-                <p className="m-0 rounded bg-[#FFD166] px-3 py-1 font-mono text-[12px] text-[#444]">vrijdag 16.00 uur</p>
+              <div className="overflow-hidden rounded-[14px] border border-border">
+                <Image
+                  src="/brandbook/voor-sterker.webp"
+                  alt="Banner voor een witgoedwinkel met de vraag hoeveel kg wasmachine je nodig hebt, met veel tekst, pictogrammen en beeld tegelijk"
+                  width={1400}
+                  height={788}
+                  sizes="(min-width: 1024px) 560px, 100vw"
+                  className="aspect-[4/3] h-auto w-full object-cover object-left"
+                />
               </div>
               <figcaption className="mt-3 text-[15px] leading-[1.5] text-[#2A3A54]">
-                Snel zelf gemaakt. Drie lettertypes, losse kleuren en het logo uit een oude mail. De sluitingstijd staat klein onderaan.
+                Snel gemaakt met AI zonder de kaders van het merk. Veel tegelijk, alles even luid.
               </figcaption>
             </figure>
 
             <figure className="m-0">
               <div
-                className="relative flex aspect-[4/3] flex-col justify-between overflow-hidden rounded-[14px] bg-primary p-8 text-white sm:p-10"
+                className="relative flex aspect-[4/3] flex-col justify-between overflow-hidden rounded-[14px] bg-[#F7F8FA] p-6 sm:p-8"
                 role="img"
-                aria-label="Voorbeeldposter in huisstijl: Vrijdag 16.00 uur gesloten, Breda"
+                aria-label="Voorbeeldposter in de huisstijl van Sterker Witgoed: Hoeveel kg wasmachine heb ik nodig, met vier gezinsmaten en het telefoonnummer"
               >
-                <div className="flex items-center justify-between text-[13px] font-bold uppercase tracking-[0.12em] text-white/60">
-                  <span className="rounded border border-white/30 px-2.5 py-1">Jouw logo</span>
-                  <span>Brood &amp; Co Breda</span>
-                </div>
-                <div>
-                  <p className="m-0 font-display text-[clamp(34px,5vw,58px)] font-extrabold leading-[1.02] tracking-[-0.03em]">
-                    Vrijdag om <span className="text-accent">16.00 uur</span> gesloten
+                <Image src="/brandbook/sterker-logo.webp" alt="" width={412} height={118} className="h-auto w-[150px] sm:w-[190px]" />
+                <div className="rounded-[14px] bg-[#0B3A6B] p-5 text-white sm:p-7">
+                  <p className="m-0 font-display text-[clamp(26px,3.6vw,42px)] font-extrabold leading-[1.05] tracking-[-0.02em]">
+                    Hoeveel kg wasmachine <span className="text-[#6CB8FF]">heb ik nodig?</span>
                   </p>
-                  <p className="m-0 mt-4 text-[17px] text-white/75">Vanaf zaterdag zijn we weer open.</p>
+                  <p className="m-0 mt-4 text-[clamp(14px,1.6vw,17px)] text-white/80">
+                    1 persoon 7 kg &middot; 2 personen 8 kg &middot; 3 tot 4 personen 9 kg &middot; 5 of meer 10 kg
+                  </p>
                 </div>
-                <div className="h-1 w-24 rounded bg-accent" aria-hidden="true" />
+                <p className="m-0 text-[clamp(13px,1.5vw,16px)] font-bold text-[#0B3A6B]">Betrouwbaar in elk huis &middot; 085 0602717</p>
               </div>
               <figcaption className="mt-3 text-[15px] leading-[1.5] text-[#2A3A54]">
-                Dezelfde klus met het brandbook van het bureau. Beide posters zijn een voorbeeld met een verzonnen merk.
+                Dezelfde uiting met het brandbook: vaste kleuren, een vraag, het antwoord en de pay-off. Voorbeeld, nog niet door Sterker gezien.
               </figcaption>
             </figure>
+          </div>
+          <div className="mt-10 grid gap-8 border-t border-border pt-8 lg:grid-cols-2">
+            <ul className={`m-0 list-none space-y-3 p-0 ${tekst}`}>
+              <li>Vijf dingen vragen tegelijk om aandacht: kop, pictogrammen, foto, voordelen en telefoonnummer.</li>
+              <li>Een beeld dat er elke keer anders uitziet, ook als het logo klopt.</li>
+              <li>Niemand heeft gecontroleerd of het bij het merk past.</li>
+            </ul>
+            <ul className={`m-0 list-none space-y-3 p-0 ${tekst}`}>
+              <li>Eén vraag en het antwoord, in de vaste kleuren van het merk.</li>
+              <li>Logo en pay-off komen uit het brandbook, niet uit een prompt.</li>
+              <li>De medewerker past alleen aan wat het bureau heeft vrijgegeven.</li>
+            </ul>
           </div>
         </div>
       </section>
