@@ -53,6 +53,22 @@ export default function RethinkBrandbook() {
 
       <section className="px-6 pb-24 pt-12">
         <div className="mx-auto max-w-[1152px]">
+          <figure className="m-0 mb-16 max-w-[760px]">
+            <div className="overflow-hidden rounded-[14px] border border-border">
+              <Image
+                src="/brandbook/voor-poster.webp"
+                alt="Twee posters achter glas over een verbouwing, in het Engels en het Nederlands, met 'Fuck AI' erop geschreven. Logo's zijn onscherp gemaakt."
+                width={1600}
+                height={1200}
+                sizes="(min-width: 1024px) 760px, 100vw"
+                className="h-auto w-full"
+              />
+            </div>
+            <figcaption className="mt-3 text-[15px] leading-[1.5] text-[#2A3A54]">
+              Een verbouwingsposter van een grote keten, in twee talen met AI gemaakt. Iemand schreef er een reactie op. Dit gebeurt als
+              een vestiging zelf een uiting maakt zonder de kaders van het merk.
+            </figcaption>
+          </figure>
           <h2 className="m-0 max-w-[22ch] font-display font-extrabold text-primary" style={h2Stijl}>
             Van dit, naar dit
           </h2>
