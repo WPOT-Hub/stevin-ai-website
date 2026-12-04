@@ -15,6 +15,29 @@ import { BRANCHES, STEVIN_PAKKET_JAAR, WERKSPOT_LEADPRIJS, type Branche } from '
 // NIET nagekeken: hoeveel bedrijven dezelfde aanvraag krijgen (Werkspot noemt
 // geen aantal, bureaus noemen 3 tot 5 zonder bron).
 
+const WAT_WE_DOEN = [
+  {
+    t: '1. Bekend worden',
+    d: 'Mensen in je regio kennen je naam al voordat ze je nodig hebben. Met advertenties op Google, Facebook en Instagram, en een Google-profiel dat klopt.',
+  },
+  {
+    t: '2. Vergeleken worden',
+    d: 'Iemand legt drie vakmensen naast elkaar. Wie de beste reviews heeft, foto\'s van echt werk en een duidelijke prijsindicatie, wint. Dat zetten we op je site en je profiel.',
+  },
+  {
+    t: '3. Gekozen worden',
+    d: 'Bellen, appen of een formulier: elke aanvraag komt op een plek binnen en krijgt snel antwoord. Wie een dag moet wachten, belt een ander.',
+  },
+  {
+    t: '4. Terugkomen',
+    d: 'Een tevreden klant belt je weer voor de volgende klus. We sturen op het goede moment vanzelf een berichtje, zoals een onderhoudsherinnering.',
+  },
+  {
+    t: '5. Doorvertellen',
+    d: 'Na elke klus krijgt je klant vanzelf een appje of mail met de vraag om een review, met een directe link. Je score groeit zonder dat jij eraan hoeft te denken.',
+  },
+]
+
 export default function RethinkWerkspot({ branche }: { branche: Branche }) {
   const VRAGEN = [
     {
@@ -102,6 +125,18 @@ export default function RethinkWerkspot({ branche }: { branche: Branche }) {
             rechtstreeks naar Google of Meta, vanaf je eigen account. Wij beloven geen aantal aanvragen. De rekensom laat zien hoeveel
             opdrachten een eigen kanaal moet opleveren om voor jou uit te kunnen, en de eerste maand is op ons risico.
           </p>
+        </div>
+      </section>
+
+      <section className="px-6" style={{ paddingBottom: 96 }}>
+        <div className="mx-auto max-w-[1152px]">
+          <h2 className="m-0 max-w-[22ch] font-display font-extrabold text-primary" style={h2Stijl}>
+            Wat we voor je doen, van eerste keer gezien tot doorverteld.
+          </h2>
+          <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
+            Werkspot zit alleen bij stap 3. Wij regelen de hele weg, en automatiseren wat elke keer hetzelfde gaat.
+          </p>
+          <Punten items={WAT_WE_DOEN} kolommen={3} />
         </div>
       </section>
 
