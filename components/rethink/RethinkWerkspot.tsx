@@ -22,12 +22,16 @@ export default function RethinkWerkspot({ branche }: { branche: Branche }) {
       a: `Nee. Werkspot levert ${branche.naam} aanvragen en je betaalt pas als de klant zijn gegevens deelt. Dat is een logische manier om werk te krijgen. Het gaat om wat je er na een jaar aan overhoudt. Reviews op Werkspot staan op Werkspot.`,
     },
     {
+      v: 'Is Stevin.AI een ander leadplatform?',
+      a: 'Nee. Wij verkopen geen aanvragen. We zetten je eigen advertenties, je Google-profiel en je site zo neer dat aanvragen bij jou binnenkomen, en we meten welke daarvan een opdracht werden. Wat je opbouwt staat op jouw naam.',
+    },
+    {
       v: 'Moet ik stoppen met Werkspot?',
       a: 'Nee, niet meteen. Stop pas als een eigen kanaal aanvragen levert, zodat je agenda niet leeg komt. De rekensom laat zien hoeveel opdrachten dat per maand moeten zijn.',
     },
     {
       v: 'Hoe snel levert een eigen kanaal iets op?',
-      a: 'Langzamer dan een gekochte lead. Advertenties kunnen binnen enkele weken aanvragen geven. Vindbaarheid in Google en reviews bouw je over maanden. Daarom raden we aan het naast Werkspot te laten lopen.',
+      a: 'Langzamer dan een gekochte lead. Advertenties kunnen binnen enkele weken aanvragen geven. Vindbaarheid in Google en reviews bouw je over maanden. Laat het de eerste maanden naast Werkspot lopen.',
     },
     {
       v: 'Wat als het niet werkt?',
@@ -51,7 +55,7 @@ export default function RethinkWerkspot({ branche }: { branche: Branche }) {
           <p className="m-0">
             Een lead kopen geeft zekerheid. Er komen telefoonnummers binnen, elke maand. Maar stop je met betalen, dan stopt het ook.
             Na een jaar heb je geen eigen plek in Google, geen reviews op je eigen naam en geen lijst met klanten die jou kennen. Reken
-            hieronder uit wat een gewonnen opdracht je nu kost.
+            hieronder met je eigen cijfers uit wat een gewonnen opdracht je nu kost, en wat een eigen kanaal moet opleveren om goedkoper te zijn.
           </p>
         }
       />
@@ -84,6 +88,19 @@ export default function RethinkWerkspot({ branche }: { branche: Branche }) {
             bijgewerkt op 24 augustus 2026, gelezen op {WERKSPOT_LEADPRIJS.gelezen}). De prijs verschilt per opdracht en staat vast zodra je
             reageert. Een prijs per vak publiceren ze niet. De pakketprijs van Stevin.AI van {STEVIN_PAKKET_JAAR} euro per maand is exclusief
             btw en geldt bij een jaarcontract.
+          </p>
+        </div>
+      </section>
+
+      <section className="px-6" style={{ paddingBottom: 96 }}>
+        <div className="mx-auto max-w-[1152px]">
+          <h2 className="m-0 max-w-[22ch] font-display font-extrabold text-primary" style={h2Stijl}>
+            Geen ander leadplatform.
+          </h2>
+          <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
+            Je betaalt ons niet per aanvraag en niet per klik. Je betaalt een vast bedrag per maand, en je advertentiebudget gaat
+            rechtstreeks naar Google of Meta, vanaf je eigen account. Wij beloven geen aantal aanvragen. De rekensom laat zien hoeveel
+            opdrachten een eigen kanaal moet opleveren om voor jou uit te kunnen, en de eerste maand is op ons risico.
           </p>
         </div>
       </section>
