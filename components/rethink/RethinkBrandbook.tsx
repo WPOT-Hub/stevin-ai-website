@@ -37,7 +37,7 @@ export default function RethinkBrandbook() {
       <section className="px-6 pb-8 pt-20 sm:pt-24">
         <div className="mx-auto max-w-[1152px]">
           <p className="m-0 max-w-[820px] font-display text-[22px] font-bold leading-[1.45] text-primary sm:text-[26px]">
-            Je kent ze wel, de marketeers die proberen te scoren over de rug van een lokale vestiging met een functionele poster aan de deur.
+            Je kent ze wel, de marketeers die proberen te scoren over de rug van een lokale vestiging met een functionele, met AI gemaakte poster aan de deur.
           </p>
           <p className={`m-0 mt-5 max-w-[720px] ${tekst}`}>
             Niet elke vestigingsmanager of vloermedewerker heeft tijd en kunde voor een merkstijl. Dat begrijpen wij, en daar hebben we de
