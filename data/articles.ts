@@ -38,6 +38,27 @@ export interface Article {
 
 const allArticles: Article[] = [
 {
+  "slug": "black-friday-2026-de-piek-werd-kleiner-de-maand-groter",
+  "format": "dispatch",
+  "edition": "469",
+  "category": "Markt",
+  "title": "Black Friday 2026: de piek werd kleiner, de maand groter",
+  "dek": "Op de vrijdag zelf werd er in Nederland minder afgerekend dan vorig jaar, over november groeide het wel. Wat de cijfers zeggen, wat wij bij een webwinkel zagen en wat je voor 2027 kunt verwachten.",
+  "publishedAt": "2026-12-03",
+  "readMinutes": 6,
+  "source": {
+    "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+    "name": "Adobe"
+  },
+  "author": {
+    "name": "Stevin Journal",
+    "role": "Redactie"
+  },
+  "posterStyle": "solid",
+  "posterTag": "MARKT",
+  "posterTopic": "Black Friday 2026: de piek werd kleiner"
+},
+{
   "slug": "wordpress-in-2026-voorbij-of-veiliger",
   "format": "dispatch",
   "edition": "468",

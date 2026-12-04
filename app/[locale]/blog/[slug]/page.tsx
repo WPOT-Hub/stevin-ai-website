@@ -1568,6 +1568,47 @@ function DispatchPerspective({ slug }: { slug: string }) {
 }
 
 const DISPATCH_BODIES: Record<string, React.ReactNode> = {
+  'black-friday-2026-de-piek-werd-kleiner-de-maand-groter': (
+    <>
+<p className="lead-para">Black Friday viel in 2026 op vrijdag 27 november, Cyber Monday op maandag 30 november. In Nederland werd er op die vrijdag twee keer zoveel afgerekend als op een gewone vrijdag. Een jaar eerder was dat 2,2 keer. De dag zelf werd kleiner, de periode eromheen groter. Hieronder staan de cijfers, onze eigen cijfers van een webwinkel en wat je ervan kunt verwachten voor 2027.</p>
+<h2>Wat gebeurde er op Black Friday 2026?</h2>
+<p>Volgens Adyen, de betalingsverwerker, werd er op Black Friday twee keer zoveel afgerekend in winkels en webshops als op een gewone vrijdag. Het aantal transacties lag 46 procent hoger, tegen 52 procent in 2025. Dat meldde <a href="https://www.accountant.nl/nieuws/2026/11/betaalpiek-op-black-friday-kleiner-dan-vorig-jaar/" target="_blank" rel="noopener noreferrer">ANP</a>.</p>
+<p>Online was de piek het zwakst. In de winkelstraat lagen de verkopen bijna de helft boven een gewone vrijdag. Elektronica groeide het hardst, met 271 procent meer betaalvolume. Speelgoed en digitale games hadden 14 procent minder transacties dan op een gewone vrijdag.</p>
+<p>Het gemiddelde bedrag per online betaling was 68,04 euro, tegen 66,49 euro vorig jaar. In winkels was het 40,80 euro, tegen 40,19 euro.</p>
+<p>Ook de kopers zelf waren minder enthousiast. In het consumentenonderzoek van <a href="https://www.abnamro.nl/nl/zakelijk/insights/sectoren-en-trends/retail/black-friday-wordt-black-november-met-minder-enthousiasme.html" target="_blank" rel="noopener noreferrer">ABN AMRO en Q&amp;A Retail</a> onder 1.969 Nederlanders verwacht 57 procent iets te kopen op Black Friday of Cyber Monday, 3 procentpunt minder dan een jaar eerder. Het aandeel dat de actiedagen &quot;geweldig&quot; vindt, daalde van 31 naar 23 procent. Het aandeel dat door een aanbieding iets kocht dat het niet gepland had, daalde van 43 naar 36 procent.</p>
+<h2>Hoe zat het met de orders en de omzet?</h2>
+<p>ProfitMetrics meet winst per order bij webwinkels, vooral in Scandinavie en West-Europa. Het aantal orders op Black Friday lag bij hen <a href="https://ppc.land/black-friday-orders-drop-10-8-at-shops-profitmetrics-tracks/" target="_blank" rel="noopener noreferrer">10,8 procent lager</a> dan op Black Friday 2025, in alle 24 uren van de dag. De donderdag ervoor lag wel hoger dan een jaar eerder.</p>
+<p>In hun <a href="https://adoptimizr.nl/black-friday-2026-cijfers-prestaties/" target="_blank" rel="noopener noreferrer">novembercijfers</a> bleef de omzet op Black Friday gelijk (0,0 procent) en steeg de omzet per order met 10,2 procent. Op Cyber Monday stegen de orders met 28,9 procent en de omzet met 32,1 procent. Over de hele maand stegen de orders met 8,0 procent en de omzet met 10,7 procent.</p>
+<p>Het aandeel van de Black Week (23 tot en met 29 november) in de orders van november daalde van 37,7 naar 34,8 procent. Het advertentiebudget groeide in november met 19,7 procent, bijna twee keer zo hard als de omzet. De ROAS daalde met 7,5 procent.</p>
+<h2>Hoe was Cyber Monday?</h2>
+<p>Voor Nederland zijn er nog geen cijfers. In de Verenigde Staten gaven consumenten volgens <a href="https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record" target="_blank" rel="noopener noreferrer">Adobe</a> 15,6 miljard dollar online uit op Cyber Monday, 9,5 procent meer dan vorig jaar. Black Friday kwam daar op 13,1 miljard dollar (plus 11,1 procent), de hele Cyber Week op 48,6 miljard dollar (plus 9,9 procent). Mobiel was goed voor 59,0 procent van de online verkoop.</p>
+<h2>Wat zagen wij bij een webwinkel van een klant?</h2>
+<p>Bij een webwinkel waar wij de meting beheren, tellen we bestellingen in het winkelsysteem zelf. Google Analytics miste daar van 23 september tot 21 oktober 17 procent van de bestellingen.</p>
+<p>Van 1 tot en met 22 november kwamen er gemiddeld 8,7 bestellingen per dag binnen. Op Black Friday waren het er 19, op Cyber Monday 18. Dat is 2,2 en 2,1 keer het gemiddelde. Zaterdag 28 november waren het er 5, zondag 9.</p>
+<p>Over de acht dagen van 23 tot en met 30 november kwamen er 99 bestellingen binnen, 12,4 per dag. Dat is 1,4 keer het gemiddelde van 1 tot en met 22 november. De advertentiekosten per dag lagen in die week 17 procent lager dan daarvoor. De advertentiekosten per bestelling daalden daardoor met 41 procent.</p>
+<p>Black Friday was niet de enige verandering in die weken. Sinds 21 november liep er een nieuwe klikcampagne en in de zoekadvertenties stond 10 procent korting. Hoeveel van de stijging van de actie zelf komt, kunnen we niet vaststellen. Vorig jaar is niet te vergelijken: de winkel had toen een andere eigenaar en geen betaalde advertenties.</p>
+<h2>Wat kun je in 2027 verwachten?</h2>
+<p>Black Friday 2027 valt op vrijdag 26 november, Cyber Monday op maandag 29 november. Wat hieronder staat is onze verwachting op basis van de cijfers hierboven.</p>
+<p>De actieperiode wordt een maand. ABN AMRO noemt het zelf &quot;Black November&quot;. Het aandeel van de Black Week in de orders van november daalde, en de donderdag voor Black Friday lag hoger dan vorig jaar. Plan 2027 als een maand met twee pieken, niet als een dag.</p>
+<p>Advertenties worden duurder per euro omzet. In november groeide het budget bijna twee keer zo hard als de omzet. Wie in 2027 alleen op ROAS stuurt, merkt dat pas in de maand erna. Stuur op wat er na de korting overblijft.</p>
+<p>AI-assistenten worden een eigen herkomst van bezoekers. Het verkeer vanuit AI-bronnen naar Amerikaanse webwinkels steeg op Cyber Monday met 91 procent en converteerde volgens Adobe 72 procent beter dan ander verkeer. Voor Nederland is dat niet gemeten. Bij de webwinkel hierboven kwamen in de 28 dagen tot half oktober 6 van de 193 aankopen in Google Analytics binnen via een AI-assistent. Dat is klein, en het staat apart in je cijfers als je ernaar kijkt.</p>
+<p>De klant kijkt kritischer. Volgens Thuiswinkel.org, via <a href="https://www.accountant.nl/nieuws/2026/9/nederlanders-geven-minder-uit-per-onlineaankoop/" target="_blank" rel="noopener noreferrer">ANP</a>, daalde het gemiddelde bestelbedrag in de eerste helft van 2026 voor het eerst sinds de coronaperiode, met 3 procent naar 100 euro. Een smartphone is goed voor bijna de helft van de aankopen, met een gemiddelde van 80 euro tegen 126 euro op een laptop of desktop. Een actie die in een paar tikken is afgerekend en een reden heeft, werkt beter dan een percentage alleen.</p>
+<p>En de betaalknop verandert. iDEAL gaat stap voor stap over naar Wero. Volgens <a href="https://ideal.nl/en/ideal-vanaf-2026-stapsgewijs-over-naar-wero" target="_blank" rel="noopener noreferrer">iDEAL zelf</a> zijn uiterlijk eind 2027 alle webwinkels overgezet. Op Black Friday 2027 kan je klant dus een ander logo zien dan nu. Vraag je betaalprovider wanneer jouw winkel aan de beurt is.</p>
+<h2>Wat doe je nu?</h2>
+<p>Haal deze week de orders per dag van 1 november tot en met 2 december uit je winkelsysteem, niet alleen uit Analytics. Kijk of je een piek had op vrijdag en maandag en wat er tussen die dagen gebeurde. Reken per actie uit wat er na korting aan brutowinst overbleef. Zet dat naast je advertentiekosten van november. Zo zie je of je 2027 moet plannen als een dag, een week of een maand.</p>
+<h2>Veelgestelde vragen</h2>
+<h3>Wanneer is Black Friday 2027?</h3>
+<p>Black Friday 2027 valt op vrijdag 26 november, de dag na Thanksgiving in de Verenigde Staten. Cyber Monday valt op maandag 29 november.</p>
+<h3>Was Black Friday 2026 een succes?</h3>
+<p>Dat hangt af van wat je meet. In Nederland werd er op de dag zelf twee keer zoveel afgerekend als op een gewone vrijdag, maar minder dan in 2025. Bij webwinkels in de ProfitMetrics-cijfers daalden de orders op de vrijdag, terwijl november als maand in orders en omzet groeide.</p>
+<h3>Moet een kleine webshop meedoen aan Black Friday?</h3>
+<p>Alleen als de actie na korting nog marge overlaat. In de ProfitMetrics-cijfers steeg de brutowinst op Black Friday met 2,0 procent terwijl de orders daalden, omdat de omzet per order steeg. Reken vooraf wat er overblijft.</p>
+<h3>Wat is er veranderd aan iDEAL?</h3>
+<p>iDEAL wordt vanaf 2026 stap voor stap Wero. Consumenten zien eerst een gecombineerd logo en later alleen de naam Wero. Uiterlijk eind 2027 zijn alle webwinkels overgezet. De bank kiezen en de betaling goedkeuren blijft hetzelfde.</p>
+<h2>Wat wij ervan vinden</h2>
+<p>Cijfers van betaalverwerkers en platforms zeggen iets over hun eigen klanten, niet over alle Nederlandse winkels. Jouw eigen cijfers zijn belangrijker. Wij zetten de meting op jouw eigen naam en naast je winkelsysteem, zodat je na een actie weet wat het je heeft opgeleverd en niet alleen wat het platform meldt.</p>
+    </>
+  ),
   'wordpress-in-2026-voorbij-of-veiliger': (
     <>
 <p className="lead-para">Is WordPress voorbij? Nee. Automattic, het bedrijf achter WordPress.com, lanceerde op 9 november Spacefast, een dienst om websites en apps die een AI assistent bouwt meteen online te zetten. Nergens zegt Automattic dat WordPress als CMS afloopt. Wat wel klopt: WordPress heeft een onderhoudsprobleem in de plugins, en dat probleem wordt groter nu aanvallers AI gebruiken. Voor een ondernemer is de vraag daarom niet welk systeem je kiest, maar wie het bijhoudt en wie de sleutel heeft.</p>
