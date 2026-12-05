@@ -1,4 +1,5 @@
 import Image from 'next/image'
+import { User } from 'lucide-react'
 import { DonkerBlok, Kennismaken, PaginaKop, Punten, h2Stijl, tekst } from './RethinkBlokken'
 
 // /brandbook (W-972). Tekst van Koen, 4 dec 2026. Nog niet live: Koen leest
@@ -26,6 +27,13 @@ const KADERS = [
   { t: 'Waar marketing eerst meekijkt', d: 'Een nieuwe aanbieding of campagneclaim.' },
 ]
 
+const MATEN = [
+  { kg: 7, n: 1, wie: '1 persoon' },
+  { kg: 8, n: 2, wie: '2 personen' },
+  { kg: 9, n: 3, wie: '3 tot 4' },
+  { kg: 10, n: 4, wie: '5 of meer' },
+]
+
 const FOUT = [
   'Vijf dingen vragen tegelijk om aandacht: kop, pictogrammen, foto, voordelen en telefoonnummer.',
   'Een beeld dat er elke keer anders uitziet, ook als het logo klopt.',
@@ -33,8 +41,8 @@ const FOUT = [
 ]
 
 const GOED = [
-  'Eén vraag en het antwoord, in de vaste kleuren van het merk.',
-  'Logo en pay-off komen uit het brandbook, niet uit een prompt.',
+  'Eén vraag en in één oogopslag het antwoord: vier maten, vier getallen.',
+  'Logo, kleuren en lettertype komen uit het brandbook, niet uit een prompt.',
   'De medewerker past alleen aan wat het bureau heeft vrijgegeven.',
 ]
 
@@ -130,20 +138,38 @@ export default function RethinkBrandbook() {
 
             <figure className="m-0">
               <div
-                className="relative flex aspect-[4/3] flex-col justify-between overflow-hidden rounded-[14px] border border-border bg-white p-6 sm:p-8"
+                className="relative flex aspect-[4/3] flex-col overflow-hidden rounded-[14px] border border-border bg-white"
                 role="img"
-                aria-label="Voorbeeldposter in de huisstijl van Sterker Witgoed: Hoeveel kg wasmachine heb ik nodig, met vier gezinsmaten en het telefoonnummer"
+                aria-label="Voorbeeld in de huisstijl van Sterker Witgoed: Hoeveel kg wasmachine heb ik nodig, met vier gezinsmaten van 7 tot 10 kg"
               >
-                <Image src="/brandbook/sterker-logo.webp" alt="" width={412} height={118} className="h-auto w-[150px] sm:w-[190px]" />
-                <div className="rounded-[14px] bg-[#0B3A6B] p-5 text-white sm:p-7">
-                  <p className="m-0 font-display text-[clamp(26px,3.6vw,42px)] font-extrabold leading-[1.05] tracking-[-0.02em]">
-                    Hoeveel kg wasmachine <span className="text-[#6CB8FF]">heb ik nodig?</span>
+                <div className="flex flex-1 flex-col justify-between px-[6%] pb-[4%] pt-[5%]">
+                  <Image src="/brandbook/sterker-logo.webp" alt="" width={824} height={236} className="h-auto w-[34%]" />
+                  <p className="m-0 font-display text-[clamp(22px,3.3vw,40px)] font-extrabold leading-[1.04] tracking-[-0.025em] text-[#0A2A52]">
+                    Hoeveel kg wasmachine
+                    <br />
+                    <span className="text-[#1565C0]">heb ik nodig?</span>
                   </p>
-                  <p className="m-0 mt-4 text-[clamp(14px,1.6vw,17px)] text-white/80">
-                    1 persoon 7 kg &middot; 2 personen 8 kg &middot; 3 tot 4 personen 9 kg &middot; 5 of meer 10 kg
-                  </p>
+                  <div className="grid grid-cols-4 gap-[3%]">
+                    {MATEN.map((m) => (
+                      <div key={m.kg} className="rounded-[10px] bg-[#EEF4FB] px-2 py-[10%] text-center">
+                        <div className="flex h-4 items-end justify-center gap-px text-[#1565C0] sm:h-5">
+                          {Array.from({ length: m.n }).map((_, i) => (
+                            <User key={i} className="h-full w-auto" strokeWidth={2.4} aria-hidden="true" />
+                          ))}
+                        </div>
+                        <p className="m-0 mt-1 font-display text-[clamp(22px,3.2vw,40px)] font-extrabold leading-none tracking-[-0.03em] text-[#0A2A52]">
+                          {m.kg}
+                          <span className="ml-0.5 text-[0.45em] font-bold tracking-normal">kg</span>
+                        </p>
+                        <p className="m-0 mt-1.5 text-[clamp(10px,1.15vw,14px)] leading-tight text-[#3B5373]">{m.wie}</p>
+                      </div>
+                    ))}
+                  </div>
                 </div>
-                <p className="m-0 text-[clamp(13px,1.5vw,16px)] font-bold text-[#0B3A6B]">Betrouwbaar in elk huis &middot; 085 0602717</p>
+                <div className="flex items-center justify-between bg-[#0A2A52] px-[6%] py-[3.2%] text-[clamp(11px,1.3vw,15px)] text-white">
+                  <span className="font-bold">Refurbished met garantie</span>
+                  <span className="text-white/75">Advies? Bel 085 0602717</span>
+                </div>
               </div>
               <figcaption className="mt-3 text-[15px] leading-[1.5] text-[#2A3A54]">
                 Dezelfde uiting met het brandbook. Voorbeeld, nog niet door Sterker gezien.
