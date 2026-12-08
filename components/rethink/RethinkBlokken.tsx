@@ -95,7 +95,7 @@ export function PaginaKop({
           style={{ ...h2Stijl, fontSize: 'clamp(34px, 4vw, 56px)' }}
         >
           {kop}
-          {accent ? <span className="text-accent"> {accent}</span> : null}
+          {accent ? ` ${accent}` : null}
         </h1>
         <div className={`m-0 mt-6 max-w-[680px] ${tekst}`}>{lede}</div>
         {knop ? (

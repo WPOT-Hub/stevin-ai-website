@@ -36,7 +36,7 @@ export default function TemplateSlider({ items, viewLabel }: { items: Template[]
             <span className="h-3 w-3 rounded-full bg-[#e2ddd3]" />
           </div>
           <div className="mx-auto flex max-w-[60%] items-center gap-2 truncate rounded-md bg-white px-3 py-1 text-[12px] text-muted ring-1 ring-border">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#00D4A0]" /> {domain}
+            <span className="h-1.5 w-1.5 rounded-full bg-[#3D8EFF]" /> {domain}
           </div>
           <a href={cur.url} target="_blank" rel="noopener" className="text-muted transition-colors hover:text-primary" aria-label={`${cur.name} openen`}>
             <ExternalLink className="h-4 w-4" />

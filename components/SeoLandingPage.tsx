@@ -38,7 +38,7 @@ export default function SeoLandingPage({ page }: { page: SeoLandingPageContent }
             style={{ fontWeight: 700, fontSize: 'clamp(40px, 4.6vw, 64px)', maxWidth: '20ch' }}
           >
             {page.h1}<br />
-            <span className="text-[#3D8EFF]">{page.h1Accent}</span>
+            <span>{page.h1Accent}</span>
           </h1>
           <p className="text-white/60 leading-[1.55]" style={{ fontSize: '20px', maxWidth: '640px', marginTop: '32px' }}>
             {page.sub}
@@ -172,7 +172,7 @@ export default function SeoLandingPage({ page }: { page: SeoLandingPageContent }
               </ul>
             </div>
             <div className="lg:pt-[140px]">
-              <p className="text-[#00D4A0] text-[13px] font-display font-bold tracking-[0.08em] uppercase mb-6">
+              <p className="text-[#3D8EFF] text-[13px] font-display font-bold tracking-[0.08em] uppercase mb-6">
                 {page.ctaSlot.eyebrow}
               </p>
               <h3
