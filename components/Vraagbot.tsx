@@ -221,9 +221,9 @@ export default function Vraagbot() {
           type="button"
           onClick={openen}
           aria-label={t.open}
-          className="vraagbot-knop fixed bottom-24 right-4 z-50 flex items-center gap-2 rounded-full border border-[#d6dde8] bg-white px-4 py-3 text-[14px] font-medium text-[#1f2933] shadow-[0_8px_24px_rgba(15,23,42,0.18)] transition hover:border-[#3c8eff] lg:bottom-6 lg:right-6"
+          className="vraagbot-knop fixed bottom-24 right-4 z-50 flex items-center gap-2 rounded-full border border-[#d6dde8] bg-white px-4 py-3 text-[14px] font-medium text-[#1f2933] shadow-[0_8px_24px_rgba(15,23,42,0.18)] transition hover:border-[#3D8EFF] lg:bottom-6 lg:right-6"
         >
-          <MessageCircle className="h-4 w-4 text-[#3c8eff]" aria-hidden />
+          <MessageCircle className="h-4 w-4 text-[#3D8EFF]" aria-hidden />
           {/* Een pagina met een eigen belbalk onderaan kan dit label, of de hele knop, op telefoons verbergen (ps5-actie). */}
           <span className="vraagbot-label">{t.open}</span>
         </button>
@@ -244,19 +244,19 @@ export default function Vraagbot() {
           <div ref={lijst} className="flex-1 space-y-3 overflow-y-auto bg-[#f7f8fa] px-4 py-4 text-[14px] leading-relaxed" aria-live="polite">
             {berichten.map((b, i) => (
               <div key={i} className={b.van === 'bezoeker' ? 'flex justify-end' : ''}>
-                <div className={b.van === 'bezoeker' ? 'max-w-[85%] rounded-[12px] bg-[#3c8eff] px-3 py-2 text-white' : 'max-w-[90%] rounded-[12px] border border-[#d6dde8] bg-white px-3 py-2'}>
+                <div className={b.van === 'bezoeker' ? 'max-w-[85%] rounded-[12px] bg-[#3D8EFF] px-3 py-2 text-white' : 'max-w-[90%] rounded-[12px] border border-[#d6dde8] bg-white px-3 py-2'}>
                   {b.tekst}
                 </div>
                 {b.knoppen && !formulier && (
                   <div className="mt-2 flex flex-wrap gap-2">
-                    <button type="button" onClick={() => naarMens('formulier')} className="rounded-full border border-[#d6dde8] bg-white px-3 py-1.5 text-[13px] hover:border-[#3c8eff]">
+                    <button type="button" onClick={() => naarMens('formulier')} className="rounded-full border border-[#d6dde8] bg-white px-3 py-1.5 text-[13px] hover:border-[#3D8EFF]">
                       {t.gegevens}
                     </button>
-                    <a href={TELEFOON.tel} onClick={() => naarMens('bellen')} className="inline-flex items-center gap-1 rounded-full border border-[#d6dde8] bg-white px-3 py-1.5 text-[13px] hover:border-[#3c8eff]">
+                    <a href={TELEFOON.tel} onClick={() => naarMens('bellen')} className="inline-flex items-center gap-1 rounded-full border border-[#d6dde8] bg-white px-3 py-1.5 text-[13px] hover:border-[#3D8EFF]">
                       <Phone className="h-3.5 w-3.5" aria-hidden />
                       {t.bel}
                     </a>
-                    <a href={whatsapp} target="_blank" rel="noopener noreferrer" onClick={() => pushDataLayerEvent('chat_naar_whatsapp')} className="rounded-full border border-[#d6dde8] bg-white px-3 py-1.5 text-[13px] hover:border-[#3c8eff]">
+                    <a href={whatsapp} target="_blank" rel="noopener noreferrer" onClick={() => pushDataLayerEvent('chat_naar_whatsapp')} className="rounded-full border border-[#d6dde8] bg-white px-3 py-1.5 text-[13px] hover:border-[#3D8EFF]">
                       {t.whatsapp}
                     </a>
                   </div>
@@ -291,9 +291,9 @@ export default function Vraagbot() {
                 maxLength={500}
                 placeholder={t.plaats}
                 aria-label={t.plaats}
-                className="min-w-0 flex-1 rounded-full border-2 border-[#9aa8bb] bg-white px-3 py-2 text-[16px] text-[#1f2933] placeholder:text-[#5b6675] sm:text-[14px] outline-none focus:border-[#3c8eff]"
+                className="min-w-0 flex-1 rounded-full border-2 border-[#9aa8bb] bg-white px-3 py-2 text-[16px] text-[#1f2933] placeholder:text-[#5b6675] sm:text-[14px] outline-none focus:border-[#3D8EFF]"
               />
-              <button type="submit" disabled={bezig || !invoer.trim()} aria-label={t.stuur} className="rounded-full bg-[#3c8eff] p-2.5 text-white disabled:bg-[#9cc3ff]">
+              <button type="submit" disabled={bezig || !invoer.trim()} aria-label={t.stuur} className="rounded-full bg-[#3D8EFF] p-2.5 text-white disabled:bg-[#9cc3ff]">
                 <Send className="h-4 w-4" aria-hidden />
               </button>
             </form>
@@ -363,7 +363,7 @@ function Gegevens({ taal, gesprekId, terug, gelukt }: { taal: Taal; gesprekId: s
     }
   }
 
-  const veld = 'w-full rounded-[12px] border border-[#d6dde8] bg-white px-3 py-2 text-[16px] sm:text-[14px] outline-none focus:border-[#3c8eff]'
+  const veld = 'w-full rounded-[12px] border border-[#d6dde8] bg-white px-3 py-2 text-[16px] sm:text-[14px] outline-none focus:border-[#3D8EFF]'
   return (
     <form
       onSubmit={(e) => {
@@ -385,7 +385,7 @@ function Gegevens({ taal, gesprekId, terug, gelukt }: { taal: Taal; gesprekId: s
       {melding && <p className="text-[12px] text-[#d23f57]">{melding}</p>}
       <div className="flex items-center justify-between">
         <button type="button" onClick={terug} className="text-[12px] text-slate-500 underline">{t.terug}</button>
-        <button type="submit" disabled={bezig || !naam.trim() || (!email.trim() && !telefoon.trim()) || !akkoord} className="rounded-full bg-[#3c8eff] px-4 py-2 text-[13px] font-medium text-white disabled:opacity-40">
+        <button type="submit" disabled={bezig || !naam.trim() || (!email.trim() && !telefoon.trim()) || !akkoord} className="rounded-full bg-[#3D8EFF] px-4 py-2 text-[13px] font-medium text-white disabled:opacity-40">
           {t.verstuur}
         </button>
       </div>
