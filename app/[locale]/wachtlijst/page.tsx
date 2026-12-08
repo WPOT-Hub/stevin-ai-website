@@ -33,7 +33,7 @@ export default async function WaitlistPage({ params }: Props) {
             style={{ fontSize: 'clamp(34px, 4vw, 56px)', letterSpacing: '-0.03em', lineHeight: '1.08', maxWidth: '16ch' }}
           >
             {t('hero_h1')}{' '}
-            <span className="text-accent">{t('hero_h1_accent')}</span>
+            <span>{t('hero_h1_accent')}</span>
           </h1>
 
           <p

@@ -6909,7 +6909,7 @@ const allArticles: Article[] = [
     author: { name: 'Stevin Journal', role: 'Redactie' },
     posterStyle: 'gradient' as const,
     posterTag: 'OBSERVATIE',
-    posterTopic: 'AI maakt mensen sneller. Organisaties worden er niet automatisch slimmer van.',
+    posterTopic: 'AI maakt mensen sneller. Het bedrijf niet slimmer.',
   },
   {
     slug: 'wk-2026-campagne-data-voorbereiding',

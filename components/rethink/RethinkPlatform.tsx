@@ -26,6 +26,49 @@ const LADDER = [
   { t: 'AI', d: 'Pas bovenop, niet eronder.' },
 ]
 
+// Pijlermodel uit de huisstijlgids (8 dec 2026, Koen: "lijkt me goed"): vier
+// pijlers als trechter met Retention als staart, Automation met het brein eronder.
+// Agentsregels alleen waar dat nu al voor klanten draait (Engagement: opvolging
+// en vaknieuws, Performance: bewaking). Brand en Retention krijgen er pas een als
+// het live is.
+const PIJLERS = [
+  { n: 'Brand', s: 'gekend worden', d: 'Bekend bij wie later klant wordt. Je meet bereik.', bg: 'bg-primary text-white', w: 'sm:w-full' },
+  { n: 'Engagement', s: 'warm houden', d: 'Tot ze willen kopen. Je meet wie terugkomt.', a: 'Volgen aanvragen op en schrijven vaknieuws.', bg: 'bg-accent text-white', w: 'sm:w-[86%]' },
+  { n: 'Performance', s: 'gevonden en gekozen', d: 'Wie nu zoekt, vindt jou. Je meet aanvragen en omzet.', a: 'Bewaken campagnes en budget, dag en nacht.', bg: 'border-2 border-border bg-white text-primary', w: 'sm:w-[72%]' },
+  { n: 'Retention', s: 'terugkomen', d: 'Klanten komen terug. Je meet herhaalaankopen.', bg: 'bg-primary text-white', w: 'sm:w-[92%]', staart: true },
+  { n: 'Automation', s: 'met het Stevin-brein', d: 'Onder alle vier. Het brein verbindt je data, de agents doen het werk.', bg: 'bg-[#E2EEFF] text-primary', w: 'sm:w-full' },
+]
+
+function Pijlers() {
+  return (
+    <section className="px-6" style={{ paddingTop: 32, paddingBottom: 104 }}>
+      <div className="mx-auto max-w-[1152px]">
+        <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          Vier pijlers, een brein eronder.
+        </h2>
+        <ol className="m-0 mt-12 grid list-none gap-4 p-0">
+          {PIJLERS.map((p) => (
+            <li key={p.n} className={`grid items-center gap-4 sm:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] sm:gap-10 ${p.staart ? 'mt-6' : ''}`}>
+              <div className={`mx-auto flex w-full flex-col items-center justify-center rounded-xl px-6 py-6 text-center ${p.bg} ${p.w}`}>
+                <span className="font-display text-[22px] font-extrabold uppercase leading-none" style={{ letterSpacing: '-0.02em' }}>{p.n}</span>
+                <span className="mt-1.5 text-[14px] opacity-75">{p.s}</span>
+              </div>
+              <div>
+                <p className={`m-0 ${tekst}`}>{p.d}</p>
+                {p.a ? (
+                  <p className="m-0 mt-2 flex items-baseline gap-3 text-[16px] leading-[1.5] text-primary">
+                    <span aria-hidden="true" className="relative -top-1 inline-block h-[3px] w-4 flex-none bg-accent" />
+                    <span><b className="font-display">Agents:</b> {p.a}</span>
+                  </p>
+                ) : null}
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  )
+}
 
 export default function RethinkPlatform() {
   return (
@@ -67,6 +110,8 @@ export default function RethinkPlatform() {
           </div>
         </div>
       </section>
+
+      <Pijlers />
 
       <DonkerBlok seed={41} label="De volgorde">
         <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-white" style={h2Stijl}>
