@@ -392,6 +392,14 @@
   {
    "van": "/blackfriday",
    "naar": "/black-friday"
+  },
+  {
+   "van": "/ps5-actie",
+   "naar": "/"
+  },
+  {
+   "van": "/ps5-actie-toegang",
+   "naar": "/"
   }
  ]
 }

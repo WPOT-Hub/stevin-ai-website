@@ -27,7 +27,7 @@ const LADDER = [
 ]
 
 // Pijlermodel uit de huisstijlgids (8 dec 2026, Koen: "lijkt me goed"): vier
-// pijlers als trechter met Retention als staart, Automation met het brein eronder.
+// pijlers als trechter met Retention als staart, het Stevin-brein (automation, agents en kennis) eronder.
 // Agentsregels alleen waar dat nu al voor klanten draait (Engagement: opvolging
 // en vaknieuws, Performance: bewaking). Brand en Retention krijgen er pas een als
 // het live is.
@@ -36,7 +36,7 @@ const PIJLERS = [
   { n: 'Engagement', s: 'warm houden', d: 'Tot ze willen kopen. Je meet wie terugkomt.', a: 'Volgen aanvragen op en schrijven vaknieuws.', bg: 'bg-accent text-white', w: 'sm:w-[86%]' },
   { n: 'Performance', s: 'gevonden en gekozen', d: 'Wie nu zoekt, vindt jou. Je meet aanvragen en omzet.', a: 'Bewaken campagnes en budget, dag en nacht.', bg: 'border-2 border-border bg-white text-primary', w: 'sm:w-[72%]' },
   { n: 'Retention', s: 'terugkomen', d: 'Klanten komen terug. Je meet herhaalaankopen.', bg: 'bg-primary text-white', w: 'sm:w-[92%]', staart: true },
-  { n: 'Automation', s: 'met het Stevin-brein', d: 'Onder alle vier. Het brein verbindt je data, de agents doen het werk.', bg: 'bg-[#E2EEFF] text-primary', w: 'sm:w-full' },
+  { n: 'Stevin-brein', s: 'automation, agents en kennis', d: 'Onder alle vier. Het brein verbindt je data, de agents doen het werk.', bg: 'bg-[#E2EEFF] text-primary', w: 'sm:w-full' },
 ]
 
 function Pijlers() {
