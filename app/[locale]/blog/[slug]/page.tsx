@@ -1568,6 +1568,24 @@ function DispatchPerspective({ slug }: { slug: string }) {
 }
 
 const DISPATCH_BODIES: Record<string, React.ReactNode> = {
+  'bitcoin-quantumcomputers-beveiliging': (
+    <>
+      <p className="lead-para">Tien Bitcoinontwikkelaars hebben op 7 december een ontwerp gedeeld voor nieuwe transactiebeveiliging. Ze willen dat Bitcoin ook beveiligd kan worden tegen toekomstige quantumcomputers, zonder dat alle wallets in één keer hoeven over te stappen. Het is een ontwerp, geen actieve upgrade. Voor je bestaande wallet verandert er door deze publicatie niets.</p>
+      <h2>Waarom denken Bitcoinontwikkelaars nu over nieuwe beveiliging na?</h2>
+      <p>Om bitcoin uit te geven, zet je wallet een digitale handtekening. Daarmee kan het netwerk controleren of je de transactie mag doen, zonder dat je je geheime sleutel deelt. De handtekeningen die Bitcoin nu gebruikt, vertrouwen op een wiskundig probleem dat voor gewone computers praktisch niet op te lossen is. Een krachtige genoeg quantumcomputer zou dat uitgangspunt kunnen veranderen.</p>
+      <p>Daar speelt ook ander nieuws doorheen. Anthropic en OpenAI meldden begin december vooruitgang in onderzoek naar bestaande cryptografie. Hun publieke verklaring toont niet aan dat de digitale handtekeningen van Bitcoin zijn gekraakt. Amerikaanse veiligheidsdiensten spreken evenmin van een onmiddellijke, grootschalige dreiging door de gemelde AI vooruitgang. Onderzoek naar cryptografie met AI en een aanval met een quantumcomputer zijn twee verschillende dingen.</p>
+      <p><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener noreferrer">Verklaring van Anthropic en OpenAI</a> · <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/" target="_blank" rel="noopener noreferrer">Verklaring van de Amerikaanse veiligheidsdiensten</a></p>
+      <h2>Wat willen de ontwikkelaars veranderen?</h2>
+      <p>Het ontwerp geeft toekomstige wallets twee manieren om een betaling te beveiligen. De eerste is SHRINCS, een nieuwe handtekeningmethode die steunt op een hashfunctie die Bitcoin al gebruikt. Die is bedoeld om ook tegen quantumcomputers bestand te zijn. De tweede is P‑521. Die is niet quantumbestendig, maar sluit beter aan op hoe wallets nu werken.</p>
+      <p>De tweede optie is dus een overgangspad. Wallets die dat pad gebruiken, moeten volgens de ontwerpers ook een route via SHRINCS bieden. Mocht het netwerk de conventionele optie later uitschakelen, dan blijft die tweede sleutel tot de betaling bruikbaar. Die afspraak gaat alleen over het voorgestelde type betaling, niet over het blokkeren of bevriezen van bestaande bitcoins.</p>
+      <h2>Moet je nu iets doen met je bitcoinwallet?</h2>
+      <p>Nee, niet vanwege dit ontwerp. Walletmakers en bewaarders moeten eerst laten zien dat de nieuwe techniek werkt. Een simpele test zegt meer dan een aankondiging: kun je een wallet herstellen met een back‑up en daarna nog steeds betalen via de nieuwe route? Zolang walletsoftware dat niet betrouwbaar kan, hebben gebruikers weinig aan een nieuwe techniek op papier.</p>
+      <p>Ook het netwerk moet een wijziging eerst accepteren en activeren. Daar is geen datum voor vastgesteld. Het verwante BIP 360 staat nog als concept in het openbare register. Dat is niet hetzelfde voorstel en ook geen bewijs dat deze overstap gaat gebeuren.</p>
+      <p><a href="https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki" target="_blank" rel="noopener noreferrer">Conceptvoorstel BIP 360</a></p>
+      <h2>Waar letten we bij Stevin op?</h2>
+      <p>Drie dingen: een formeel voorstel met code, een besluit over activering en geteste ondersteuning in wallets. Het eerste laat zien wat er gebouwd kan worden. Pas de laatste twee vertellen je wanneer er voor jou iets verandert.</p>
+    </>
+  ),
   'wordpress-in-2026-voorbij-of-veiliger': (
     <>
 <p className="lead-para">Is WordPress voorbij? Nee. Automattic, het bedrijf achter WordPress.com, lanceerde op 9 november Spacefast, een dienst om websites en apps die een AI assistent bouwt meteen online te zetten. Nergens zegt Automattic dat WordPress als CMS afloopt. Wat wel klopt: WordPress heeft een onderhoudsprobleem in de plugins, en dat probleem wordt groter nu aanvallers AI gebruiken. Voor een ondernemer is de vraag daarom niet welk systeem je kiest, maar wie het bijhoudt en wie de sleutel heeft.</p>
