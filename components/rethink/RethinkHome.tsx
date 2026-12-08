@@ -98,7 +98,7 @@ const UITVOERING = {
 // Kop: Koen, 11 okt 09:27 ("we mogen ons ook een bureau noemen"). Zin en de
 // twee regels letterlijk zoals Koen ze gaf (11 okt 09:48 en 09:49).
 const PRIJZEN = {
-  kop: 'Het laatste bureau dat je nodig hebt.',
+  kop: 'Het laatste bureau dat je inschakelt.',
   zin: ['Eerst zetten wij alles goed.', 'Daarna bouwen we agents die het werk voor je doen.'],
   // W-905: euroteken erbij en "excl. btw" (zo staat het ook in onze offertes).
   hoofd: { wat: 'Wij worden jouw bureau', prijs: 'vanaf €1.399', per: 'per maand, excl. btw' },
