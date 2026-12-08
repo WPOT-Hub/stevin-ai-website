@@ -38,6 +38,27 @@ export interface Article {
 
 const allArticles: Article[] = [
 {
+  "slug": "bitcoin-quantumcomputers-beveiliging",
+  "format": "dispatch",
+  "edition": "472",
+  "category": "Tech",
+  "title": "Bitcoin en quantumcomputers: wat verandert er aan de beveiliging?",
+  "dek": "Bitcoinontwikkelaars stellen nieuwe transactiebeveiliging voor. Het is nog geen upgrade. Dit is wat het ontwerp betekent voor je wallet.",
+  "publishedAt": "2026-12-08",
+  "readMinutes": 3,
+  "source": {
+    "url": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
+    "name": "Delving Bitcoin: ontwerp van de ontwikkelaars"
+  },
+  "author": {
+    "name": "Stevin Journal",
+    "role": "Redactie"
+  },
+  "posterStyle": "solid",
+  "posterTag": "TECH",
+  "posterTopic": "Bitcoin en quantumcomputers"
+},
+{
   "slug": "wordpress-in-2026-voorbij-of-veiliger",
   "format": "dispatch",
   "edition": "468",
