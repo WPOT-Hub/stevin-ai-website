@@ -12,8 +12,7 @@
 // alleen een dankwoord en een playlist achter.
 //
 // Zelfde berekening in de middleware (edge) en in de pagina (node), daarom
-// alleen globalThis.crypto.subtle, dat beide hebben. Naar het voorbeeld van
-// lib/ps5Toegang.ts.
+// alleen globalThis.crypto.subtle, dat beide hebben.
 export const FLES_COOKIE = 'fles_toegang'
 
 const FLES_CODE_HASHES: readonly string[] = [
