@@ -18,12 +18,12 @@ import { DonkerBlok, Garantie, Kennismaken, PaginaKop, Punten, h2Stijl, tekst } 
 const KETEN = ['Klikken', 'Aanvragen', 'Telefoontjes', 'Offertes', 'Opdrachten', 'Omzet']
 
 const LADDER = [
-  { t: 'Op jouw naam', d: 'Je accounts staan op naam van je bedrijf.' },
-  { t: 'Meting', d: 'Een conversie is een echte aanvraag, geen klik.' },
-  { t: 'Een bron', d: 'Alle cijfers op een plek.' },
-  { t: 'Geheugen', d: 'Wat werkte en wat niet, blijft bewaard.' },
-  { t: 'Automatiseren', d: 'Repeterende taken automatiseren we.' },
-  { t: 'AI', d: 'Pas bovenop, niet eronder.' },
+  { t: 'Op jouw naam', d: 'Je kunt morgen overstappen en neemt alles mee.' },
+  { t: 'Meting', d: 'Je telt aanvragen, geen klikken.' },
+  { t: 'Een bron', d: 'Je kijkt naar één cijfer, niet naar vier dashboards die elkaar tegenspreken.' },
+  { t: 'Geheugen', d: 'Wat vorig jaar werkte, weten we volgend jaar nog.' },
+  { t: 'Automatiseren', d: 'Wat elke week hetzelfde gaat, gaat voortaan vanzelf.' },
+  { t: 'AI', d: 'Pas als de rest klopt, maakt AI je sneller in plaats van duurder.' },
 ]
 
 // Pijlermodel uit de huisstijlgids (8 dec 2026, Koen: "lijkt me goed"): vier
@@ -32,11 +32,11 @@ const LADDER = [
 // en vaknieuws, Performance: bewaking). Brand en Retention krijgen er pas een als
 // het live is.
 const PIJLERS = [
-  { n: 'Brand', s: 'gekend worden', d: 'Bekend bij wie later klant wordt. Je meet bereik.', bg: 'bg-primary text-white', w: 'sm:w-full' },
-  { n: 'Engagement', s: 'warm houden', d: 'Tot ze willen kopen. Je meet wie terugkomt.', a: 'Volgen aanvragen op en schrijven vaknieuws.', bg: 'bg-accent text-white', w: 'sm:w-[86%]' },
-  { n: 'Performance', s: 'gevonden en gekozen', d: 'Wie nu zoekt, vindt jou. Je meet aanvragen en omzet.', a: 'Bewaken campagnes en budget, dag en nacht.', bg: 'border-2 border-border bg-white text-primary', w: 'sm:w-[72%]' },
-  { n: 'Retention', s: 'terugkomen', d: 'Klanten komen terug. Je meet herhaalaankopen.', bg: 'bg-primary text-white', w: 'sm:w-[92%]', staart: true },
-  { n: 'Stevin-brein', s: 'automation, agents en kennis', d: 'Onder alle vier. Het brein verbindt je data, de agents doen het werk.', bg: 'bg-[#E2EEFF] text-primary', w: 'sm:w-full' },
+  { n: 'Brand', s: 'gekend worden', d: 'Ze kennen je al voordat ze je nodig hebben. Je meet bereik.', bg: 'bg-primary text-white', w: 'sm:w-full' },
+  { n: 'Engagement', s: 'warm houden', d: 'Je blijft in beeld tot ze willen kopen. Je meet wie terugkomt.', a: 'Volgen aanvragen op en schrijven vaknieuws.', bg: 'bg-accent text-white', w: 'sm:w-[86%]' },
+  { n: 'Performance', s: 'gevonden en gekozen', d: 'Als ze zoeken, vinden en kiezen ze jou. Je meet aanvragen en omzet.', a: 'Bewaken campagnes en budget, dag en nacht.', bg: 'border-2 border-border bg-white text-primary', w: 'sm:w-[72%]' },
+  { n: 'Retention', s: 'terugkomen', d: 'Ze komen terug, en nemen anderen mee. Je meet herhaalaankopen.', bg: 'bg-primary text-white', w: 'sm:w-[92%]', staart: true },
+  { n: 'Stevin-brein', s: 'automation, agents en kennis', d: 'Onder alle vier. Het verbindt je data, en agents doen het werk dat uren kost.', bg: 'bg-[#E2EEFF] text-primary', w: 'sm:w-full' },
 ]
 
 function Pijlers() {
