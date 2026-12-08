@@ -400,6 +400,14 @@
   {
    "van": "/ps5-actie-toegang",
    "naar": "/"
+  },
+  {
+   "van": "/en/ps5-actie",
+   "naar": "/en"
+  },
+  {
+   "van": "/en/ps5-actie-toegang",
+   "naar": "/en"
   }
  ]
 }
