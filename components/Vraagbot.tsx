@@ -34,9 +34,9 @@ const SLEUTEL_TIJD = 'stevin_vraagbot_tijd'
 const SLEUTEL_GEOPEND = 'stevin_vraagbot_geopend'
 const SLEUTEL_WOLK_WEG = 'stevin_vraagbot_wolk_weg'
 const BEWAAR_MS = 24 * 60 * 60 * 1000
-// Google-profiel van Stevin.AI, met de hand gelezen op 9 dec 2026 in Google Maps: 5,0 uit 3 reviews.
-// Bijwerken bij elke nieuwe review, anders toont de chat een oud getal.
-const GOOGLE_REVIEWS = { score: '5,0', aantal: 3, link: 'https://g.page/r/CbytWPRGeGufEBM' }
+// Google-profiel van Stevin.AI. De score komt uit de Hub (W-984, GET /api/vraagbot/score), die hem
+// zelf uit Google leest. Geen verse score, dan tonen we hem niet: nooit een oud getal (REGEL 3).
+const GOOGLE_LINK = 'https://g.page/r/CbytWPRGeGufEBM'
 
 type Taal = 'nl' | 'en'
 type Bericht = { van: 'bot' | 'bezoeker'; tekst: string; knoppen?: boolean }
@@ -56,7 +56,7 @@ const T = {
     startKosten: 'Wat kost het?',
     startCase: 'Bekijk een klantcase',
     startKennismaken: 'Plan een kennismaking',
-    reviews: `${GOOGLE_REVIEWS.score} op Google`,
+    reviews: (score: string) => `${score} op Google`,
     reviewsBalk: 'Onze reviews op Google',
     wolk: 'Hoi! Waar kan ik je mee helpen?',
     wolkWeg: 'Verbergen',
@@ -85,7 +85,7 @@ const T = {
     startKosten: 'What does it cost?',
     startCase: 'See a client case',
     startKennismaken: 'Book an introduction',
-    reviews: `${GOOGLE_REVIEWS.score.replace(',', '.')} on Google`,
+    reviews: (score: string) => `${score} on Google`,
     reviewsBalk: 'Our reviews on Google',
     wolk: 'Hi! What can I help you with?',
     wolkWeg: 'Hide',
@@ -134,6 +134,20 @@ export default function Vraagbot() {
   const [formulier, setFormulier] = useState(false)
   // Rood bolletje met 1 op de knop tot iemand de chat een keer heeft geopend, net als een gemist bericht.
   const [ongelezen, setOngelezen] = useState(false)
+  const [score, setScore] = useState<string | null>(null)
+  useEffect(() => {
+    if (!zichtbaar) return
+    let weg = false
+    fetch(`${API}/score`, { credentials: 'omit' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j: { ok?: boolean; score?: unknown } | null) => {
+        if (weg || !j?.ok || typeof j.score !== 'number') return
+        const tekst = j.score.toFixed(1)
+        setScore(taal === 'en' ? tekst : tekst.replace('.', ','))
+      })
+      .catch(() => undefined) // geen score is geen fout voor de bezoeker: knop en balk blijven dan weg
+    return () => { weg = true }
+  }, [zichtbaar, taal])
   useEffect(() => { setOngelezen(leesOpslag('local', SLEUTEL_GEOPEND) !== '1') }, [])
   // Wolkje met de startknoppen boven de dichte knop, na een paar tellen, tot iemand de chat opent of het wegklikt.
   const [wolk, setWolk] = useState(false)
@@ -256,10 +270,12 @@ export default function Vraagbot() {
       <a href={taal === 'en' ? '/en/kennismaking' : '/kennismaking'} onClick={() => pushDataLayerEvent('chat_start', { chat_knop: 'kennismaking', chat_plek: plek })} className={knop}>
         {t.startKennismaken}
       </a>
-      <a href={GOOGLE_REVIEWS.link} target="_blank" rel="noopener noreferrer" onClick={() => pushDataLayerEvent('chat_start', { chat_knop: 'reviews', chat_plek: plek })} className={`inline-flex items-center gap-1 ${knop}`}>
-        <Star className="h-3.5 w-3.5 fill-white text-[#3D8EFF]" aria-hidden />
-        {t.reviews}
-      </a>
+      {score && (
+        <a href={GOOGLE_LINK} target="_blank" rel="noopener noreferrer" onClick={() => pushDataLayerEvent('chat_start', { chat_knop: 'reviews', chat_plek: plek })} className={`inline-flex items-center gap-1 ${knop}`}>
+          <Star className="h-3.5 w-3.5 fill-white text-[#3D8EFF]" aria-hidden />
+          {t.reviews(score)}
+        </a>
+      )}
     </div>
   )
 
@@ -313,20 +329,22 @@ export default function Vraagbot() {
         </div>
       )}
       {/* Reviewbalk aan de rand, blijft staan als de chat dicht is (Koen, 9 dec 2026, naar het voorbeeld van een concurrent). Alleen vanaf tabletbreedte. */}
-      <a
-        href={GOOGLE_REVIEWS.link}
-        target="_blank"
-        rel="noopener noreferrer"
-        onClick={() => pushDataLayerEvent('reviews_balk_klik')}
-        aria-label={`${t.reviewsBalk}: ${GOOGLE_REVIEWS.score}`}
-        className="fixed right-0 top-1/3 z-40 hidden flex-col items-center overflow-hidden rounded-l-[12px] border border-r-0 border-[#d6dde8] bg-white text-[#1f2933] shadow-[0_4px_12px_rgba(15,23,42,0.10)] md:flex"
-      >
-        <span className="px-1.5 py-3 text-[10px] font-semibold uppercase tracking-wide text-[#1f2933] [writing-mode:vertical-rl] rotate-180">{t.reviewsBalk}</span>
-        <span className="flex flex-col items-center gap-0.5 px-1.5 pb-2">
-          <Star className="h-3.5 w-3.5 fill-white text-[#3D8EFF]" strokeWidth={2} aria-hidden />
-        </span>
-        <span className="w-full border-t border-[#3D8EFF]/40 bg-white px-1.5 py-1.5 text-center text-[12px] font-semibold text-[#0a0a0a]">{GOOGLE_REVIEWS.score}</span>
-      </a>
+      {score && (
+        <a
+          href={GOOGLE_LINK}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() => pushDataLayerEvent('reviews_balk_klik')}
+          aria-label={`${t.reviewsBalk}: ${score}`}
+          className="fixed right-0 top-1/3 z-40 hidden flex-col items-center overflow-hidden rounded-l-[12px] border border-r-0 border-[#d6dde8] bg-white text-[#1f2933] shadow-[0_4px_12px_rgba(15,23,42,0.10)] md:flex"
+        >
+          <span className="px-1.5 py-3 text-[10px] font-semibold uppercase tracking-wide text-[#1f2933] [writing-mode:vertical-rl] rotate-180">{t.reviewsBalk}</span>
+          <span className="flex flex-col items-center gap-0.5 px-1.5 pb-2">
+            <Star className="h-3.5 w-3.5 fill-white text-[#3D8EFF]" strokeWidth={2} aria-hidden />
+          </span>
+          <span className="w-full border-t border-[#3D8EFF]/40 bg-white px-1.5 py-1.5 text-center text-[12px] font-semibold text-[#0a0a0a]">{score}</span>
+        </a>
+      )}
       {open && (
         <div
           role="dialog"
