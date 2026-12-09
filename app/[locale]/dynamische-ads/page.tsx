@@ -6,7 +6,7 @@ import RethinkDynamischeAds from '@/components/rethink/RethinkDynamischeAds'
 
 type Props = { params: Promise<{ locale: string }> }
 
-// Concept op Koens vraag van 9 dec 2026: dezelfde Stevin-advertentie op een abri,
+// W-991 (eerst geclaimd als W-988): concept op Koens vraag van 9 dec 2026: dezelfde Stevin-advertentie op een abri,
 // in de feed van Meta en als display op een nieuwssite. Bewust noindex en niet
 // in de sitemap tot Koen tekst en preview heeft goedgekeurd (extra pagina is een
 // kostenpost tot hij zich bewijst, REGEL 8). Zonder zoekintentie-onderzoek voor
