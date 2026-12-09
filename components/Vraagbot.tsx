@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useLocale } from 'next-intl'
-import { MessageCircle, Phone, Send, X } from 'lucide-react'
+import { MessageCircle, Phone, Send, Star, X } from 'lucide-react'
 import { pushDataLayerEvent } from '@/lib/datalayer'
 import { generateEventId, getLeadContext, pushConversionEvent } from '@/lib/tracking'
 import { TELEFOON } from '@/lib/telefoon'
@@ -31,7 +31,11 @@ const SLEUTEL_TEST = 'stevin_vraagbot'
 const SLEUTEL_GESPREK = 'stevin_vraagbot_gesprek'
 const SLEUTEL_BERICHTEN = 'stevin_vraagbot_berichten'
 const SLEUTEL_TIJD = 'stevin_vraagbot_tijd'
+const SLEUTEL_GEOPEND = 'stevin_vraagbot_geopend'
 const BEWAAR_MS = 24 * 60 * 60 * 1000
+// Google-profiel van Stevin.AI, met de hand gelezen op 9 dec 2026 in Google Maps: 5,0 uit 3 reviews.
+// Bijwerken bij elke nieuwe review, anders toont de chat een oud getal.
+const GOOGLE_REVIEWS = { score: '5,0', aantal: 3, link: 'https://g.page/r/CbytWPRGeGufEBM' }
 
 type Taal = 'nl' | 'en'
 type Bericht = { van: 'bot' | 'bezoeker'; tekst: string; knoppen?: boolean }
@@ -48,6 +52,12 @@ const T = {
     gegevens: 'Laat je gegevens achter',
     bel: `Bel ${NUMMER_INTERNATIONAAL}`,
     whatsapp: 'WhatsApp',
+    startKosten: 'Wat kost het?',
+    startCase: 'Bekijk een klantcase',
+    startKennismaken: 'Plan een kennismaking',
+    reviews: `${GOOGLE_REVIEWS.score} op Google (${GOOGLE_REVIEWS.aantal})`,
+    reviewsBalk: 'Onze reviews op Google',
+    nieuw: '1 nieuw bericht',
     naam: 'Naam',
     email: 'Mailadres',
     telefoon: 'Telefoon (mag leeg)',
@@ -69,6 +79,12 @@ const T = {
     gegevens: 'Leave your details',
     bel: `Call ${NUMMER_INTERNATIONAAL}`,
     whatsapp: 'WhatsApp',
+    startKosten: 'What does it cost?',
+    startCase: 'See a client case',
+    startKennismaken: 'Book an introduction',
+    reviews: `${GOOGLE_REVIEWS.score.replace(',', '.')} on Google (${GOOGLE_REVIEWS.aantal})`,
+    reviewsBalk: 'Our reviews on Google',
+    nieuw: '1 new message',
     naam: 'Name',
     email: 'Email',
     telefoon: 'Phone (optional)',
@@ -111,6 +127,9 @@ export default function Vraagbot() {
   const [gesloten, setGesloten] = useState(false)
   const [whatsapp, setWhatsapp] = useState<string>(TELEFOON.whatsapp)
   const [formulier, setFormulier] = useState(false)
+  // Rood bolletje met 1 op de knop tot iemand de chat een keer heeft geopend, net als een gemist bericht.
+  const [ongelezen, setOngelezen] = useState(false)
+  useEffect(() => { setOngelezen(leesOpslag('local', SLEUTEL_GEOPEND) !== '1') }, [])
   const gesprekId = useRef('')
   const lijst = useRef<HTMLDivElement>(null)
 
@@ -155,6 +174,8 @@ export default function Vraagbot() {
 
   const openen = () => {
     setOpen(true)
+    setOngelezen(false)
+    schrijfOpslag('local', SLEUTEL_GEOPEND, '1')
     pushDataLayerEvent('chat_open', { chat_pagina: window.location.pathname })
   }
 
@@ -174,10 +195,10 @@ export default function Vraagbot() {
     }
   }
 
-  const stuur = async () => {
-    const vraag = invoer.trim()
+  const stuur = async (startvraag?: string) => {
+    const vraag = (startvraag ?? invoer).trim()
     if (!vraag || bezig || gesloten) return
-    setInvoer('')
+    if (startvraag === undefined) setInvoer('')
     setBerichten((b) => [...b, { van: 'bezoeker', tekst: vraag }])
     setBezig(true)
     pushDataLayerEvent('chat_vraag', { chat_nummer: berichten.filter((b) => b.van === 'bezoeker').length + 1 })
@@ -224,8 +245,26 @@ export default function Vraagbot() {
           <MessageCircle className="h-4 w-4 text-[#3D8EFF]" aria-hidden />
           {/* Een pagina met een eigen belbalk onderaan kan dit label, of de hele knop, op telefoons verbergen (ps5-actie). */}
           <span className="vraagbot-label">{t.open}</span>
+          {ongelezen && (
+            <span aria-label={t.nieuw} className="absolute -right-1 -top-1 flex h-5 w-5 items-center justify-center rounded-full bg-[#d23f57] text-[11px] font-semibold text-white">1</span>
+          )}
         </button>
       )}
+      {/* Reviewbalk aan de rand, blijft staan als de chat dicht is (Koen, 9 dec 2026, naar het voorbeeld van een concurrent). Alleen vanaf tabletbreedte. */}
+      <a
+        href={GOOGLE_REVIEWS.link}
+        target="_blank"
+        rel="noopener noreferrer"
+        onClick={() => pushDataLayerEvent('reviews_balk_klik')}
+        aria-label={`${t.reviewsBalk}: ${GOOGLE_REVIEWS.score}`}
+        className="fixed right-0 top-1/3 z-40 hidden flex-col items-center overflow-hidden rounded-l-[12px] bg-[#3D8EFF] text-white shadow-[0_8px_24px_rgba(15,23,42,0.18)] md:flex"
+      >
+        <span className="px-2 py-3 text-[11px] font-semibold uppercase tracking-wide [writing-mode:vertical-rl] rotate-180">{t.reviewsBalk}</span>
+        <span className="flex gap-0.5 px-2 pb-2">
+          <Star className="h-3 w-3 fill-white text-white" aria-hidden />
+        </span>
+        <span className="w-full bg-white px-2 py-2 text-center text-[13px] font-bold text-[#0A1628]">{GOOGLE_REVIEWS.score}</span>
+      </a>
       {open && (
         <div
           role="dialog"
@@ -256,6 +295,23 @@ export default function Vraagbot() {
                     </a>
                     <a href={whatsapp} target="_blank" rel="noopener noreferrer" onClick={() => pushDataLayerEvent('chat_naar_whatsapp')} className="rounded-full border border-[#d6dde8] bg-white px-3 py-1.5 text-[13px] hover:border-[#3D8EFF]">
                       {t.whatsapp}
+                    </a>
+                  </div>
+                )}
+                {i === 0 && berichten.length === 1 && !formulier && (
+                  <div className="mt-2 flex flex-wrap gap-2">
+                    <button type="button" onClick={() => { pushDataLayerEvent('chat_start', { chat_knop: 'kosten' }); void stuur(t.startKosten) }} className="rounded-full border border-[#d6dde8] bg-white px-3 py-1.5 text-[13px] hover:border-[#3D8EFF]">
+                      {t.startKosten}
+                    </button>
+                    <a href={taal === 'en' ? '/en/case-studies' : '/case-studies'} onClick={() => pushDataLayerEvent('chat_start', { chat_knop: 'case' })} className="rounded-full border border-[#d6dde8] bg-white px-3 py-1.5 text-[13px] hover:border-[#3D8EFF]">
+                      {t.startCase}
+                    </a>
+                    <a href={taal === 'en' ? '/en/kennismaking' : '/kennismaking'} onClick={() => pushDataLayerEvent('chat_start', { chat_knop: 'kennismaking' })} className="rounded-full border border-[#d6dde8] bg-white px-3 py-1.5 text-[13px] hover:border-[#3D8EFF]">
+                      {t.startKennismaken}
+                    </a>
+                    <a href={GOOGLE_REVIEWS.link} target="_blank" rel="noopener noreferrer" onClick={() => pushDataLayerEvent('chat_start', { chat_knop: 'reviews' })} className="inline-flex items-center gap-1 rounded-full border border-[#d6dde8] bg-white px-3 py-1.5 text-[13px] hover:border-[#3D8EFF]">
+                      <Star className="h-3.5 w-3.5 fill-[#3D8EFF] text-[#3D8EFF]" aria-hidden />
+                      {t.reviews}
                     </a>
                   </div>
                 )}
