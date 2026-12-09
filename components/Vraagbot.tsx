@@ -32,6 +32,7 @@ const SLEUTEL_GESPREK = 'stevin_vraagbot_gesprek'
 const SLEUTEL_BERICHTEN = 'stevin_vraagbot_berichten'
 const SLEUTEL_TIJD = 'stevin_vraagbot_tijd'
 const SLEUTEL_GEOPEND = 'stevin_vraagbot_geopend'
+const SLEUTEL_WOLK_WEG = 'stevin_vraagbot_wolk_weg'
 const BEWAAR_MS = 24 * 60 * 60 * 1000
 // Google-profiel van Stevin.AI, met de hand gelezen op 9 dec 2026 in Google Maps: 5,0 uit 3 reviews.
 // Bijwerken bij elke nieuwe review, anders toont de chat een oud getal.
@@ -57,6 +58,8 @@ const T = {
     startKennismaken: 'Plan een kennismaking',
     reviews: `${GOOGLE_REVIEWS.score} op Google`,
     reviewsBalk: 'Onze reviews op Google',
+    wolk: 'Hoi! Waar kan ik je mee helpen?',
+    wolkWeg: 'Verbergen',
     nieuw: '1 nieuw bericht',
     naam: 'Naam',
     email: 'Mailadres',
@@ -84,6 +87,8 @@ const T = {
     startKennismaken: 'Book an introduction',
     reviews: `${GOOGLE_REVIEWS.score.replace(',', '.')} on Google`,
     reviewsBalk: 'Our reviews on Google',
+    wolk: 'Hi! What can I help you with?',
+    wolkWeg: 'Hide',
     nieuw: '1 new message',
     naam: 'Name',
     email: 'Email',
@@ -130,6 +135,13 @@ export default function Vraagbot() {
   // Rood bolletje met 1 op de knop tot iemand de chat een keer heeft geopend, net als een gemist bericht.
   const [ongelezen, setOngelezen] = useState(false)
   useEffect(() => { setOngelezen(leesOpslag('local', SLEUTEL_GEOPEND) !== '1') }, [])
+  // Wolkje met de startknoppen boven de dichte knop, na een paar tellen, tot iemand de chat opent of het wegklikt.
+  const [wolk, setWolk] = useState(false)
+  useEffect(() => {
+    if (leesOpslag('local', SLEUTEL_GEOPEND) === '1' || leesOpslag('session', SLEUTEL_WOLK_WEG) === '1') return
+    const timer = window.setTimeout(() => setWolk(true), 4000)
+    return () => window.clearTimeout(timer)
+  }, [])
   const gesprekId = useRef('')
   const lijst = useRef<HTMLDivElement>(null)
 
@@ -175,6 +187,7 @@ export default function Vraagbot() {
   const openen = () => {
     setOpen(true)
     setOngelezen(false)
+    setWolk(false)
     schrijfOpslag('local', SLEUTEL_GEOPEND, '1')
     pushDataLayerEvent('chat_open', { chat_pagina: window.location.pathname })
   }
@@ -231,6 +244,25 @@ export default function Vraagbot() {
     }
   }
 
+  const knop = 'rounded-full border border-[#d6dde8] bg-white px-3 py-1.5 text-[13px] hover:border-[#3D8EFF]'
+  const startKnoppen = (plek: 'chat' | 'wolk') => (
+    <div className="flex flex-wrap gap-2">
+      <button type="button" onClick={() => { pushDataLayerEvent('chat_start', { chat_knop: 'kosten', chat_plek: plek }); if (plek === 'wolk') openen(); void stuur(t.startKosten) }} className={knop}>
+        {t.startKosten}
+      </button>
+      <a href={taal === 'en' ? '/en/case-studies' : '/case-studies'} onClick={() => pushDataLayerEvent('chat_start', { chat_knop: 'case', chat_plek: plek })} className={knop}>
+        {t.startCase}
+      </a>
+      <a href={taal === 'en' ? '/en/kennismaking' : '/kennismaking'} onClick={() => pushDataLayerEvent('chat_start', { chat_knop: 'kennismaking', chat_plek: plek })} className={knop}>
+        {t.startKennismaken}
+      </a>
+      <a href={GOOGLE_REVIEWS.link} target="_blank" rel="noopener noreferrer" onClick={() => pushDataLayerEvent('chat_start', { chat_knop: 'reviews', chat_plek: plek })} className={`inline-flex items-center gap-1 ${knop}`}>
+        <Star className="h-3.5 w-3.5 fill-white text-[#3D8EFF]" aria-hidden />
+        {t.reviews}
+      </a>
+    </div>
+  )
+
   if (!zichtbaar) return null
 
   return (
@@ -246,9 +278,25 @@ export default function Vraagbot() {
           {/* Een pagina met een eigen belbalk onderaan kan dit label, of de hele knop, op telefoons verbergen (ps5-actie). */}
           <span className="vraagbot-label">{t.open}</span>
           {ongelezen && (
-            <span aria-label={t.nieuw} className="absolute -right-1 -top-1 flex h-5 w-5 items-center justify-center rounded-full bg-[#d23f57] text-[11px] font-semibold text-white">1</span>
+            <span aria-label={t.nieuw} className="absolute -right-2 -top-2 flex h-6 w-6 items-center justify-center rounded-full bg-[#d23f57] text-[13px] font-bold text-white ring-2 ring-white">1</span>
           )}
         </button>
+      )}
+      {!open && wolk && (
+        <div className="vraagbot-wolk fixed bottom-40 right-4 z-50 hidden w-[320px] rounded-[14px] border border-[#d6dde8] bg-white p-3 text-[#1f2933] shadow-[0_12px_40px_rgba(15,23,42,0.25)] sm:block lg:bottom-24 lg:right-6">
+          <div className="mb-2 flex items-start justify-between gap-2">
+            <button type="button" onClick={openen} className="text-left text-[14px] leading-snug">{t.wolk}</button>
+            <button
+              type="button"
+              aria-label={t.wolkWeg}
+              onClick={() => { setWolk(false); schrijfOpslag('session', SLEUTEL_WOLK_WEG, '1'); pushDataLayerEvent('chat_wolk_weg') }}
+              className="rounded-full p-0.5 text-slate-400 hover:text-[#1f2933]"
+            >
+              <X className="h-3.5 w-3.5" aria-hidden />
+            </button>
+          </div>
+          {startKnoppen('wolk')}
+        </div>
       )}
       {/* Reviewbalk aan de rand, blijft staan als de chat dicht is (Koen, 9 dec 2026, naar het voorbeeld van een concurrent). Alleen vanaf tabletbreedte. */}
       <a
@@ -298,23 +346,7 @@ export default function Vraagbot() {
                     </a>
                   </div>
                 )}
-                {i === 0 && berichten.length === 1 && !formulier && (
-                  <div className="mt-2 flex flex-wrap gap-2">
-                    <button type="button" onClick={() => { pushDataLayerEvent('chat_start', { chat_knop: 'kosten' }); void stuur(t.startKosten) }} className="rounded-full border border-[#d6dde8] bg-white px-3 py-1.5 text-[13px] hover:border-[#3D8EFF]">
-                      {t.startKosten}
-                    </button>
-                    <a href={taal === 'en' ? '/en/case-studies' : '/case-studies'} onClick={() => pushDataLayerEvent('chat_start', { chat_knop: 'case' })} className="rounded-full border border-[#d6dde8] bg-white px-3 py-1.5 text-[13px] hover:border-[#3D8EFF]">
-                      {t.startCase}
-                    </a>
-                    <a href={taal === 'en' ? '/en/kennismaking' : '/kennismaking'} onClick={() => pushDataLayerEvent('chat_start', { chat_knop: 'kennismaking' })} className="rounded-full border border-[#d6dde8] bg-white px-3 py-1.5 text-[13px] hover:border-[#3D8EFF]">
-                      {t.startKennismaken}
-                    </a>
-                    <a href={GOOGLE_REVIEWS.link} target="_blank" rel="noopener noreferrer" onClick={() => pushDataLayerEvent('chat_start', { chat_knop: 'reviews' })} className="inline-flex items-center gap-1 rounded-full border border-[#d6dde8] bg-white px-3 py-1.5 text-[13px] hover:border-[#3D8EFF]">
-                      <Star className="h-3.5 w-3.5 fill-[#3D8EFF] text-[#3D8EFF]" aria-hidden />
-                      {t.reviews}
-                    </a>
-                  </div>
-                )}
+                {i === 0 && berichten.length === 1 && !formulier && <div className="mt-2">{startKnoppen('chat')}</div>}
               </div>
             ))}
             {bezig && <div className="text-[13px] text-slate-500">{t.bezig}...</div>}
