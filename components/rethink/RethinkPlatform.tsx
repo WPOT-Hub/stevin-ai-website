@@ -64,7 +64,7 @@ function Pijlers() {
         <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
           Vier pijlers, een brein eronder.
         </h2>
-        <ol className="m-0 mt-12 list-none border-b border-border p-0 xl:mr-[460px]">
+        <ol className="m-0 mt-12 list-none border-b border-border p-0 min-[1440px]:mr-[460px]">
           {PIJLERS.map((p) => (
             <li key={p.n} className="grid gap-3 border-t border-border py-6 sm:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] sm:gap-10">
               <div>
@@ -78,7 +78,7 @@ function Pijlers() {
               <div>
                 <p className={`m-0 ${tekst}`}>{p.d}</p>
                 {p.a ? (
-                  <p className="m-0 mt-1.5 text-[16px] leading-[1.5] text-[#3B4656]">
+                  <p className="m-0 mt-1.5 text-[16px] leading-[1.5] text-muted">
                     <b className="font-display text-primary">Agents:</b> {p.a}
                   </p>
                 ) : null}
@@ -86,15 +86,19 @@ function Pijlers() {
             </li>
           ))}
         </ol>
-        <div className="mt-8 rounded-[28px] bg-accent px-8 py-9 text-white xl:hidden">
-          <BreinTekst />
+        <div className="mt-8 max-w-[560px] [container-type:inline-size] min-[1440px]:hidden">
+          <div className="flex aspect-[30/14] items-center bg-accent px-9 py-8 text-white" style={{ borderRadius: 'calc(100cqw * 4 / 30)' }}>
+            <div>
+              <BreinTekst />
+            </div>
+          </div>
         </div>
       </div>
-      <div aria-hidden="true" className="pointer-events-none absolute hidden xl:block" style={{ right: -UIT_BEELD, bottom: 80 - BLOK_H, width: BLOK_W + STAP_X, height: STAP_Y + BLOK_H }}>
+      <div aria-hidden="true" className="pointer-events-none absolute hidden min-[1440px]:block" style={{ right: -UIT_BEELD, bottom: 80 - BLOK_H, width: BLOK_W + STAP_X, height: STAP_Y + BLOK_H }}>
         <div className="absolute left-0 top-0 bg-accent" style={{ width: BLOK_W, height: BLOK_H, borderRadius: HOEK }} />
         <div className="absolute bg-accent" style={{ left: STAP_X, top: STAP_Y, width: BLOK_W, height: BLOK_H, borderRadius: HOEK }} />
       </div>
-      <div className="absolute hidden flex-col justify-center text-white xl:flex" style={{ right: 0, bottom: 80 + STAP_Y - BLOK_H, width: BLOK_W + STAP_X - UIT_BEELD, height: BLOK_H, paddingLeft: 56, paddingRight: 32 }}>
+      <div className="absolute hidden flex-col justify-center text-white min-[1440px]:flex" style={{ right: 0, bottom: 80 + STAP_Y - BLOK_H, width: BLOK_W + STAP_X - UIT_BEELD, height: BLOK_H, paddingLeft: 56, paddingRight: 32 }}>
         <BreinTekst />
       </div>
     </section>
