@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import { MessageCircle, Share2, ThumbsUp } from 'lucide-react'
 import StevinAd from './StevinAd'
 
@@ -16,14 +17,12 @@ export function MockupBuiten() {
   return (
     <figure className="m-0">
       <div className="relative aspect-video w-full overflow-hidden rounded-[14px] bg-[#1b2230]">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
+        <Image
           src="/images/dynamische-ads/abri-straat.jpg"
           alt="Abri langs een straat met een groot lichtpaneel waar de Stevin-advertentie in staat"
-          width={1600}
-          height={900}
-          loading="lazy"
-          className="absolute inset-0 h-full w-full object-cover"
+          fill
+          sizes="(min-width: 1200px) 1152px, 100vw"
+          className="object-cover"
         />
         {/* Het lege paneel op de foto: 40,0% van links, 19,8% van boven, 19,9% breed, 57,3% hoog. */}
         <div
