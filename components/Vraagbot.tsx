@@ -284,7 +284,7 @@ export default function Vraagbot() {
       )}
       {/* Op tablet en groter vervangt dit wolkje de knop: een kaart met begroeting, startknoppen en onderaan de knop zelf (Koen 9 dec: niet uit twee delen). */}
       {!open && wolk && (
-        <div className="vraagbot-wolk fixed bottom-24 right-4 z-50 hidden w-[320px] overflow-visible rounded-[14px] border border-[#d6dde8] bg-white text-[#1f2933] shadow-[0_12px_40px_rgba(15,23,42,0.25)] sm:block lg:bottom-6 lg:right-6">
+        <div className="vraagbot-wolk fixed bottom-24 right-4 z-50 hidden w-[340px] overflow-visible rounded-[14px] border border-[#d6dde8] bg-white text-[#1f2933] shadow-[0_12px_40px_rgba(15,23,42,0.25)] sm:block lg:bottom-6 lg:right-6">
           {ongelezen && (
             <span aria-label={t.nieuw} className="absolute -right-2 -top-2 flex h-6 w-6 items-center justify-center rounded-full bg-[#d23f57] text-[13px] font-bold text-white ring-2 ring-white">1</span>
           )}
