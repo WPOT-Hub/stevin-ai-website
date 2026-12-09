@@ -33,6 +33,7 @@ const SLEUTEL_BERICHTEN = 'stevin_vraagbot_berichten'
 const SLEUTEL_TIJD = 'stevin_vraagbot_tijd'
 const SLEUTEL_GEOPEND = 'stevin_vraagbot_geopend'
 const SLEUTEL_WOLK_WEG = 'stevin_vraagbot_wolk_weg'
+const SLEUTEL_TIK = 'stevin_vraagbot_tik'
 const BEWAAR_MS = 24 * 60 * 60 * 1000
 // Google-profiel van Stevin.AI, met de hand gelezen op 9 dec 2026 in Google Maps: 5,0 uit 3 reviews.
 // Bijwerken bij elke nieuwe review, anders toont de chat een oud getal.
@@ -140,6 +141,16 @@ export default function Vraagbot() {
   useEffect(() => {
     if (leesOpslag('local', SLEUTEL_GEOPEND) === '1' || leesOpslag('session', SLEUTEL_WOLK_WEG) === '1') return
     const timer = window.setTimeout(() => setWolk(true), 4000)
+    return () => window.clearTimeout(timer)
+  }, [])
+  // Wie het wolkje niet krijgt (chat al eens geopend, wolkje weggeklikt, of telefoon), krijgt na 8 tellen
+  // een keer per bezoek een korte tik op de knop (Koen 9 dec: "na hoeveel seconden doet hij iets").
+  const [tik, setTik] = useState(false)
+  useEffect(() => {
+    if (leesOpslag('session', SLEUTEL_TIK) === '1') return
+    const wolkKomt = leesOpslag('local', SLEUTEL_GEOPEND) !== '1' && leesOpslag('session', SLEUTEL_WOLK_WEG) !== '1' && window.matchMedia('(min-width: 640px)').matches
+    if (wolkKomt) return
+    const timer = window.setTimeout(() => { setTik(true); schrijfOpslag('session', SLEUTEL_TIK, '1') }, 8000)
     return () => window.clearTimeout(timer)
   }, [])
   const gesprekId = useRef('')
@@ -271,8 +282,9 @@ export default function Vraagbot() {
         <button
           type="button"
           onClick={openen}
+          onAnimationEnd={() => setTik(false)}
           aria-label={t.open}
-          className={`vraagbot-knop fixed bottom-24 right-4 z-50 flex items-center gap-2${wolk ? ' sm:hidden' : ''} rounded-full border border-[#d6dde8] bg-white px-4 py-3 text-[14px] font-medium text-[#1f2933] shadow-[0_8px_24px_rgba(15,23,42,0.18)] transition hover:border-[#3D8EFF] lg:bottom-6 lg:right-6`}
+          className={`vraagbot-knop fixed bottom-24 right-4 z-50 flex items-center gap-2${wolk ? ' sm:hidden' : ''}${tik ? ' vraagbot-tik' : ''} rounded-full border border-[#d6dde8] bg-white px-4 py-3 text-[14px] font-medium text-[#1f2933] shadow-[0_8px_24px_rgba(15,23,42,0.18)] transition hover:border-[#3D8EFF] lg:bottom-6 lg:right-6`}
         >
           <MessageCircle className="h-4 w-4 text-[#3D8EFF]" aria-hidden />
           {/* Een pagina met een eigen belbalk onderaan kan dit label, of de hele knop, op telefoons verbergen (ps5-actie). */}
