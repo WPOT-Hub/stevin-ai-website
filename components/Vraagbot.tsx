@@ -257,13 +257,13 @@ export default function Vraagbot() {
         rel="noopener noreferrer"
         onClick={() => pushDataLayerEvent('reviews_balk_klik')}
         aria-label={`${t.reviewsBalk}: ${GOOGLE_REVIEWS.score}`}
-        className="fixed right-0 top-1/3 z-40 hidden flex-col items-center overflow-hidden rounded-l-[12px] border border-r-0 border-[#d6dde8] bg-white text-[#1f2933] shadow-[0_8px_24px_rgba(15,23,42,0.18)] md:flex"
+        className="fixed right-0 top-1/3 z-40 hidden flex-col items-center overflow-hidden rounded-l-[12px] border border-r-0 border-[#d6dde8] bg-white text-[#1f2933] shadow-[0_4px_12px_rgba(15,23,42,0.10)] md:flex"
       >
         <span className="px-1.5 py-3 text-[10px] font-semibold uppercase tracking-wide text-[#1f2933] [writing-mode:vertical-rl] rotate-180">{t.reviewsBalk}</span>
         <span className="flex flex-col items-center gap-0.5 px-1.5 pb-2">
           <Star className="h-3.5 w-3.5 fill-white text-[#3D8EFF]" strokeWidth={2} aria-hidden />
         </span>
-        <span className="w-full border-t-2 border-[#3D8EFF] bg-white px-1.5 py-1.5 text-center text-[12px] font-semibold text-[#0a0a0a]">{GOOGLE_REVIEWS.score}</span>
+        <span className="w-full border-t border-[#3D8EFF]/40 bg-white px-1.5 py-1.5 text-center text-[12px] font-semibold text-[#0a0a0a]">{GOOGLE_REVIEWS.score}</span>
       </a>
       {open && (
         <div
