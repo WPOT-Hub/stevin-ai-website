@@ -1,3 +1,4 @@
+import { Link } from '@/i18n/navigation'
 import { DonkerBlok, Garantie, Kennismaken, Kosten, LeesVerder, PaginaKop, Punten, Vragen, h2Stijl, tekst } from './RethinkBlokken'
 
 // De nieuwe /google-ads-uitbesteden (W-535), in de stijl van de homepage.
@@ -86,6 +87,26 @@ export default function RethinkGoogleAds() {
           </p>
         }
       />
+
+      <section aria-labelledby="ads-praktijk" className="px-6 pt-10 sm:pt-14">
+        <div className="mx-auto max-w-[1152px] rounded-2xl border border-border bg-[#F3F6FA] px-6 py-8 sm:px-10 sm:py-10">
+          <p className="m-0 text-[14px] font-semibold text-[#2A3A54]">Uit de praktijk: Sterker Witgoed</p>
+          <h2 id="ads-praktijk" className="m-0 mt-2 max-w-[30ch] font-display text-2xl font-extrabold text-primary sm:text-3xl">
+            Wat leverden je Google Ads op? Kijk ook in je webshop.
+          </h2>
+          <p className={`m-0 mt-4 max-w-[690px] ${tekst}`}>
+            Bij Sterker Witgoed telden Google Ads en de webshop een ander aantal aankopen. Voor de werkelijke verkopen
+            kijken we naar de bestellingen in de webshop. Daarnaast laten we apart zien welke aankopen Google aan de
+            advertenties toeschrijft.
+          </p>
+          <Link
+            href="/case-studies/sterker-witgoed"
+            className="mt-4 inline-block min-h-11 rounded-sm py-2 font-semibold text-primary underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+          >
+            Lees de klantcase van Sterker Witgoed
+          </Link>
+        </div>
+      </section>
 
       <section className="px-6 pb-24 pt-20 sm:pt-24">
         <div className="mx-auto max-w-[1152px]">
