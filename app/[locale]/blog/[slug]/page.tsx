@@ -11100,7 +11100,7 @@ function ArticleKostenUitbestedenBody() {
   return (
     <>
       <p className="lead-para">
-        Google Ads uitbesteden kost je twee dingen: het beheer, dat je aan het bureau betaalt, en het advertentiebudget, dat naar Google gaat. Voor het beheer vragen bureaus op hun eigen site meestal tussen de €300 en €500 per maand, en sommige een veelvoud daarvan. Daar komt je budget bovenop, vaak €500 tot €1.000 per maand om mee te beginnen. Wat zo&apos;n bedrag waard is, hangt af van wat er wel en niet in zit. Dit stuk zet de prijzen op een rij, rekent ze door over een jaar, en geeft de vragen die je stelt voordat je tekent.
+        Je betaalt voor beheer en voor de advertenties zelf. Rekenvoorbeeld bij Stevin: €1.499 voor beheer plus €1.000 aan advertenties is €2.499 per maand, excl. btw en zonder eenmalige opstart. Houd je na directe kosten €300 per extra opdracht over? Dan heb je negen extra opdrachten per maand nodig om die maandkosten terug te verdienen.
       </p>
 
       <H2 num="01">Wat kost Google Ads uitbesteden?</H2>
@@ -11180,15 +11180,15 @@ function ArticleKostenUitbestedenBody() {
       <H2 num="06">Wat Stevin.AI kost, en waarom het meer is</H2>
 
       <p>
-        <b>Bij Stevin.AI betaal je vanaf €1.399 per maand, excl. btw, bij jaarbetaling, en €1.499 als je per maand betaalt. Dat is meer dan de meeste pakketten hierboven. Google Ads valt daaronder, samen met je andere kanalen, en je advertentiebudget betaal je zelf aan Google, zonder marge.</b>
+        <b>Beheer begint bij €1.499 per maand bij een maandelijks opzegbaar contract, of €1.399 per maand bij een contract van 12 maanden. In beide gevallen krijg je elke maand een factuur. Bedragen zijn excl. btw. Advertenties betaal je apart. Wat er voor de opstart nodig is en wat dat kost, staat vooraf in je voorstel.</b>
       </p>
 
       <p>
-        Met een budget van €1.000 per maand kom je zo op €2.399 per maand. Daarvoor zetten we eerst de meting goed, zodat elke aanvraag telt, en koppelen we je CRM, zodat je ziet welke aanvraag een opdracht werd. Pas daarna gaat er extra budget naar campagnes. Dan beheren we zoektermen, biedingen, advertenties en landingspagina&apos;s, en ook kanalen als Meta en je website.
+        We controleren eerst hoe je aanvragen worden gemeten. Met de gegevens uit je CRM kijken we welke aanvragen opdrachten worden. Pas daarna gaat er extra budget naar campagnes. Dan beheren we zoektermen, biedingen, advertenties en landingspagina&apos;s, en ook kanalen als Meta en je website.
       </p>
 
       <p>
-        Elke wijziging staat met datum en reden in een logboek dat je zelf kunt inzien. Het account staat op naam van jouw bedrijf. De opstart is maatwerk, en de prijs daarvan hoor je vooraf. Staat alles goed en wil je het daarna zelf doen, dan kan dat vanaf €399 per maand.
+        Elke wijziging staat met datum en reden in een logboek dat je zelf kunt inzien. Het account staat op naam van jouw bedrijf. Staat alles goed en wil je het daarna zelf doen, dan kan dat vanaf €399 per maand.
       </p>
 
       <p>
