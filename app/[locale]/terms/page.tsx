@@ -248,8 +248,13 @@ function TermsDutch() {
       <section>
         <h2 className="text-xl font-semibold">11. Opzegging</h2>
         <p>
-          Je kunt het abonnement maandelijks opzeggen tegen het einde van de
-          lopende maand, tenzij anders overeengekomen. Na beëindiging kun je 30 dagen lang je data opvragen. Je krijgt die in een gangbaar
+          Doen wij het werk voor je, dan liggen de eerste drie maanden vast. Daarna zeg je
+          per maand op, met een opzegtermijn van een maand. Gebruik je alleen het platform,
+          dan zeg je maandelijks op tegen het einde van de lopende maand. Staat in de
+          opdrachtbevestiging iets anders, dan geldt dat.
+        </p>
+        <p className="mt-3">
+          Na beëindiging kun je 30 dagen lang je data opvragen. Je krijgt die in een gangbaar
           bestandsformaat, zonder extra kosten. Binnen 60 dagen na beëindiging verwijderen wij je
           data, behalve wat wij volgens de wet moeten bewaren. Ons platform en de agents die
           daarop draaien, horen bij de dienst en stoppen op de einddatum.
@@ -439,8 +444,13 @@ function TermsEnglish() {
       <section>
         <h2 className="text-xl font-semibold">11. Termination</h2>
         <p>
-          You may terminate the subscription monthly, effective at the end of
-          the running month, unless otherwise agreed. After termination you can request your data for 30 days. You receive it in a common
+          If we do the work for you, the first three months are fixed. After that you can
+          terminate monthly, with one month&apos;s notice. If you only use the platform, you can
+          terminate monthly, effective at the end of the running month. If the order
+          confirmation says otherwise, that applies.
+        </p>
+        <p className="mt-3">
+          After termination you can request your data for 30 days. You receive it in a common
           file format at no extra cost. We delete your data within 60 days after termination,
           except for what we are required to keep by law. Our platform and the agents running on
           it are part of the service and stop on the end date.
