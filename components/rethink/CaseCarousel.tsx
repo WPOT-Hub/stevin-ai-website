@@ -213,7 +213,7 @@ export default function CaseCarousel({ alles = false, bron = 'case_carrousel', m
               >
                 {k.beeld}
                 <div className={`flex flex-col gap-4 px-4 pb-4 pt-1 lg:px-6 lg:py-6 ${voor ? '' : 'pointer-events-none'}`}>
-                  <p className="m-0 font-display text-[13px] font-bold uppercase tracking-[0.14em] text-primary">{k.klant}</p>
+                  <p className="m-0 koplabel text-primary">{k.klant}</p>
                   <h3 className="m-0 font-display text-[24px] font-bold text-primary md:text-[28px]" style={{ letterSpacing: '-0.02em', lineHeight: '1.15' }}>
                     {k.kop}
                   </h3>

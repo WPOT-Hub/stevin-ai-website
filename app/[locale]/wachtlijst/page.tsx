@@ -49,7 +49,7 @@ export default async function WaitlistPage({ params }: Props) {
         <div className="mx-auto max-w-[1200px]">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
             <div>
-              <p className="text-accent text-[12px] font-display font-bold tracking-[0.12em] uppercase mb-6 flex items-center gap-[14px]">
+              <p className="koplabel text-accent mb-6 flex items-center gap-[14px]">
                 {t('form_eyebrow')}
               </p>
               <h2

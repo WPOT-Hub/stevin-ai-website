@@ -110,7 +110,7 @@ export default function RethinkIntegraties() {
           <div className="mt-12 space-y-12">
             {ELKE_DAG.map((g) => (
               <div key={g.kop}>
-                <h3 className="m-0 font-display text-[13px] font-bold uppercase tracking-[0.12em] text-accent">{g.kop}</h3>
+                <h3 className="m-0 koplabel text-accent">{g.kop}</h3>
                 <ul className="m-0 mt-4 grid list-none grid-cols-1 gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
                   {g.kanalen.map((k) => (
                     <li key={k.naam} className="flex gap-4 rounded-[14px] border border-border bg-white p-5 shadow-[0_1px_2px_rgba(10,22,40,0.04)]">

@@ -97,7 +97,7 @@ export default async function CaseStudiesPage({ params }: Props) {
                 className="group border-b border-border py-10 flex flex-col sm:flex-row sm:items-center gap-6 hover:bg-surface transition-colors px-2"
               >
                 <div className="flex-1">
-                  <span className="text-[#3D8EFF] text-[12px] font-display font-bold tracking-[0.08em] uppercase mb-4 block">
+                  <span className="koplabel text-[#3D8EFF] mb-4 block">
                     {cs.industry}
                   </span>
                   <h2 className="text-[19px] font-display font-bold text-primary mb-2 leading-tight group-hover:text-[#3D8EFF] transition-colors">
