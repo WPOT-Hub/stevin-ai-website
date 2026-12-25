@@ -6,6 +6,8 @@
 >
 > Wat dit concept oplost ten opzichte van de huidige tekst: die beschrijft alleen een softwareplatform, terwijl we ook mensenwerk en bouwwerk verkopen (bij Boersma valt daarmee de helft van de maandomzet en de volledige opstart buiten het contract). Verder ontbraken een kader voor acties door mensen en agents, de inzet van externen, en de beloften van de aanbodpagina.
 
+> **Open punt voor de jurist (25 dec 2026):** de Europese Dataverordening (2023/2854) geeft klanten van softwarediensten recht op hun exporteerbare gegevens bij een overstap. Toets voor invoering of en in hoeverre onze vastlegging (M2.3) daaronder valt, en of de dertig dagen om te exporteren uit A11 daarbij passen.
+
 ---
 
 ## Hoofdstuk A. Algemene bepalingen
@@ -109,9 +111,7 @@ Elk van beide partijen kan de overeenkomst beëindigen als de ander wezenlijk te
 
 **Overdracht.** Bij beëindiging of bij overstap naar een andere vorm van samenwerking blijven je accounts en je gegevens van jou, met de campagnes en de meting die erin staan. Vraag je om je gegevens, dan leveren wij ze zonder aanvullende kosten in een gangbaar bestandsformaat. Ons platform, de bewaking en onze eigen vastlegging (M2.3) horen bij de dienst en stoppen bij beëindiging. Je rechten op je persoonsgegevens uit de wet en de Verwerkersovereenkomst blijven gelden, ook voor gegevens die in die vastlegging staan.
 
-> **Aangepast 25 dec 2026:** hier stond dat de klant het dossier en de vastgelegde besluiten meekrijgt. Dat is eruit, zodat dit artikel hetzelfde zegt als stevin.ai: accounts en gegevens zijn van de klant.
->
-> **Voor de jurist:** de Europese Dataverordening (2023/2854) geeft klanten van softwarediensten recht op hun exporteerbare gegevens bij een overstap. Toets of en in hoeverre onze vastlegging daaronder valt, en of de termijn van dertig dagen daarbij past.
+> **Aangepast 25 dec 2026:** hier stond dat de klant het dossier en de vastgelegde besluiten meekrijgt. Dat is eruit, zodat dit artikel hetzelfde zegt als stevin.ai: accounts en gegevens zijn van de klant. Zie het open punt voor de jurist bovenaan.
 
 ### A12. Aansprakelijkheid
 Onze totale aansprakelijkheid voor samenhangende gebeurtenissen in één contractjaar is beperkt tot de vergoedingen die voor de getroffen diensten in de twaalf maanden daarvoor zijn betaald of verschuldigd. Valt de gebeurtenis binnen de eerste twaalf maanden, dan geldt het bedrag dat voor die eerste twaalf contractmaanden is betaald of verschuldigd.
