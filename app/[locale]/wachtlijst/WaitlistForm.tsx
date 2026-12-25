@@ -170,7 +170,7 @@ export default function WaitlistForm() {
       </div>
 
       {status === 'error' && errorMsg ? (
-        <p className="text-[13px] text-[#F4216A]">{errorMsg}</p>
+        <p className="text-[13px] text-[#D23F57]">{errorMsg}</p>
       ) : null}
 
       <button

@@ -129,7 +129,7 @@ export default function HeroHeadline({ locale }: { locale: string }) {
         className="font-display font-bold text-white leading-[1.05] tracking-[-0.035em]"
         style={{ fontWeight: 700, fontSize: 'clamp(40px, 4.6vw, 64px)', maxWidth: '18ch' }}
       >
-        {c.line} <span className="text-[#3D8EFF]">{c.accent}</span>
+        {c.line} {c.accent}
       </h1>
 
       {showSwitch && (

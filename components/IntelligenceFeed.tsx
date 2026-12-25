@@ -271,17 +271,17 @@ const SCENARIO_MAP_EN: Record<FeedVariant, FeedLine[][]> = {
 // ── Color mapping ──
 
 const COLOR_MAP = {
-  pink: 'text-[#F4216A]',
+  pink: 'text-white font-semibold',
   blue: 'text-[#3D8EFF]',
-  neon: 'text-[#00D4A0]',
+  neon: 'text-[#3D8EFF]',
   muted: 'text-white/40',
   white: 'text-white/70',
 }
 
 const PREFIX_COLOR_MAP = {
-  pink: 'text-[#F4216A]/60',
+  pink: 'text-white/60',
   blue: 'text-[#3D8EFF]/60',
-  neon: 'text-[#00D4A0]/60',
+  neon: 'text-[#3D8EFF]/60',
   muted: 'text-white/25',
   white: 'text-white/40',
 }
@@ -382,13 +382,13 @@ export default function IntelligenceFeed({ variant = 'all', locale = 'nl' }: Int
       {/* Header bar */}
       <div className="flex items-center gap-2 px-4 py-2.5 border-b border-white/[0.06] bg-white/[0.02]">
         <div className="flex gap-1.5">
-          <div className="w-2 h-2 rounded-full bg-[#F4216A]/60" />
-          <div className="w-2 h-2 rounded-full bg-[#FFB800]/60" />
-          <div className="w-2 h-2 rounded-full bg-[#00D4A0]/60" />
+          <div className="w-2 h-2 rounded-full bg-white/20" />
+          <div className="w-2 h-2 rounded-full bg-white/20" />
+          <div className="w-2 h-2 rounded-full bg-white/20" />
         </div>
         <span className="text-[10px] font-medium text-white/20 ml-2 tracking-wide uppercase">Stevin Intelligence Feed</span>
         <div className="ml-auto flex items-center gap-1.5">
-          <span className="w-1.5 h-1.5 rounded-full bg-[#00D4A0] animate-pulse" />
+          <span className="w-1.5 h-1.5 rounded-full bg-[#3D8EFF] animate-pulse" />
           <span className="text-[10px] text-white/25">Live</span>
         </div>
       </div>

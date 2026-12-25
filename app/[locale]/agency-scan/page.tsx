@@ -47,7 +47,7 @@ export default async function AgencyScanPage({ params }: Props) {
             style={{ fontSize: 'clamp(34px, 4vw, 56px)', letterSpacing: '-0.03em', lineHeight: '1.08', maxWidth: '18ch' }}
           >
             {t('hero_h1')}{' '}
-            <span className="text-accent">{t('hero_h1_accent')}</span>
+            <span>{t('hero_h1_accent')}</span>
           </h1>
 
           <p
@@ -119,7 +119,7 @@ export default async function AgencyScanPage({ params }: Props) {
                 style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)' }}
               >
                 {t('how_h2')}{' '}
-                <span className="text-accent">{t('how_h2_accent')}</span>
+                <span>{t('how_h2_accent')}</span>
               </h2>
 
               <p className="text-muted leading-[1.6] mb-10" style={{ fontSize: '17px' }}>
@@ -156,13 +156,13 @@ export default async function AgencyScanPage({ params }: Props) {
               {[
                 {
                   label: 'CRITICAL',
-                  color: '#F4216A',
+                  color: '#D23F57',
                   title: '[FAKE CONVERSION] Meta optimaliseert op soft events',
                   body: 'De pixel telt bijna zeven keer zoveel conversies als GA4. Dan traint het algoritme op bezoekers die meteen weggaan, niet op klanten.',
                 },
                 {
                   label: 'HIGH',
-                  color: '#F5A623',
+                  color: '#E2EEFF',
                   title: '[BUDGET WASTE] Brand-term kannibalisatie gedetecteerd',
                   body: 'Er loopt budget op je eigen merknaam, terwijl het grootste deel van dat verkeer ook zonder advertentie was gekomen.',
                 },

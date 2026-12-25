@@ -55,13 +55,13 @@
   --color-accent-diep: #3D8EFF;
   --color-accent-dieper: #3D8EFF;
 
-  /* CTA accent: brand teal for high-impact buttons */
-  --color-neon: #00D4A0;
-  --color-neon-dark: #00B889;
+  /* Was teal. Huisstijlgids 8 dec 2026: alleen Navy, Blauw, Wit, Licht, IJs. */
+  --color-neon: #3D8EFF;
+  --color-neon-dark: #3D8EFF;
 
-  /* Brand pink: secondary accent */
-  --color-pink: #F4216A;
-  --color-pink-dark: #D91D5E;
+  /* Was roze. Nu alleen nog als foutkleur: negatief uit de Desk-tokens. */
+  --color-pink: #D23F57;
+  --color-pink-dark: #D23F57;
 
   /* Surfaces */
   --color-surface: #F7F9FC;
@@ -736,3 +736,9 @@ section {
 /* USP-topbar: header en pagina 32px omlaag zolang de balk er is. */
 body:has(.usp-balk) header.fixed { top: 32px; }
 body:has(.usp-balk) .shell-main { padding-top: 104px; }
+
+/* Chatknop: een korte tik voor wie het wolkje niet krijgt, een keer per bezoek (Koen 9 dec). */
+@keyframes vraagbot-tik { 0%, 100% { transform: scale(1); } 30% { transform: scale(1.12); } 60% { transform: scale(0.97); } }
+@media (prefers-reduced-motion: no-preference) {
+  .vraagbot-tik { animation: vraagbot-tik 0.7s ease-in-out 1; }
+}

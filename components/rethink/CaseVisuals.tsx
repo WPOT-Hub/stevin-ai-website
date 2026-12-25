@@ -39,17 +39,16 @@ export function BeeldKader({
 
 /** Een rij grote tellers naast elkaar. */
 export function Tellers({ items }: { items: { getal: string; label: string }[] }) {
+  // Huisstijlgids 8 dec 2026: geen cijfertegels. Een regel per uitkomst, met een
+  // haarlijn erboven, het getal vet in de zin.
   return (
-    <div className="grid gap-4 sm:grid-cols-3">
+    <ul className="m-0 grid list-none gap-0 p-0">
       {items.map((x) => (
-        <div key={x.label} className="rounded-xl border border-border bg-[#F7F8FA] px-6 py-6">
-          <div className="font-display text-[44px] font-extrabold leading-none text-primary" style={{ letterSpacing: '-0.03em' }}>
-            {x.getal}
-          </div>
-          <div className="mt-3 text-[15px] leading-[1.45] text-[#2A3A54]">{x.label}</div>
-        </div>
+        <li key={x.label} className="border-t border-border py-5 text-[18px] leading-[1.45] text-[#2A3A54] last:border-b">
+          <span className="font-display font-extrabold text-primary">{x.getal}</span> {x.label}
+        </li>
       ))}
-    </div>
+    </ul>
   )
 }
 

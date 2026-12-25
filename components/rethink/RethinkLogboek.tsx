@@ -29,7 +29,7 @@ const STIJL = `
   .lgb-velden { margin: 0; display: grid; gap: 12px; padding-top: 12px; border-top: 1px solid #D6DDE8; }
   .lgb-velden dt { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #5A6B82; }
   .lgb-velden dd { margin: 4px 0 0; font-size: 14px; line-height: 1.4; color: #2A3A54; }
-  .lgb-rij[data-actief] { border-color: #3C8EFF; background: #fff; box-shadow: 0 0 0 3px rgba(60,142,255,.15); }
+  .lgb-rij[data-actief] { border-color: #3D8EFF; background: #fff; box-shadow: 0 0 0 3px rgba(60,142,255,.15); }
   @media (min-width: 640px) { .lgb-velden { grid-template-columns: repeat(3, 1fr); } }
   @media (min-width: 1024px) { .lgb-rij { grid-template-columns: 1.35fr 1fr; align-items: center; } .lgb-velden { padding: 0 0 0 24px; border-top: 0; border-left: 1px solid #D6DDE8; } }
 `

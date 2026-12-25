@@ -44,7 +44,7 @@ export default async function AuditPage({ params }: Props) {
             style={{ fontSize: 'clamp(34px, 4vw, 56px)', letterSpacing: '-0.03em', lineHeight: '1.08', maxWidth: '16ch' }}
           >
             {t('hero_h1')}{' '}
-            <span className="text-accent">{t('hero_h1_accent')}</span>
+            <span>{t('hero_h1_accent')}</span>
           </h1>
 
           <p
@@ -121,13 +121,13 @@ export default async function AuditPage({ params }: Props) {
               {[
                 {
                   label: 'CRITICAL',
-                  color: '#F4216A',
+                  color: '#D23F57',
                   title: '[FAKE CONVERSION] Meta optimaliseert op soft events',
                   body: 'De pixel telt veel meer conversies dan GA4. Dan traint het algoritme op bezoekers die meteen weggaan, niet op klanten.',
                 },
                 {
                   label: 'HIGH',
-                  color: '#F5A623',
+                  color: '#E2EEFF',
                   title: '[CREATIVE FATIGUE] Advertentie raakt uitgekeken',
                   body: 'De doorklikratio zakt weg ten opzichte van de eigen basislijn, terwijl de klikprijs oploopt. Tijd om te verversen.',
                 },
@@ -170,7 +170,7 @@ export default async function AuditPage({ params }: Props) {
                 style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)' }}
               >
                 {t('form_h2_line1')}<br />{t('form_h2_line2')}<br />
-                <span className="text-accent">{t('form_h2_line3')}</span>
+                <span>{t('form_h2_line3')}</span>
               </h2>
               <p className="text-muted text-[16px] leading-relaxed mt-4">
                 {t('form_sub')}

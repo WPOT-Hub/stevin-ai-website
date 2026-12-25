@@ -27,7 +27,7 @@ const organization = {
     url: 'https://stevin.ai/icon.png',
     contentUrl: 'https://stevin.ai/icon.png',
   },
-  image: 'https://stevin.ai/og-image.png',
+  image: 'https://stevin.ai/og/stevin-brein.jpg',
   foundingLocation: {
     '@type': 'Place',
     address: {

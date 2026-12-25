@@ -95,7 +95,7 @@ export default async function GoogleAdGrantsNederlandPage({ params }: Props) {
             className="m-0 text-balance font-display font-extrabold text-primary"
             style={{ fontSize: 'clamp(34px, 4vw, 56px)', letterSpacing: '-0.03em', lineHeight: '1.08', maxWidth: '18ch' }}
           >
-            Google Ad Grants aanvragen voor je <span className="text-accent">stichting of vereniging</span>
+            Google Ad Grants aanvragen voor je stichting of vereniging
           </h1>
 
           <p className="m-0 mt-6 max-w-[640px] text-[18px] leading-[1.6] text-[#2A3A54]">

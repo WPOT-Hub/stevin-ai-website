@@ -168,7 +168,7 @@ export default async function VentureLabPage({ params }: Props) {
                 className="font-display font-extrabold text-white leading-[1.04] tracking-[-0.03em]"
                 style={{ fontWeight: 700, fontSize: 'clamp(40px, 4.6vw, 64px)', maxWidth: '15ch' }}
               >
-                {c.heroH1a}<span className="text-[#3D8EFF]">{c.heroH1b}</span>
+                {c.heroH1a}{c.heroH1b}
               </h1>
               <p className="text-white/60 leading-[1.6]" style={{ fontSize: '19px', maxWidth: '540px', marginTop: '30px' }}>
                 {c.heroSub}
@@ -207,7 +207,7 @@ export default async function VentureLabPage({ params }: Props) {
                 />
 
                 <div className="absolute top-5 left-5 z-20 flex items-center gap-2">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#00D4A0]" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#3D8EFF]" />
                   <span className="font-mono text-[10.5px] tracking-[0.14em] uppercase text-white/55">{c.pipelineLabel}</span>
                 </div>
 
@@ -222,12 +222,12 @@ export default async function VentureLabPage({ params }: Props) {
                 <svg className="absolute inset-0 z-10" width="440" height="540" viewBox="0 0 440 540" fill="none">
                   <path d="M40 150 L150 252 L70 354 L220 452" stroke="url(#vlpath)" strokeWidth="1.5" strokeDasharray="3 5" opacity="0.55" />
                   {GEO.map((p) => (
-                    <circle key={p.n} cx={p.x} cy={p.y} r="3.5" fill={p.highlight ? '#00D4A0' : '#3D8EFF'} />
+                    <circle key={p.n} cx={p.x} cy={p.y} r="3.5" fill={p.highlight ? '#3D8EFF' : '#3D8EFF'} />
                   ))}
                   <defs>
                     <linearGradient id="vlpath" x1="0" y1="0" x2="440" y2="540" gradientUnits="userSpaceOnUse">
                       <stop stopColor="#3D8EFF" />
-                      <stop offset="1" stopColor="#00D4A0" />
+                      <stop offset="1" stopColor="#3D8EFF" />
                     </linearGradient>
                   </defs>
                 </svg>
@@ -236,14 +236,14 @@ export default async function VentureLabPage({ params }: Props) {
                   <div
                     key={p.n}
                     className={`absolute z-20 w-[188px] rounded-xl border px-3.5 py-2.5 backdrop-blur-md ${
-                      p.highlight ? 'border-[#00D4A0]/40 bg-[#00D4A0]/[0.08]' : 'border-white/15 bg-[#0A1628]/55'
+                      p.highlight ? 'border-[#3D8EFF]/40 bg-[#3D8EFF]/[0.08]' : 'border-white/15 bg-[#0A1628]/55'
                     }`}
                     style={{ left: p.x + 12, top: p.y, transform: 'translateY(-50%)' }}
                   >
                     <div className="flex items-center gap-2">
-                      <span className={`font-mono text-[10px] ${p.highlight ? 'text-[#00D4A0]' : 'text-[#3D8EFF]'}`}>{p.n}</span>
+                      <span className={`font-mono text-[10px] ${p.highlight ? 'text-[#3D8EFF]' : 'text-[#3D8EFF]'}`}>{p.n}</span>
                       <span className="font-display text-[14px] font-bold leading-tight text-white">{c.pipeline[i].label}</span>
-                      {p.highlight && <span className="ml-auto text-[12px] text-[#00D4A0]">&#9650;</span>}
+                      {p.highlight && <span className="ml-auto text-[12px] text-[#3D8EFF]">&#9650;</span>}
                     </div>
                     <p className="mt-0.5 text-[11.5px] leading-snug text-white/50">{c.pipeline[i].note}</p>
                   </div>

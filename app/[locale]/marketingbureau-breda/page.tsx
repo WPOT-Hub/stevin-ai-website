@@ -15,7 +15,7 @@ const lokaalBedrijf = {
   description:
     'Marketingbureau in Breda voor online marketing, meting, koppelingen en automatisering met AI.',
   url: 'https://stevin.ai/marketingbureau-breda',
-  image: 'https://stevin.ai/og-image.png',
+  image: 'https://stevin.ai/og/stevin-brein.jpg',
   telephone: TELEFOON.e164,
   parentOrganization: { '@id': 'https://stevin.ai/#organization' },
   address: {
