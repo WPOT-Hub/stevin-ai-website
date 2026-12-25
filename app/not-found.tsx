@@ -41,10 +41,10 @@ const LIJNEN: Array<[number, number]> = [
 const LOS: [number, number] = [96, 130]
 
 const css = `
-.nf-knop { transition: background-color .15s, border-color .15s, color .15s; }
-.nf-knop:hover { background-color: #2f7af0; }
-.nf-knop-rand:hover { border-color: rgba(255,255,255,.45); color: #fff; background-color: transparent; }
-.nf-knop:focus-visible { outline: 2px solid ${ACCENT}; outline-offset: 3px; }
+.nf-knop { display: inline-flex; align-items: center; gap: 14px; padding: 4px 0 8px; border-bottom: 2px solid ${ACCENT}; color: #fff; font-size: 18px; font-weight: 700; line-height: 1.25; text-decoration: none; }
+.nf-link { padding: 12px 0; font-size: 16px; font-weight: 600; color: rgba(255,255,255,.75); text-decoration: underline; text-decoration-color: rgba(255,255,255,.35); text-decoration-thickness: 1px; text-underline-offset: 7px; transition: color .15s; }
+.nf-link:hover { color: #fff; }
+.nf-knop:focus-visible, .nf-link:focus-visible { outline: 2px solid ${ACCENT}; outline-offset: 3px; }
 
 .nf-tast { opacity: 0; stroke-dasharray: 1; stroke-dashoffset: .35;
   animation: nf-tast 1.3s ease-out both; }
@@ -188,50 +188,17 @@ export default function NotFound() {
           <p style={{ fontSize: '17px', color: 'rgba(255,255,255,0.62)', lineHeight: 1.6, margin: '0 auto 36px', maxWidth: '440px' }}>
             Deze pagina bestaat niet meer, of de link klopt niet. Kies hieronder waar je heen wilt.
           </p>
-          <nav aria-label="Verder naar" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '12px' }}>
-            <Link
-              href="/"
-              className="nf-knop"
-              style={{
-                padding: '12px 24px',
-                backgroundColor: ACCENT,
-                color: '#ffffff',
-                fontSize: '14px',
-                fontWeight: 600,
-                borderRadius: '12px',
-                textDecoration: 'none',
-              }}
-            >
+          <nav aria-label="Verder naar" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'center', gap: '8px 32px' }}>
+            <Link href="/" className="nf-knop">
               Naar de homepage
+              <svg width="20" height="15" viewBox="0 0 16 12" fill="none" stroke={ACCENT} strokeWidth="2" aria-hidden="true">
+                <path d="M0 6h14M9 1l5 5-5 5" />
+              </svg>
             </Link>
-            <Link
-              href="/platform"
-              className="nf-knop nf-knop-rand"
-              style={{
-                padding: '12px 24px',
-                border: '1px solid rgba(255,255,255,0.22)',
-                color: 'rgba(255,255,255,0.82)',
-                fontSize: '14px',
-                fontWeight: 600,
-                borderRadius: '12px',
-                textDecoration: 'none',
-              }}
-            >
+            <Link href="/platform" className="nf-link">
               Zo werkt Stevin
             </Link>
-            <Link
-              href="/kennismaking"
-              className="nf-knop nf-knop-rand"
-              style={{
-                padding: '12px 24px',
-                border: '1px solid rgba(255,255,255,0.22)',
-                color: 'rgba(255,255,255,0.82)',
-                fontSize: '14px',
-                fontWeight: 600,
-                borderRadius: '12px',
-                textDecoration: 'none',
-              }}
-            >
+            <Link href="/kennismaking" className="nf-link">
               Plan een kennismaking
             </Link>
           </nav>
