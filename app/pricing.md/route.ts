@@ -66,7 +66,7 @@ Vanaf €399 per maand, excl. btw, bij jaarbetaling. €499 als je per maand bet
 
 ## Looptijd en garantie
 
-Doen wij het voor je, dan liggen de eerste drie maanden vast. Daarna zeg je per maand op. Ben je na de eerste maand niet tevreden, dan betaal je die maand niet en stopt de opdracht. De opstart krijg je niet terug.
+Doen wij het voor je, dan liggen de eerste drie maanden vast. Daarna zeg je per maand op, met een maand opzegtermijn. Ben je na de eerste maand niet tevreden, dan betaal je die maand niet en stopt de opdracht. De opstart krijg je niet terug.
 
 ## Je prijs groeit niet mee met je advertentiebudget
 
