@@ -37,7 +37,7 @@ export default async function TermsPage({ params }: Props) {
   const { locale } = await params
   setRequestLocale(locale)
   const isEn = locale === 'en'
-  const lastUpdated = isEn ? '7 November 2026' : '7 november 2026'
+  const lastUpdated = isEn ? '25 December 2026' : '25 december 2026'
 
   return (
     <main className="bg-surface text-primary">
@@ -85,11 +85,11 @@ function TermsDutch() {
       <section>
         <h2 className="text-xl font-semibold">1. Wie zijn wij</h2>
         <p>
-          Stevin.AI (&quot;Stevin&quot;, &quot;wij&quot;, &quot;ons&quot;) is een marketing
-          intelligence platform geleverd door Stevin.AI B.V., gevestigd in Breda,
-          Nederland (KvK 42138941). Wij helpen marketingteams en bureaus om campagne-issues eerder
-          te signaleren dan reguliere rapportage doet, door paid en owned media data
-          continu te monitoren en te interpreteren.
+          Stevin.AI (&quot;Stevin&quot;, &quot;wij&quot;, &quot;ons&quot;) is een agentic agency: een bureau met een eigen platform.
+          Achter Stevin staat Stevin.AI B.V., gevestigd in Breda, Nederland (KvK 42138941).
+          Wij halen klanten voor je binnen en bouwen agents die werk daaromheen doen, van
+          het eerste contact tot de opvolging. Wat we voor jou doen, staat in de
+          opdrachtbevestiging.
         </p>
       </section>
 
@@ -114,24 +114,37 @@ function TermsDutch() {
           verantwoordelijk is.
         </p>
         <p>
-          <strong>Het platform</strong> signaleert en adviseert op basis van
-          gekoppelde marketingdata. Daar is Stevin <strong>read-only</strong> waar het
-          kan: het platform wijzigt uit zichzelf niets in je advertentieaccounts. Waar
-          het wel een actie kan voorbereiden, bijvoorbeeld het opstellen van een
-          e-mail, gebeurt dat pas na expliciete review door een mens.
+          <strong>Het platform</strong> signaleert en adviseert op basis van gekoppelde
+          marketingdata. Het leest mee en wijzigt niets in je accounts, tenzij dat in de
+          opdrachtbevestiging is afgesproken.
         </p>
         <p>
-          <strong>Beheer</strong>, als je dat bij ons afneemt, betekent dat wij in
-          jouw opdracht wel wijzigingen doorvoeren in je accounts: campagnes,
-          budgetten, zoekwoorden, advertenties en de bijbehorende meetinrichting. Dat
-          gebeurt binnen wat we vooraf hebben afgesproken. Je blijft eigenaar van de
-          accounts en kunt onze toegang op elk moment intrekken.
+          <strong>Beheer en agents</strong>, als je dat bij ons afneemt, betekent dat wij in
+          jouw opdracht werk doen in je accounts en systemen: campagnes, budgetten,
+          zoekwoorden, advertenties, meting en opvolging. Dat doen onze mensen en onze
+          geautomatiseerde systemen, waaronder AI-agents. In de opdrachtbevestiging staat in
+          welke accounts, wat voor werk, hoe zelfstandig en binnen welke grenzen. Daarbuiten
+          handelen wij niet. Willen we daar iets aan veranderen, dan doen we dat pas als jij
+          het per mail of bericht bevestigt. Je blijft eigenaar van de accounts en kunt onze
+          toegang op elk moment intrekken.
+        </p>
+        <p>
+          <strong>Jouw akkoord per keer.</strong> Zolang de opdrachtbevestiging niets anders
+          zegt, vragen wij per keer je akkoord voordat we een budget verhogen boven de
+          afgesproken grens, namens jou publiceren of versturen, gegevens verwijderen, je
+          facturatie wijzigen of een verplichting namens jou aangaan.
+        </p>
+        <p>
+          <strong>Vastlegging.</strong> Van elke wijziging in je accounts leggen wij vast wat
+          er is gedaan, wanneer, op welke grond en door wie of wat. Dat krijg je op verzoek
+          te zien.
         </p>
         <p>
           <strong>Advertentiebudget.</strong> Je advertentiebudget betaal je
           rechtstreeks aan het advertentieplatform, niet aan ons, en wij rekenen daar
           geen opslag over. Het budget en een dagmaximum spreken we vooraf af en
-          leggen we schriftelijk vast; wijzigen doen we alleen met jouw akkoord.
+          leggen we schriftelijk vast. Binnen die grenzen verdelen en sturen wij bij, daarbuiten
+          alleen met jouw akkoord.
           Kosten die het platform in rekening brengt blijven voor jouw rekening, ook
           bij klikfraude, een geschorst account of een tariefwijziging van het
           platform, tenzij die kosten het gevolg zijn van opzet of bewuste
@@ -198,10 +211,11 @@ function TermsDutch() {
           Adviezen, signalen, briefings en rapportages binnen Stevin worden
           (mede)gegenereerd door AI-modellen van externe AI-leveranciers (zie
           Bijlage 1 bij de verwerkersovereenkomst). Output is geen vervanging voor professioneel marketing-oordeel.
-          Eindverantwoordelijkheid voor beslissingen op basis van Stevin-output
-          ligt bij jou of je consultant. Stevin doet redelijke inspanningen om
-          kwaliteit en relevantie te bewaken (human-in-the-loop bij taken,
-          confidence-aanduidingen, evidence-strips).
+          AI kan fouten maken. Wij bewaken de kwaliteit met controles, deels automatisch en
+          deels door mensen. Jij beslist over je strategie, je budget en wat je aanlevert. Voor
+          het werk dat wij binnen de afspraken van artikel 3 zelf doen, zijn wij
+          verantwoordelijk voor een zorgvuldige uitvoering. Praat je rechtstreeks met een
+          AI-systeem van ons, dan zie of hoor je dat aan het begin van het gesprek.
         </p>
       </section>
 
@@ -210,8 +224,8 @@ function TermsDutch() {
         <p>
           Het Stevin-platform, inclusief code, design, AI-prompts en datamodellen,
           is eigendom van Stevin.AI B.V. of haar licentiegevers. Je krijgt een niet-exclusieve, niet-overdraagbare
-          gebruikslicentie voor de duur van het abonnement. Data die jij in Stevin
-          inbrengt (jouw klantdata, campagnes, briefings) blijft van jou.
+          gebruikslicentie voor de duur van het abonnement. Je accounts blijven van jou, met de campagnes en de meting die erin staan, net als de
+          data die jij in Stevin inbrengt.
         </p>
       </section>
 
@@ -230,9 +244,10 @@ function TermsDutch() {
         <h2 className="text-xl font-semibold">11. Opzegging</h2>
         <p>
           Je kunt het abonnement maandelijks opzeggen tegen het einde van de
-          lopende maand, tenzij anders overeengekomen. Bij beeindiging blijft jouw
-          data 30 dagen beschikbaar voor export, daarna wordt deze verwijderd
-          conform onze retentie-policy.
+          lopende maand, tenzij anders overeengekomen. Na beëindiging kun je 30 dagen lang je data opvragen. Je krijgt die in een gangbaar
+          bestandsformaat, zonder extra kosten. Binnen 60 dagen na beëindiging verwijderen wij je
+          data, behalve wat wij volgens de wet moeten bewaren. Ons platform en de agents die
+          daarop draaien, horen bij de dienst en stoppen op de einddatum.
         </p>
       </section>
 
@@ -263,11 +278,10 @@ function TermsEnglish() {
       <section>
         <h2 className="text-xl font-semibold">1. Who we are</h2>
         <p>
-          Stevin.AI (&quot;Stevin&quot;, &quot;we&quot;, &quot;us&quot;) is a marketing
-          intelligence platform operated by Stevin.AI B.V., registered in Breda, the
-          Netherlands (KvK 42138941). We help marketing teams and agencies catch
-          campaign issues earlier than regular reporting does, by continuously
-          monitoring and interpreting paid and owned media data.
+          Stevin.AI (&quot;Stevin&quot;, &quot;we&quot;, &quot;us&quot;) is an agentic agency: an agency with its own platform.
+          Stevin is operated by Stevin.AI B.V., registered in Breda, the Netherlands (KvK 42138941).
+          We win customers for you and build agents that do work around that, from first
+          contact to follow-up. What we do for you is set out in the order confirmation.
         </p>
       </section>
 
@@ -291,24 +305,34 @@ function TermsEnglish() {
           responsible for what.
         </p>
         <p>
-          <strong>The platform</strong> signals and advises based on connected
-          marketing data. There Stevin is <strong>read-only</strong> wherever
-          possible: the platform does not change anything in your advertising accounts
-          on its own. Where it can prepare an action, such as drafting an email, that
-          happens only after explicit human review.
+          <strong>The platform</strong> signals and advises based on connected marketing data.
+          It reads along and changes nothing in your accounts, unless that is agreed in the
+          order confirmation.
         </p>
         <p>
-          <strong>Management</strong>, if you buy that from us, means we do make
-          changes in your accounts on your instruction: campaigns, budgets, keywords,
-          ads and the related measurement setup. That happens within what we agreed
-          beforehand. You remain the owner of the accounts and can withdraw our access
-          at any time.
+          <strong>Management and agents</strong>, if you buy that from us, means we work in your
+          accounts and systems on your instruction: campaigns, budgets, keywords, ads,
+          measurement and follow-up. That work is done by our people and by our automated
+          systems, including AI agents. The order confirmation states in which accounts, what
+          kind of work, how independently and within which limits. We do not act outside
+          those limits. We only change them once you confirm this by email or message. You
+          remain the owner of the accounts and can withdraw our access at any time.
+        </p>
+        <p>
+          <strong>Your approval each time.</strong> Unless the order confirmation says otherwise,
+          we ask for your approval each time before we raise a budget above the agreed limit,
+          publish or send anything on your behalf, delete data, change your billing or enter
+          into an obligation on your behalf.
+        </p>
+        <p>
+          <strong>Records.</strong> For every change in your accounts we record what was done,
+          when, on what basis and by whom or what. You can see this on request.
         </p>
         <p>
           <strong>Advertising budget.</strong> You pay your advertising budget
           directly to the advertising platform, not to us, and we do not add a markup.
-          We agree the budget and a daily cap beforehand and record it in writing;
-          changes happen only with your approval. Costs charged by the platform remain
+          We agree the budget and a daily cap beforehand and record it in writing. Within those limits we allocate and adjust, beyond them only
+          with your approval. Costs charged by the platform remain
           for your account, including in cases of click fraud, a suspended account or a
           platform pricing change, unless those costs result from our intent or
           conscious recklessness.
@@ -372,11 +396,11 @@ function TermsEnglish() {
           Advice, signals, briefings and reports within Stevin are (co-)generated
           by AI models from external AI providers (see Annex 1 to the data
           processing agreement). Output
-          does not replace professional marketing judgement. Final responsibility
-          for decisions made based on Stevin output rests with you or your
-          consultant. Stevin makes reasonable efforts to safeguard quality and
-          relevance (human-in-the-loop for tasks, confidence indicators,
-          evidence strips).
+          does not replace professional marketing judgement. AI can make mistakes. We safeguard quality with checks, partly automated and partly
+          done by people. You decide on your strategy, your budget and what you supply. For the
+          work we do ourselves within the agreements of article 3, we are responsible for
+          careful execution. If you talk directly to one of our AI systems, you will see or
+          hear that at the start of the conversation.
         </p>
       </section>
 
@@ -386,8 +410,8 @@ function TermsEnglish() {
           The Stevin platform, including code, design, AI prompts and data
           models, is owned by Stevin.AI B.V. or its licensors. You receive a non-exclusive,
           non-transferable usage licence for the duration of the subscription.
-          Data you bring into Stevin (your client data, campaigns, briefings)
-          remains yours.
+          Your accounts remain yours, including the campaigns and measurement in them, as does
+          the data you bring into Stevin.
         </p>
       </section>
 
@@ -406,9 +430,10 @@ function TermsEnglish() {
         <h2 className="text-xl font-semibold">11. Termination</h2>
         <p>
           You may terminate the subscription monthly, effective at the end of
-          the running month, unless otherwise agreed. Upon termination your
-          data remains available for export for 30 days, after which it is
-          deleted according to our retention policy.
+          the running month, unless otherwise agreed. After termination you can request your data for 30 days. You receive it in a common
+          file format at no extra cost. We delete your data within 60 days after termination,
+          except for what we are required to keep by law. Our platform and the agents running on
+          it are part of the service and stop on the end date.
         </p>
       </section>
 

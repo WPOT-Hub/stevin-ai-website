@@ -28,7 +28,7 @@ export default async function PrivacyPage({ params }: Props) {
   const { locale } = await params
   setRequestLocale(locale)
   const isEn = locale === 'en'
-  const lastUpdated = isEn ? '20 November 2026' : '20 november 2026'
+  const lastUpdated = isEn ? '25 December 2026' : '25 december 2026'
 
   return (
     <main className="bg-surface text-primary">
@@ -147,7 +147,7 @@ function PrivacyDutch() {
         <p>
           Account-gegevens bewaren wij zolang je een actief account hebt, plus 12 maanden na
           beeindiging voor administratieve en fiscale verplichtingen. Campagne-data wordt
-          verwijderd binnen 30 dagen na het ontkoppelen van een platform of het opzeggen van
+          verwijderd binnen 60 dagen na het ontkoppelen van een platform of het opzeggen van
           de dienst.
         </p>
       </section>
@@ -350,7 +350,7 @@ function PrivacyEnglish() {
         <p>
           We retain account data for as long as you have an active account, plus 12 months
           after termination for administrative and tax obligations. Campaign data is deleted
-          within 30 days after a platform is disconnected or the service is cancelled.
+          within 60 days after a platform is disconnected or the service is cancelled.
         </p>
       </section>
 
