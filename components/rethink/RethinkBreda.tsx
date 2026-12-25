@@ -56,7 +56,7 @@ const KLEIN = [
   },
   {
     t: 'Waar je aan vastzit',
-    d: 'Betaal je per maand, dan stop je wanneer je wilt. Accounts en data staan op jouw naam. Ben je na de eerste maand niet tevreden, dan betaal je die maand niet.',
+    d: 'Betaal je per maand, dan zeg je per maand op. Je accounts staan op jouw naam. Ben je na de eerste maand niet tevreden, dan betaal je die maand niet.',
   },
 ]
 

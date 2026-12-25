@@ -30,7 +30,7 @@ export const revalidate = 3600
 
 const body = `# Tarieven, Stevin.AI
 
-Stevin.AI doet de marketing van mkb-bedrijven. Jij ziet welke aanvraag een opdracht werd, en we verdienen niets aan je advertentiebudget.
+Stevin.AI is een agentic agency voor het mkb. We halen klanten binnen en bouwen agents die het werk eromheen doen, van het eerste contact tot de opvolging. Jij ziet welke aanvraag een opdracht werd, en we verdienen niets aan je advertentiebudget.
 
 Bij Stevin.AI betaal je vanaf €1.399 per maand als wij jouw bureau zijn, en vanaf €399 als je het zelf doet of jouw agents het werk laat doen. Alle bedragen zijn exclusief btw. Wat je precies betaalt hangt af van het werk, niet van je advertentiebudget. Dat budget betaal je rechtstreeks aan Google en Meta, en daar verdienen wij niets aan.
 

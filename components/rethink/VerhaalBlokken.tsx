@@ -7,7 +7,7 @@ import { DonkerBlok, Punten, h2Stijl, tekst } from './RethinkBlokken'
 const h2 = 'm-0 font-display font-extrabold text-primary'
 
 const STARTPUNTEN = [
-  { t: 'Marketing en sales', d: 'Hier beginnen we meestal. Meer aanvragen, en weten welke een opdracht werd.' },
+  { t: 'Marketing en sales', d: 'Hier beginnen we meestal. Meer aanvragen, en je ziet welke aanvraag een opdracht werd.' },
   { t: 'Opvolging', d: 'Je offertes blijven liggen, of niemand belt terug.' },
   { t: 'Automatisering', d: 'Je team typt elke dag gegevens over van het ene systeem in het andere.' },
   { t: 'Je eigen company brain', d: 'De kennis van je bedrijf zit in een paar hoofden.' },
@@ -56,8 +56,8 @@ export function Ketel() {
         Stevin.AI zijn we opnieuw begonnen, met agents vanaf de eerste dag.
       </p>
       <p className="m-0 mt-5 max-w-[640px] text-[18px] leading-[1.6] text-white/75">
-        Wie ons &apos;s avonds laat een appje stuurt, kan meteen een kennismaking inplannen. Onze gesprekken worden vanzelf uitgeschreven. We
-        houden ons team bewust klein. Wat bij ons werkt, bouwen we daarna bij jou.
+        Wie ons &apos;s avonds laat een appje stuurt, kan meteen een kennismaking inplannen. Onze agents bewaken dag
+        en nacht de campagnes van onze klanten. We houden ons team bewust klein. Wat bij ons werkt, bouwen we daarna bij jou.
       </p>
     </DonkerBlok>
   )
