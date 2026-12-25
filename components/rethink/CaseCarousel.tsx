@@ -34,8 +34,8 @@ const ALLE_KAARTEN: Kaart[] = [
     slug: 'ecomy-energie',
     openbaar: true,
     klant: 'Ecomy Energie',
-    kop: 'Nieuw logo, nieuwe site en een check die je dak tekent.',
-    tekst: 'Een installateur in Wijchen kreeg in een paar weken het hele merk opnieuw, met een check die de panelen op je eigen dak legt.',
+    kop: 'Elke aanvraag direct op zijn telefoon.',
+    tekst: 'Bij Marcel verdwenen aanvragen in een volle mailbox. Hij kreeg een nieuw logo, een nieuwe site en een check die de panelen op je eigen dak legt. Een aanvraag komt nu meteen bij hem binnen, met naam en nummer.',
     beeld: (
       <div className={`${FOTO} bg-[#F3F6FA]`}>
         <Image
@@ -48,9 +48,9 @@ const ALLE_KAARTEN: Kaart[] = [
       </div>
     ),
     cijfers: [
-      { getal: '342', label: 'gemeenten met een eigen leningregeling' },
-      { getal: '4', label: 'gemeentepagina’s live' },
       { getal: '1', label: 'telefoon voor elke aanvraag' },
+      { getal: '3 weken', label: 'van oude site naar nieuwe' },
+      { getal: '342', label: 'gemeenten met hun leningregeling in de check' },
     ],
   },
   {
@@ -61,11 +61,12 @@ const ALLE_KAARTEN: Kaart[] = [
     tekst: 'Hans herstoffeert meubels in Oirschot. Wij richtten zijn advertenties op herstofferen en reparatie, het werk dat hij het liefst doet.',
     // Google Ads API, gelezen 27 nov 2026: formulier, telefoonklik, mailklik en chat samen 26 in 112 dagen
     // (1 jul t/m 20 okt) tegen 23 in 36 dagen (21 okt t/m 25 nov) is 2,75 keer. Voetnoot staat op de casepagina.
-    // Citaat: Hans' eigen zin van de PS5-pagina (Koen, 26 nov).
+    // Citaat: de eerste twee zinnen van de tekst die Hans op 21 nov 2026 bevestigde ("Niets van
+    // gelogen", LOGBOEK Hans Schepers). Letterlijk laten staan (W-1062).
     beeld: (
       <div className={`${FOTO} flex flex-col justify-center gap-6 p-8 text-white`}>
         <p className="m-0 font-display text-[28px] font-extrabold leading-[1.15] md:text-[34px]" style={{ letterSpacing: '-0.02em' }}>
-          “Ik was al blij als er iemand een keer belde.”
+          “Ik was al blij als er iemand een keer belde. Nu zijn we weer offertes aan het maken.”
         </p>
         <p className="m-0 text-[14px] text-white/70">Hans, Hans Schepers Stoffering</p>
       </div>
@@ -80,13 +81,13 @@ const ALLE_KAARTEN: Kaart[] = [
     slug: 'sterker-witgoed',
     openbaar: true,
     klant: 'Sterker Witgoed',
-    kop: '667 handelingen in acht weken, elk met bewijs vastgelegd.',
-    tekst: 'Een webwinkel in witgoed kreeg zijn productfeed hersteld en een begeleide livegang van zijn nieuwe site.',
+    kop: 'Advertentiegeld ging naar de verkeerde klikken.',
+    tekst: 'Na de overstap op een nieuwe webwinkel stonden refurbished apparaten in Google als nieuw. We vonden het, zetten het recht en legden elke stap vast.',
     beeld: (
       <div className={`${FOTO} flex flex-col justify-center gap-6 p-8 text-white`}>
         <div>
-          <p className="m-0 font-display text-[64px] font-extrabold leading-none" style={{ letterSpacing: '-0.03em' }}>667</p>
-          <p className="m-0 mt-2 text-[15px] text-white/70">handelingen in het logboek</p>
+          <p className="m-0 font-display text-[52px] font-extrabold leading-none md:text-[64px]" style={{ letterSpacing: '-0.03em' }}>1 van 128</p>
+          <p className="m-0 mt-2 text-[15px] text-white/70">klikken op refurbished ging na het herstel nog naar een apparaat dat als nieuw stond</p>
         </div>
         <div className="grid gap-3 text-[13px] text-white/80">
           <div>
@@ -101,9 +102,9 @@ const ALLE_KAARTEN: Kaart[] = [
       </div>
     ),
     cijfers: [
-      { getal: '667', label: 'handelingen in acht weken' },
-      { getal: '11', label: 'incidenten rond de nieuwe site vastgelegd' },
-      { getal: '1 van 128', label: 'klikken ging nog naar een verkeerd product' },
+      { getal: '2 van 3', label: 'klikken op refurbished stond verkeerd voor het herstel' },
+      { getal: '11', label: 'storingen rond de nieuwe site gevonden' },
+      { getal: '667', label: 'handelingen vastgelegd in acht weken' },
     ],
   },
 ]

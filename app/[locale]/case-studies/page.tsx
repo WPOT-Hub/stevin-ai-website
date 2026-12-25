@@ -50,18 +50,18 @@ export default async function CaseStudiesPage({ params }: Props) {
     {
       slug: 'ecomy-energie',
       industry: 'Energie',
-      title: 'Nieuw logo, nieuwe site en een check die je dak tekent.',
-      subtitle: 'Een installateur in Wijchen kreeg in een paar weken het hele merk opnieuw.',
-      metric: '342',
-      metricLabel: 'gemeenten met een eigen leningregeling',
+      title: 'Elke aanvraag direct op zijn telefoon.',
+      subtitle: 'Een installateur in Wijchen kreeg een nieuw logo, een nieuwe site en een check die je dak tekent.',
+      metric: '3 weken',
+      metricLabel: 'van oude site naar nieuwe',
     },
     {
       slug: 'sterker-witgoed',
       industry: 'Webwinkel in witgoed',
-      title: '667 handelingen in acht weken, elk met bewijs vastgelegd.',
-      subtitle: 'Productfeed hersteld en een begeleide livegang van de nieuwe site.',
-      metric: '667',
-      metricLabel: 'handelingen in acht weken',
+      title: 'Advertentiegeld ging naar de verkeerde klikken.',
+      subtitle: 'Refurbished apparaten stonden in Google als nieuw. Dat hebben we gevonden en rechtgezet.',
+      metric: '1 van 128',
+      metricLabel: 'klikken stond na het herstel nog verkeerd',
     },
   ]
 
