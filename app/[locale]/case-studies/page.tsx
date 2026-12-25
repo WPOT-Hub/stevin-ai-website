@@ -1,3 +1,4 @@
+import PijlKnop from '@/components/PijlKnop'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 import type { Metadata } from 'next'
 import { localizedMetadata } from '@/lib/seo'
@@ -114,12 +115,9 @@ export default async function CaseStudiesPage({ params }: Props) {
 
           <div className="mt-16 border-t border-border pt-10">
             <p className="text-muted mb-4 text-[15px]">{t('more_soon')}</p>
-            <Link
-              href="/contact"
-              className="inline-flex px-6 py-3 text-sm font-semibold text-white bg-accent text-white rounded-xl hover:bg-accent-dark transition-colors"
-            >
+            <PijlKnop href="/contact">
               {t('be_next')}
-            </Link>
+            </PijlKnop>
           </div>
         </div>
       </section>

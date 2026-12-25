@@ -1,3 +1,4 @@
+import PijlKnop from '@/components/PijlKnop'
 import { Link } from '@/i18n/navigation'
 import { KOPPELING_LIVE } from './RethinkIntegraties'
 import KlantLogos from '@/components/KlantLogos'
@@ -233,14 +234,13 @@ export default function RethinkHome() {
                 <p className={`${tekst} m-0 text-balance`}>
                   Het gaat ons om omzet, groei en efficiënter werken voor onze klanten.
                 </p>
-                <Link
+                <PijlKnop
                   href="/kennismaking"
                   data-cta="demo_kennismaking"
                   data-open-kennismaking=""
-                  className="inline-flex items-center rounded-lg bg-accent px-7 py-3.5 font-display text-[15px] font-bold text-white transition-[filter] hover:brightness-110"
                 >
                   Plan een kennismaking
-                </Link>
+                </PijlKnop>
               </div>
         </div>
       </section>
@@ -357,14 +357,14 @@ export default function RethinkHome() {
               .
             </p>
             <div className="mt-9 flex justify-center">
-              <Link
+              <PijlKnop
                 href="/kennismaking"
                 data-cta="kennismaking"
                 data-open-kennismaking=""
-                className="inline-flex items-center rounded-lg bg-accent px-7 py-3.5 font-display text-[15px] font-bold text-white transition-[filter] hover:brightness-110"
+                donker
               >
                 Plan een kennismaking
-              </Link>
+              </PijlKnop>
             </div>
           </div>
         </div>
@@ -406,23 +406,21 @@ function HeroKop() {
 // brein (variant zij en tablet, app/globals.css).
 function HeroKnoppen() {
   return (
-    <div className="zij:mt-9 flex flex-wrap gap-3 tablet:justify-center">
+    <div className="zij:mt-9 flex flex-wrap items-center gap-x-9 gap-y-3 tablet:justify-center">
       {/* Opent het kennismakingsvenster (zelfde route als header en slot),
           met /kennismaking als terugval zonder JS. */}
-      <Link
+      <PijlKnop
         href="/kennismaking"
         data-cta="hero_kennismaking"
         data-open-kennismaking=""
-        className="inline-flex w-full items-center justify-center rounded-lg bg-accent px-6 py-3.5 font-display text-[15px] font-bold text-white transition-[filter] hover:brightness-110 sm:w-auto"
+        donker
       >
         Plan een kennismaking
-      </Link>
-      {/* Een eigen vlak, anders schemerde een node van het brein door de knop
-          heen (980 en 1024 breed). */}
+      </PijlKnop>
       <a
         href="#hoe-het-werkt"
         data-cta="hero_hoe"
-        className="hidden items-center rounded-lg border border-white/25 bg-primary/80 px-6 py-3.5 font-display text-[15px] font-bold text-white transition-colors hover:border-white/60 zij:inline-flex"
+        className="hidden min-h-12 items-center font-display text-[16px] font-semibold text-white/75 underline decoration-white/35 decoration-1 underline-offset-[7px] transition-colors hover:text-white zij:inline-flex"
       >
         Bekijk hoe het werkt
       </a>

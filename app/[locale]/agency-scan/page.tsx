@@ -1,6 +1,6 @@
+import PijlKnop from '@/components/PijlKnop'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 import type { Metadata } from 'next'
-import { Link } from '@/i18n/navigation'
 import ContactForm from '@/components/ContactForm'
 
 type Props = { params: Promise<{ locale: string }> }
@@ -57,12 +57,9 @@ export default async function AgencyScanPage({ params }: Props) {
           </p>
 
           <div className="mt-10">
-            <a
-              href="#scan"
-              className="inline-flex items-center gap-2 bg-accent text-white font-display font-bold text-[15px] px-7 py-3.5 rounded-lg transition-[filter] hover:brightness-110"
-            >
+            <PijlKnop href="#scan">
               {t('hero_cta')}
-            </a>
+            </PijlKnop>
           </div>
         </div>
       </section>

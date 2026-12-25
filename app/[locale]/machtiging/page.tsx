@@ -1,3 +1,4 @@
+import PijlKnop from '@/components/PijlKnop'
 import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
 
@@ -41,12 +42,13 @@ export default async function MachtigingPage({ params }: Props) {
           {t.vraag}{' '}
           <a href="mailto:sales@stevin.ai" className="text-white underline underline-offset-2">sales@stevin.ai</a>
         </p>
-        <a
-          href={locale === 'en' ? '/en' : '/'}
-          className="mt-7 inline-block rounded-xl bg-[var(--color-accent)] px-6 py-3.5 text-[16px] font-semibold text-white transition-colors hover:bg-[var(--color-accent-dark)]"
+        <PijlKnop
+          href="/"
+          donker
+          className="mt-7"
         >
           {t.knop}
-        </a>
+        </PijlKnop>
       </div>
     </main>
   )

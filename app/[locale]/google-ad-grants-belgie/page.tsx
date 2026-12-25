@@ -1,7 +1,7 @@
+import PijlKnop from '@/components/PijlKnop'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { setRequestLocale } from 'next-intl/server'
-import { Link } from '@/i18n/navigation'
 import ContactForm from '@/components/ContactForm'
 import FAQAccordion from '@/components/FAQAccordion'
 
@@ -103,16 +103,13 @@ export default async function GoogleAdGrantsBelgiePage({ params }: Props) {
             Google Ad Grants geeft in aanmerking komende non-profits tot 10.000 USD per maand aan zoekadvertentiebudget. Stevin checkt of je organisatie kansrijk is en bereidt je aanvraag stap voor stap voor.
           </p>
 
-          <div className="flex flex-wrap gap-4 mt-10">
-            <a
-              href="#check"
-              className="inline-flex items-center gap-2 bg-accent text-white font-display font-bold text-[15px] px-7 py-3.5 rounded-lg transition-[filter] hover:brightness-110"
-            >
+          <div className="flex flex-wrap items-center gap-x-9 gap-y-3 mt-10">
+            <PijlKnop href="#check">
               Check mijn organisatie
-            </a>
+            </PijlKnop>
             <a
               href="#aanvraag"
-              className="inline-flex items-center gap-2 border border-border text-primary font-display font-semibold text-[15px] px-7 py-3.5 rounded-lg hover:border-primary/40 hover:bg-primary/5 transition-colors"
+              className="inline-flex min-h-12 items-center font-display text-[16px] font-semibold underline decoration-1 underline-offset-[7px] transition-colors text-primary/75 decoration-primary/30 hover:text-primary"
             >
               Laat mijn aanvraag voorbereiden
             </a>

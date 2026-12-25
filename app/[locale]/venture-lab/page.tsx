@@ -1,3 +1,4 @@
+import PijlKnop from '@/components/PijlKnop'
 import { setRequestLocale } from 'next-intl/server'
 import Image from 'next/image'
 import type { Metadata } from 'next'
@@ -173,16 +174,13 @@ export default async function VentureLabPage({ params }: Props) {
               <p className="text-white/60 leading-[1.6]" style={{ fontSize: '19px', maxWidth: '540px', marginTop: '30px' }}>
                 {c.heroSub}
               </p>
-              <div className="flex flex-wrap gap-4 mt-10">
-                <Link
-                  href="#interesse"
-                  className="inline-flex items-center gap-2 bg-accent text-white font-display font-bold text-[15px] px-7 py-3.5 rounded-lg transition-[filter] hover:brightness-110"
-                >
+              <div className="flex flex-wrap items-center gap-x-9 gap-y-3 mt-10">
+                <PijlKnop href="#interesse" donker>
                   {c.ctaInteresse}
-                </Link>
+                </PijlKnop>
                 <Link
                   href="/venture-lab/programma"
-                  className="inline-flex items-center gap-2 border border-white/20 text-white font-display font-semibold text-[15px] px-7 py-3.5 rounded-lg hover:border-white/40 hover:bg-white/5 transition-colors"
+                  className="inline-flex min-h-12 items-center font-display text-[16px] font-semibold underline decoration-1 underline-offset-[7px] transition-colors text-white/75 decoration-white/35 hover:text-white"
                 >
                   {c.ctaProgramma}
                 </Link>
