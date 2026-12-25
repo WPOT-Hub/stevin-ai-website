@@ -37,6 +37,29 @@ const HERKEN = [
   },
 ]
 
+// W-973 (Koen, 25 dec 2026: "Ja top!"): klein bureau naast groot bureau.
+// Geen aantal klanten en geen concurrent (merkregels). Elke bewering staat al
+// elders op de site: geen accountmanager, de 667 handelingen in de case van
+// Sterker, per maand opzeggen en de garantie op Tarieven.
+const KLEIN = [
+  {
+    t: 'Wie het werk doet',
+    d: 'Je praat met de mensen die je campagnes bouwen en bijhouden. Er zit geen accountmanager tussen die je vraag doorgeeft.',
+  },
+  {
+    t: 'Wat de software doet',
+    d: 'We automatiseren zoveel mogelijk. Campagnes controleren, cijfers naast elkaar leggen en aanvragen sorteren doet onze software, elke dag. Zo gaat onze tijd naar de keuzes die je omzet bepalen.',
+  },
+  {
+    t: 'Wat je terugziet',
+    d: 'Alles wat we doen staat in je logboek, met datum en reden. Bij Sterker Witgoed waren dat 667 handelingen in acht weken.',
+  },
+  {
+    t: 'Waar je aan vastzit',
+    d: 'Betaal je per maand, dan stop je wanneer je wilt. Accounts en data staan op jouw naam. Ben je na de eerste maand niet tevreden, dan betaal je die maand niet.',
+  },
+]
+
 const FLOW = [
   {
     t: 'Gevonden worden',
@@ -124,6 +147,10 @@ const VRAGEN = [
     a: 'Van jou. Advertentieaccounts, Analytics en de koppelingen staan op naam van jouw bedrijf en jij houdt beheerdersrechten. Betaal je per maand, dan stop je wanneer je wilt, en dan neem je alles mee.',
   },
   {
+    v: 'Is een groot bureau met veel reviews niet veiliger?',
+    a: 'Reviews zeggen hoe tevreden klanten zijn. Ze zeggen niet wie er aan jouw account werkt. Vraag dat bij elk bureau, en vraag ook wat je terugziet en hoe snel je kunt stoppen. Bij ons werk je met de mensen die het bouwen en zie je elke handeling in je logboek. Betaal je per maand, dan zeg je per maand op.',
+  },
+  {
     v: 'Wat kost het?',
     a: 'Dat hangt af van het werk, niet van je advertentiebudget. Ons vaste pakket kost vanaf €1.399 per maand als je voor een jaar kiest, en €1.499 als je per maand betaalt. Beide bedragen zijn exclusief btw. Wij raden het jaar aan. Alle prijzen staan op de pagina Tarieven. Los werk rekenen we per uur en spreken we vooraf af.',
   },
@@ -199,6 +226,19 @@ export default function RethinkBreda({ advertentie = false }: { advertentie?: bo
               Stevin voor staat.
             </p>
           </div>
+        </div>
+      </section>
+
+      <section className="px-6 pb-4 pt-20 sm:pt-24">
+        <div className="mx-auto max-w-[1152px]">
+          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+            Klein bureau of groot bureau?
+          </h2>
+          <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
+            Een groot bureau heeft veel mensen en veel reviews. Wij kiezen voor een klein, vast team en een beperkt aantal
+            klanten. Dit merk je daarvan.
+          </p>
+          <Punten items={KLEIN} />
         </div>
       </section>
 
