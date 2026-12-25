@@ -73,7 +73,7 @@ const MARKT = {
     },
     {
       v: 'Wat neem je mee als je stopt?',
-      a: 'Je accounts, je data en het dossier met elk besluit en de reden erbij. Alles is van jou.',
+      a: 'Je accounts en je data, met de campagnes en de meting die erin staan. Ons systeem en de bewaking blijven van ons en stoppen als je opzegt.',
     },
     {
       v: 'Wanneer wordt het werk beoordeeld?',

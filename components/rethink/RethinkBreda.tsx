@@ -144,7 +144,7 @@ const VRAGEN = [
   },
   {
     v: 'Van wie zijn de accounts en de data, en zit ik ergens aan vast?',
-    a: 'Van jou. Advertentieaccounts, Analytics en de koppelingen staan op naam van jouw bedrijf en jij houdt beheerdersrechten. Betaal je per maand, dan stop je wanneer je wilt, en dan neem je alles mee.',
+    a: 'Van jou. Advertentieaccounts, Analytics en de koppelingen staan op naam van jouw bedrijf en jij houdt beheerdersrechten. Betaal je per maand, dan stop je wanneer je wilt. Je accounts en je data blijven van jou.',
   },
   {
     v: 'Is een groot bureau met veel reviews niet veiliger?',

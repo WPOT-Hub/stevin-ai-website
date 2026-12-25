@@ -70,7 +70,7 @@ const KRIJG_JE = [
   },
   {
     t: 'Op jouw naam',
-    d: 'Domein, hosting en accounts zijn van jou. Stap je ooit over, dan neem je alles mee.',
+    d: 'Domein, hosting en accounts zijn van jou. Stap je ooit over, dan neem je ze mee.',
   },
   {
     t: 'Het eerste jaar hosting erbij',
