@@ -40,7 +40,7 @@ const HERKEN = [
 const FLOW = [
   {
     t: 'Gevonden worden',
-    d: 'Google Ads, social, Google zelf en steeds vaker ChatGPT. We kiezen waar jouw klanten zoeken en laten de rest liggen.',
+    d: 'Google Ads, social, Google zelf en ChatGPT. We werken eraan dat je ook genoemd wordt als iemand een AI-assistent om een bedrijf vraagt, en we meten elke week of dat lukt.',
   },
   {
     t: 'De aanvraag',

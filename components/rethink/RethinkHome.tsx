@@ -150,6 +150,14 @@ export default function RethinkHome() {
               )}
             </p>
           </div>
+          {/* W-973 (Koen, 25 dec 2026: "Ja"): GEO op de homepage, want Perplexity
+              liet Stevin.AI van een shortlist omdat het hier niet stond. */}
+          <p className={`${tekst} m-0 mt-6 max-w-[760px]`}>
+            Gevonden worden in Google en in ChatGPT.{' '}
+            <Link href="/geo-optimalisatie" className="font-semibold text-accent underline underline-offset-4">
+              We meten elke week of AI-assistenten jou noemen als iemand naar jouw vak vraagt.
+            </Link>
+          </p>
         </div>
         {/* Logo-band: twee rijen chips die langzaam voorbij schuiven. Op mobiel
             namen de tegels een heel scherm in (Koen, 11 okt 01:16). De extra

@@ -4,9 +4,8 @@ import { setRequestLocale } from 'next-intl/server'
 import { localizedMetadata } from '@/lib/seo'
 import RethinkGeo from '@/components/rethink/RethinkGeo'
 
-// W-973: concept. noindex en niet in de sitemap tot Koen de tekst heeft gezien.
-// Daarna: noindex eraf, in app/sitemap.ts, en /geo in data/redirects.json naar
-// deze pagina in plaats van /platform. Alleen Nederlands.
+// W-973: live op Koens go (25 dec 2026, "Ggogoooo"). In app/sitemap.ts onder
+// nlOnlyPages, en /geo in data/redirects.json wijst hierheen. Alleen Nederlands.
 type Props = { params: Promise<{ locale: string }> }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -20,7 +19,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         'Zo kom je in de antwoorden van ChatGPT, Gemini en Perplexity. Wat GEO is, waar een AI zijn antwoord haalt en hoe wij elke week meten of je erin staat.',
       translated: false,
     }),
-    robots: { index: false, follow: false },
   }
 }
 
