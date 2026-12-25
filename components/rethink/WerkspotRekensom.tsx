@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { STEVIN_PAKKET_JAAR, WERKSPOT_LEADPRIJS } from '@/data/werkspot-alternatief'
+import { STEVIN_PAKKET_MAAND, WERKSPOT_LEADPRIJS } from '@/data/werkspot-alternatief'
 
 // W-973: de rekensom. Alles komt uit de getallen van de bezoeker zelf. De
 // voorbeeldgetallen zijn voorbeelden en staan zo in de tekst. Er wordt niets
@@ -77,7 +77,7 @@ export default function WerkspotRekensom({ voorbeeld }: { voorbeeld: { leads: nu
   const maand = n * p
   const perOpdracht = w > 0 ? maand / w : NaN
   const winPct = n > 0 ? Math.min(100, Math.round((w / n) * 100)) : 0
-  const eigenMaand = STEVIN_PAKKET_JAAR + b
+  const eigenMaand = STEVIN_PAKKET_MAAND + b
   const breakEven = Number.isFinite(perOpdracht) && perOpdracht > 0 ? eigenMaand / perOpdracht : NaN
   const eigenPerOpdracht = a > 0 ? eigenMaand / a : NaN
 
@@ -145,7 +145,7 @@ export default function WerkspotRekensom({ voorbeeld }: { voorbeeld: { leads: nu
         <Uitkomst
           t="Een eigen kanaal kost per maand"
           w={eur(eigenMaand)}
-          d={`Het pakket van Stevin.AI vanaf ${eur(STEVIN_PAKKET_JAAR)} per maand bij een jaarcontract, exclusief btw, plus jouw advertentiebudget. Per maand betalen kan ook en kost iets meer.`}
+          d={`Het pakket van Stevin.AI vanaf ${eur(STEVIN_PAKKET_MAAND)} per maand, exclusief btw, plus jouw advertentiebudget. De eenmalige opstart zit hier niet in.`}
         />
         <Uitkomst
           t="Even duur per opdracht als nu bij"
