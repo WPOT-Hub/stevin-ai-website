@@ -13,7 +13,7 @@ Die blijft zoals hij was. De vier klassen staan in `app/globals.css`.
 
 | Klasse | Waarvoor | Letter |
 |---|---|---|
-| `.kop` | elke H1 en H2 op een pagina | InterDisplay 800, hoofdletters, regelafstand 0.95, tracking -0.031em |
+| `.kop` | elke H1 en elke sectiekop (H2) op een pagina | InterDisplay 800, hoofdletters, regelafstand 0.95, tracking -0.031em |
 | `.kop-rust` | het tweede deel van een lange kop, op een eigen regel eronder | Inter 400, gewone letters, 0.7 van de kop |
 | `.koplabel` | het blauwe label boven een kop | InterDisplay 500, hoofdletters, 12 tot 14px, spatie 2px |
 | `.citaat` | een uitspraak van een klant of van Simon Stevin | InterDisplay 700 cursief, regelafstand 1.1, links uitgelijnd |
@@ -23,6 +23,10 @@ Koen vond een lange kop van vijf regels hoofdletters te druk en koos op
 op een telefoon meer dan drie regels hoofdletters wordt, krijgt een `.kop-rust`.
 Een korte kop blijft helemaal in hoofdletters. Staat de kop in een tekstveld,
 gebruik dan `KopTekst` uit `components/rethink/RethinkBlokken.tsx`.
+
+Kleine tussenkoppen van 19 tot 24px houden InterDisplay Bold in gewone letters,
+ook als het in de code een H2 is. Voorbeelden: "Lees verder", "Stel je vraag",
+de kaarten op /case-studies en de uitslag- en wachtschermen van de scan.
 
 De klassen zetten de letter, de pagina zet de maat en de kleur. Zet geen
 `font-extrabold`, `lineHeight` of `letterSpacing` meer naast `.kop`.

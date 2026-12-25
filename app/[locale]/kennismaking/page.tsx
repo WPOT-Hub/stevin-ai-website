@@ -56,7 +56,7 @@ export default async function KennismakingPage({ params }: Props) {
   return (
     <main className="bg-[var(--color-primary)] px-5 pb-20 pt-28 md:pt-36">
       <div className="mx-auto w-full max-w-[1040px]">
-        <p className="text-[12px] font-bold uppercase tracking-[0.12em] text-[var(--color-accent)]">Stevin.AI</p>
+        <p className="koplabel text-[var(--color-accent)]">Stevin.AI</p>
         <h1 className="mt-3 kop text-[30px] text-white md:text-[40px]">{t.kop}</h1>
         <p className="mt-3 max-w-[620px] text-[16px] leading-relaxed text-slate-300">{t.alinea}</p>
         {/* 17 okt 2026: geen Cal.com meer; de eigen boekingsengine. Het

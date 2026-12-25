@@ -125,7 +125,7 @@ export default async function GoogleAdGrantsNederlandPage({ params }: Props) {
       {/* PROBLEEM */}
       <section className="bg-surface" style={{ padding: '96px 24px' }}>
         <div className="mx-auto max-w-[900px]">
-          <p className="text-accent text-[12px] font-display font-bold tracking-[0.12em] uppercase mb-4 flex items-center gap-[14px]">
+          <p className="koplabel text-accent mb-4 flex items-center gap-[14px]">
             HET PROBLEEM
           </p>
           <h2
@@ -145,7 +145,7 @@ export default async function GoogleAdGrantsNederlandPage({ params }: Props) {
       {/* WAT STEVIN DOET */}
       <section className="bg-white" style={{ padding: '96px 24px' }}>
         <div className="mx-auto max-w-[1200px]">
-          <p className="text-accent text-[12px] font-display font-bold tracking-[0.12em] uppercase mb-4 flex items-center gap-[14px]">
+          <p className="koplabel text-accent mb-4 flex items-center gap-[14px]">
             WAT STEVIN DOET
           </p>
           <h2
@@ -176,7 +176,7 @@ export default async function GoogleAdGrantsNederlandPage({ params }: Props) {
       {/* ELIGIBILITY */}
       <section id="check" className="bg-surface" style={{ padding: '96px 24px' }}>
         <div className="mx-auto max-w-[900px]">
-          <p className="text-accent text-[12px] font-display font-bold tracking-[0.12em] uppercase mb-4 flex items-center gap-[14px]">
+          <p className="koplabel text-accent mb-4 flex items-center gap-[14px]">
             KOMT JOUW ORGANISATIE IN AANMERKING?
           </p>
           <h2
@@ -231,7 +231,7 @@ export default async function GoogleAdGrantsNederlandPage({ params }: Props) {
       {/* AANVRAAG */}
       <section id="aanvraag" className="bg-white" style={{ padding: '96px 24px' }}>
         <div className="mx-auto max-w-[900px]">
-          <p className="text-accent text-[12px] font-display font-bold tracking-[0.12em] uppercase mb-4 flex items-center gap-[14px]">
+          <p className="koplabel text-accent mb-4 flex items-center gap-[14px]">
             VRAAG EEN GRATIS CHECK AAN
           </p>
           <h2
@@ -255,7 +255,7 @@ export default async function GoogleAdGrantsNederlandPage({ params }: Props) {
       {/* FAQ */}
       <section className="bg-surface" style={{ padding: '96px 24px' }}>
         <div className="mx-auto max-w-[900px]">
-          <p className="text-accent text-[12px] font-display font-bold tracking-[0.12em] uppercase mb-4 flex items-center gap-[14px]">
+          <p className="koplabel text-accent mb-4 flex items-center gap-[14px]">
             VEELGESTELDE VRAGEN
           </p>
           <h2

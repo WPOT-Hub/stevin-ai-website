@@ -131,7 +131,8 @@ export default function RethinkWerkspot({ branche }: { branche: Branche }) {
       <section className="px-6" style={{ paddingBottom: 96 }}>
         <div className="mx-auto max-w-[1152px]">
           <h2 className="m-0 max-w-[22ch] kop text-primary" style={h2Stijl}>
-            Wat we voor je doen, van eerste keer gezien tot doorverteld.
+            Wat we voor je doen,{' '}
+            <span className="kop-rust">van eerste keer gezien tot doorverteld.</span>
           </h2>
           <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
             Werkspot zit alleen bij stap 3. Wij regelen de hele weg, en automatiseren wat elke keer hetzelfde gaat.

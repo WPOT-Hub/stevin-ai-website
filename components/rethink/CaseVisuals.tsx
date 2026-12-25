@@ -109,7 +109,7 @@ export function Tijdlijn({ stappen }: { stappen: { datum: string; t: string; d: 
     <ol className="m-0 grid list-none gap-0 p-0 sm:grid-cols-2 lg:grid-cols-4">
       {stappen.map((s, i) => (
         <li key={s.datum + s.t} className="relative border-t-2 border-accent pb-2 pr-6 pt-5">
-          <span className="font-display text-[12px] font-bold uppercase tracking-[0.1em] text-accent">{s.datum}</span>
+          <span className="koplabel text-accent">{s.datum}</span>
           <h3 className="m-0 mt-2 font-display text-[18px] font-bold text-primary" style={{ lineHeight: '1.25' }}>{s.t}</h3>
           <p className="m-0 mt-2 text-[15px] leading-[1.5] text-[#2A3A54]">{s.d}</p>
           <span className="sr-only">Stap {i + 1}</span>

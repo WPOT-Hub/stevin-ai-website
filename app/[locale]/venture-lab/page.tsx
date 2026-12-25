@@ -34,8 +34,8 @@ const COPY = {
     metaTitle: 'Stevin Venture Lab, van AI-idee naar gevalideerde startup',
     metaDesc:
       'Stevin Venture Lab brengt developers, product owners, ondernemers en domeinexperts samen om AI-oplossingen te bouwen met een duidelijke route naar marktvalidatie, eerste klanten en funding.',
-    heroH1a: 'Van AI-idee naar ',
-    heroH1b: 'gevalideerde startup.',
+    heroH1a: 'Van AI-idee ',
+    heroH1b: 'naar gevalideerde startup.',
     heroSub:
       'Stevin Venture Lab brengt builders, product owners en domeinexperts samen om AI-oplossingen te valideren, bouwen en naar de eerste klanten te brengen.',
     ctaInteresse: 'Meld je interesse',
@@ -283,7 +283,7 @@ export default async function VentureLabPage({ params }: Props) {
             {c.bouwenEyebrow}
           </p>
           <h2 className="kop text-primary mb-4" style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)', maxWidth: '20ch' }}>
-            <KopTekst tekst={c.bouwenH2} rust="zakelijke of maatschappelijke waarde." />
+            <KopTekst tekst={c.bouwenH2} rust="met duidelijke zakelijke of maatschappelijke waarde." />
           </h2>
           <p className="text-[17px] text-muted leading-[1.6] max-w-xl mb-12">{c.bouwenSub}</p>
           <div className="flex flex-wrap gap-3">

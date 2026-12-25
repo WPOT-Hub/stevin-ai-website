@@ -35,8 +35,8 @@ export default async function MachtigingPage({ params }: Props) {
   return (
     <main className="flex min-h-screen items-center justify-center bg-[var(--color-primary)] px-5">
       <div className="w-full max-w-[440px] text-center">
-        <p className="text-[12px] font-bold uppercase tracking-[0.12em] text-[var(--color-accent)]">Stevin.AI</p>
-        <h1 className="mt-3 font-display text-[26px] font-extrabold leading-tight text-white">{t.kop}</h1>
+        <p className="koplabel text-[var(--color-accent)]">Stevin.AI</p>
+        <h1 className="mt-3 kop text-[26px] text-white">{t.kop}</h1>
         <p className="mt-3 text-[15px] leading-relaxed text-slate-300">{t.alinea}</p>
         <p className="mt-3 text-[14px] text-slate-400">
           {t.vraag}{' '}

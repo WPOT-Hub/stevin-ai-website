@@ -68,7 +68,7 @@ export default async function AgencyScanPage({ params }: Props) {
       <section className="bg-surface" style={{ padding: '80px 24px' }}>
         <div className="mx-auto max-w-[1200px]">
 
-          <p className="text-accent text-[12px] font-display font-bold tracking-[0.12em] uppercase mb-10 flex items-center gap-[14px]">
+          <p className="koplabel text-accent mb-10 flex items-center gap-[14px]">
             {t('pain_eyebrow')}
           </p>
 
@@ -107,7 +107,7 @@ export default async function AgencyScanPage({ params }: Props) {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
 
             <div>
-              <p className="text-accent text-[12px] font-display font-bold tracking-[0.12em] uppercase mb-6 flex items-center gap-[14px]">
+              <p className="koplabel text-accent mb-6 flex items-center gap-[14px]">
                 {t('how_eyebrow')}
               </p>
 
@@ -197,7 +197,7 @@ export default async function AgencyScanPage({ params }: Props) {
       <section id="scan" className="bg-surface" style={{ padding: '80px 24px 120px' }}>
         <div className="mx-auto max-w-[1200px]">
 
-          <p className="text-accent text-[12px] font-display font-bold tracking-[0.12em] uppercase mb-10 flex items-center gap-[14px]">
+          <p className="koplabel text-accent mb-10 flex items-center gap-[14px]">
             {t('dare_eyebrow')}
           </p>
 
