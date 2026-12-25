@@ -6,7 +6,8 @@ import RethinkWerkspot from '@/components/rethink/RethinkWerkspot'
 import { BRANCHES, getBranche } from '@/data/werkspot-alternatief'
 
 // W-973: concept. noindex en niet in de sitemap tot Koen de tekst heeft gezien.
-// Alleen Nederlands, /en canonicalt naar de Nederlandse pagina.
+// Alleen Nederlands, /en canonicalt naar de Nederlandse pagina. Tot het akkoord
+// geeft productie een 404, zodat alleen de voorbeeldversie hem toont.
 type Props = { params: Promise<{ locale: string; branche: string }> }
 
 export function generateStaticParams() {
@@ -33,6 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function Page({ params }: Props) {
   const { locale, branche } = await params
+  if (process.env.VERCEL_ENV === 'production') notFound()
   setRequestLocale(locale)
   const b = getBranche(branche)
   if (!b) notFound()

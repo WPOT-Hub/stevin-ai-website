@@ -54,6 +54,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/case-studies/sterker-witgoed',
     // W-916 (28 nov 2026): de gewonnen Sustainable AI Hackathon, op Koens vraag.
     '/sustainable-ai-hackathon',
+    // W-973 (25 dec 2026): GEO-pagina met de eigen AI-meting, op Koens go.
+    '/geo-optimalisatie',
     // Vergelijkingen staan op noindex tot ze herschreven zijn (W-535, 12 okt).
   ]
 
