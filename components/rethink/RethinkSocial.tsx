@@ -66,7 +66,7 @@ const VRAGEN = [
   },
   {
     v: 'Blijven mijn social accounts van mij?',
-    a: 'Ja. Bedrijfspagina en advertentieaccount staan op naam van jouw bedrijf en jij houdt beheerdersrechten. De doelgroepen en de historie blijven bij je als je stopt.',
+    a: 'Ja. Bedrijfspagina en advertentieaccount staan op naam van jouw bedrijf en jij houdt beheerdersrechten. De doelgroepen en de historie zitten in jouw account.',
   },
   {
     v: 'Hoe meten jullie of social iets oplevert?',

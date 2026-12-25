@@ -7,6 +7,7 @@ import HeroUniversum from './HeroUniversum'
 import ScrollStappen from './ScrollStappen'
 import NodeWatermerk from './NodeWatermerk'
 import { Garantie } from './RethinkBlokken'
+import { Ketel, Traject, VoorWie } from './VerhaalBlokken'
 
 /**
  * De Nederlandse homepage, W-535 (briefing Koen 10 okt 2026, "Rethink your
@@ -99,7 +100,7 @@ const UITVOERING = {
 // twee regels letterlijk zoals Koen ze gaf (11 okt 09:48 en 09:49).
 const PRIJZEN = {
   kop: 'Het laatste bureau dat je inschakelt.',
-  zin: ['Eerst zetten wij alles goed.', 'Daarna bouwen we agents die het werk voor je doen.'],
+  zin: ['We beginnen waar het jou het meeste oplevert.', 'Daarna bouwen we agents die steeds meer werk voor je doen.'],
   // W-905: euroteken erbij en "excl. btw" (zo staat het ook in onze offertes).
   hoofd: { wat: 'Wij worden jouw bureau', prijs: 'vanaf €1.399', per: 'per maand, excl. btw' },
   zelf: { wat: 'Je doet het zelf, of we zetten jouw agents aan het werk', prijs: 'vanaf €399', per: 'per maand, excl. btw' },
@@ -129,6 +130,8 @@ export default function RethinkHome() {
 
       {/* Klantcases direct onder de logostrook (Koen, 23 nov 2026, W-860). */}
       <CaseCarousel />
+
+      <Traject />
 
       {/* ── 2. WAT WE VERBINDEN ── */}
       <section className="relative overflow-hidden border-y border-border bg-surface" style={{ padding: '64px 24px' }} aria-labelledby="koppelingen">
@@ -199,6 +202,8 @@ export default function RethinkHome() {
         </div>
       </section>
 
+      <Ketel />
+
       {/* ── 3. VRAAG HET STEVIN ── */}
       {/* overflow clip in plaats van hidden, anders blijft het paneel van de
           vraagdemo niet vaststaan tijdens het scrollen. */}
@@ -254,6 +259,8 @@ export default function RethinkHome() {
           />
         </div>
       </section>
+
+      <VoorWie />
 
       {/* ── 5. KENNISMAKEN ── */}
       <Garantie />
@@ -363,8 +370,8 @@ export default function RethinkHome() {
 // De hero zet kop en knoppen los, zodat op mobiel het brein ertussen kan. Op
 // elke schermmaat alleen de korte subregel onder de kop; de blokken eronder
 // vertellen de rest (Koen, 10 okt 23:08: "niet gelijk die hele tekst").
-// W-684 (Koen, 27 okt): "Van klik tot klant" als kop, met AI in de regel
-// erboven en de volgorde eerst cijfers, dan AI in de subregel. De regel boven
+// W-1058 (Koen, 25 dec): agentic agency, winst in omzet en in tijd. De regel
+// erboven blijft, want daar zoeken mensen op (W-684). De regel boven
 // de kop heeft dezelfde opmaak als op de andere pagina's (RethinkBlokken).
 function HeroKop() {
   return (
@@ -376,10 +383,14 @@ function HeroKop() {
         className="m-0 font-display font-extrabold text-white"
         style={{ fontSize: 'clamp(44px, 6.2vw, 84px)', letterSpacing: '-0.045em', lineHeight: '0.98' }}
       >
-        Van klik tot klant.
+        Dubbel winst.{' '}
+        <span className="block">
+          In omzet <span className="zij:block">en in tijd.</span>
+        </span>
       </h1>
       <p className="mt-5 text-balance text-[19px] leading-[1.45] text-white/75">
-        Eerst zetten we je marketing en je cijfers goed. Levert dat wat op, dan bouwen we de AI die het werk van je overneemt.
+        Stevin.AI is een agentic agency. We halen klanten voor je binnen en bouwen agents die het werk eromheen doen. Van het eerste contact tot
+        de opvolging.
       </p>
     </>
   )

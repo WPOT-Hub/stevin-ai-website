@@ -56,7 +56,7 @@ const KLEIN = [
   },
   {
     t: 'Waar je aan vastzit',
-    d: 'Betaal je per maand, dan stop je wanneer je wilt. Accounts en data staan op jouw naam. Ben je na de eerste maand niet tevreden, dan betaal je die maand niet.',
+    d: 'Betaal je per maand, dan zeg je per maand op. Je accounts staan op jouw naam. Ben je na de eerste maand niet tevreden, dan betaal je die maand niet.',
   },
 ]
 
@@ -152,7 +152,7 @@ const VRAGEN = [
   },
   {
     v: 'Wat kost het?',
-    a: 'Dat hangt af van het werk, niet van je advertentiebudget. Ons vaste pakket kost vanaf €1.399 per maand als je voor een jaar kiest, en €1.499 als je per maand betaalt. Beide bedragen zijn exclusief btw. Wij raden het jaar aan. Alle prijzen staan op de pagina Tarieven. Los werk rekenen we per uur en spreken we vooraf af.',
+    a: 'Dat hangt af van het werk, niet van je advertentiebudget. Je betaalt vanaf €1.399 per maand als je voor een jaar kiest, en vanaf €1.499 als je per maand betaalt. Beide bedragen zijn exclusief btw. Wij raden het jaar aan. Alle prijzen staan op de pagina Tarieven. Los werk rekenen we per uur en spreken we vooraf af.',
   },
 ]
 
@@ -171,7 +171,7 @@ export default function RethinkBreda({ advertentie = false }: { advertentie?: bo
           <p className="m-0">
             Je zoekt een bureau voor online marketing in Breda dat meer doet dan advertenties aanzetten. Wij kijken naar de hele weg: hoe iemand je
             vindt, hoe de aanvraag binnenkomt, wie hem opvolgt en of het een opdracht werd. Waar het hapert, koppelen of automatiseren
-            we het. Je advertenties en je data zijn van jou, en stoppen kan altijd.
+            we het. Je accounts staan op naam van je eigen bedrijf.
             {advertentie && (
               <>
                 {' '}

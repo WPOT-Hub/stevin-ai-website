@@ -83,13 +83,13 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
         default: 'Stevin.AI · AI-marketingbureau voor het mkb',
         template: '%s | Stevin.AI',
       },
-      description: 'Van klik tot klant. Stevin.AI zet je marketing en je cijfers goed, en bouwt daarna de AI die het werk overneemt. We verdienen niets aan je advertentiebudget.',
+      description: 'Dubbel winst, in omzet en in tijd. Stevin.AI is een AI-marketingbureau voor het mkb. We halen klanten binnen en bouwen agents die het werk eromheen doen.',
       openGraph: {
         type: 'website',
         locale: 'nl_NL',
         siteName: 'Stevin.AI',
         title: 'Stevin.AI · AI-marketingbureau voor het mkb',
-        description: 'Van klik tot klant. Stevin.AI zet je marketing en je cijfers goed, en bouwt daarna de AI die het werk overneemt. We verdienen niets aan je advertentiebudget.',
+        description: 'Dubbel winst, in omzet en in tijd. Stevin.AI is een AI-marketingbureau voor het mkb. We halen klanten binnen en bouwen agents die het werk eromheen doen.',
         url: 'https://stevin.ai',
         images: [
           {
@@ -104,7 +104,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       twitter: {
         card: 'summary_large_image',
         title: 'Stevin.AI · AI-marketingbureau voor het mkb',
-        description: 'Van klik tot klant. Stevin.AI zet je marketing en je cijfers goed, en bouwt daarna de AI die het werk overneemt. We verdienen niets aan je advertentiebudget.',
+        description: 'Dubbel winst, in omzet en in tijd. Stevin.AI is een AI-marketingbureau voor het mkb. We halen klanten binnen en bouwen agents die het werk eromheen doen.',
         images: ['/opengraph-image'],
       },
     }

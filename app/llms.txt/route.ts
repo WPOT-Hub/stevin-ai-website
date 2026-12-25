@@ -34,11 +34,10 @@ export async function GET() {
   const body = lines(
     '# Stevin.AI',
     '',
-    // Zelfde zin als de description van de homepage (vindbaarheidstoets 11
-    // okt, A2 en A4). De alinea over wat Stevin uitleest is eruit: voor een
+    // Zelfde verhaal als de homepage (W-1058, 25 dec). De alinea over wat Stevin uitleest is eruit: voor een
     // deel van die systemen is er geen klant, en "de accounts terug op naam"
     // botst met hoe Meta werkt (wie betaalt, is eigenaar).
-    '> Stevin.AI doet de marketing van mkb-bedrijven. Jij ziet welke aanvraag een opdracht werd, en we verdienen niets aan je advertentiebudget.',
+    '> Stevin.AI is een agentic agency voor het mkb. We halen klanten binnen en bouwen agents die het werk eromheen doen, van het eerste contact tot de opvolging. Jij ziet welke aanvraag een opdracht werd, en we verdienen niets aan je advertentiebudget.',
     '',
     'Stevin.AI is een marketingbureau uit Breda. Doelgroep: eigenaren en commercieel verantwoordelijken bij mkb-bedrijven in Nederland en Belgie.',
     '',

@@ -18,10 +18,10 @@ import { DonkerBlok, Garantie, Kennismaken, PaginaKop, Punten, h2Stijl, tekst } 
 const KETEN = ['Klikken', 'Aanvragen', 'Telefoontjes', 'Offertes', 'Opdrachten', 'Omzet']
 
 const LADDER = [
-  { t: 'Op jouw naam', d: 'Je accounts en je data zijn van jou.' },
+  { t: 'Op jouw naam', d: 'Je accounts staan op naam van je eigen bedrijf.' },
   { t: 'Meting', d: 'Je telt aanvragen, geen klikken.' },
   { t: 'Een bron', d: 'Je kijkt naar één cijfer, niet naar vier dashboards die elkaar tegenspreken.' },
-  { t: 'Geheugen', d: 'Wat vorig jaar werkte, weten we volgend jaar nog.' },
+  { t: 'Geheugen', d: 'Het Stevin-brein begint op dag 1. Wat vorig jaar werkte, weten we volgend jaar nog.' },
   { t: 'Automatiseren', d: 'Wat elke week hetzelfde gaat, gaat voortaan vanzelf.' },
   { t: 'AI', d: 'Pas als de rest klopt, maakt AI je sneller in plaats van duurder.' },
 ]
@@ -126,7 +126,7 @@ export default function RethinkPlatform() {
             </li>
           ))}
         </ol>
-        <p className="m-0 mt-10 max-w-[620px] text-[18px] leading-[1.6] text-white">We beginnen altijd bij de basis. Pas als die klopt, heeft AI zin.</p>
+        <p className="m-0 mt-10 max-w-[620px] text-[18px] leading-[1.6] text-white">Elk traject begint ergens anders. De basis moet wel kloppen, want pas dan heeft AI zin.</p>
       </DonkerBlok>
 
       <section className="px-6" style={{ paddingTop: 104, paddingBottom: 32 }}>
