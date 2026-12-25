@@ -38,10 +38,10 @@ Bij Stevin.AI betaal je vanaf €1.399 per maand als wij jouw bureau zijn, en va
 
 Vanaf €1.399 per maand, excl. btw, bij jaarbetaling. €1.499 als je per maand betaalt. De opstart is maatwerk, de prijs hoor je vooraf.
 
-- Eerst zetten we alles goed: meting, accounts en de koppeling met je CRM.
+- We beginnen waar het jou het meeste oplevert. Meestal is dat marketing en sales.
 - Daarna sturen we bij op aanvragen en omzet, niet op klikken.
 - Elk besluit leggen we vast, met de reden erbij.
-- Wil je later zelf verder? Dan bouwen we agents die het werk overnemen.
+- Stap voor stap bouwen we agents die het werk overnemen.
 
 ## Je doet het zelf, of we zetten jouw agents aan het werk
 

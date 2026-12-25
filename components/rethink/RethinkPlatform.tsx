@@ -18,10 +18,10 @@ import { DonkerBlok, Garantie, Kennismaken, PaginaKop, Punten, h2Stijl, tekst } 
 const KETEN = ['Klikken', 'Aanvragen', 'Telefoontjes', 'Offertes', 'Opdrachten', 'Omzet']
 
 const LADDER = [
-  { t: 'Op jouw naam', d: 'Je kunt morgen overstappen en neemt alles mee.' },
+  { t: 'Op jouw naam', d: 'Je accounts staan op naam van je eigen bedrijf.' },
   { t: 'Meting', d: 'Je telt aanvragen, geen klikken.' },
   { t: 'Een bron', d: 'Je kijkt naar één cijfer, niet naar vier dashboards die elkaar tegenspreken.' },
-  { t: 'Geheugen', d: 'Wat vorig jaar werkte, weten we volgend jaar nog.' },
+  { t: 'Geheugen', d: 'Het Stevin-brein begint op dag 1. Wat vorig jaar werkte, weten we volgend jaar nog.' },
   { t: 'Automatiseren', d: 'Wat elke week hetzelfde gaat, gaat voortaan vanzelf.' },
   { t: 'AI', d: 'Pas als de rest klopt, maakt AI je sneller in plaats van duurder.' },
 ]

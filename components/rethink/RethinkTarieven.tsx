@@ -26,10 +26,10 @@ const PAKKETTEN = [
     prijs: 'vanaf €1.399',
     sub: 'Excl. btw, bij jaarbetaling. €1.499 als je per maand betaalt. De opstart is maatwerk, de prijs hoor je vooraf.',
     punten: [
-      'Eerst zetten we alles goed: meting, accounts en de koppeling met je CRM.',
+      'We beginnen waar het jou het meeste oplevert. Meestal is dat marketing en sales.',
       'Daarna sturen we bij op aanvragen en omzet, niet op klikken.',
       'Elk besluit leggen we vast, met de reden erbij.',
-      'Wil je later zelf verder? Dan bouwen we agents die het werk overnemen.',
+      'Stap voor stap bouwen we agents die het werk overnemen.',
     ],
   },
   {
@@ -70,10 +70,6 @@ const MARKT = {
     {
       v: 'Op wiens naam staan de accounts?',
       a: 'Op jouw naam. Dat geldt ook voor de rekening bij Google en Meta.',
-    },
-    {
-      v: 'Wat neem je mee als je stopt?',
-      a: 'Je accounts, je data en het dossier met elk besluit en de reden erbij. Alles is van jou.',
     },
     {
       v: 'Wanneer wordt het werk beoordeeld?',
