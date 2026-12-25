@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import { Link } from '@/i18n/navigation'
+import BlokKnop from '@/components/BlokKnop'
 import NodeWatermerk from './NodeWatermerk'
 import HeroUniversum, { type Kies } from './HeroUniversum'
 
@@ -20,20 +21,11 @@ export const tekst = 'text-[18px] leading-[1.6] text-[#2A3A54]'
 
 export type Vraag = { v: string; a: string }
 
-export function Knop({ cta, licht = false }: { cta: string; licht?: boolean }) {
+export function Knop({ cta }: { cta: string }) {
   return (
-    <Link
-      href="/kennismaking"
-      data-cta={cta}
-      data-open-kennismaking=""
-      className={
-        licht
-          ? 'inline-flex items-center rounded-lg bg-accent px-7 py-3.5 font-display text-[15px] font-bold text-white transition-[filter] hover:brightness-110'
-          : 'inline-flex items-center rounded-lg bg-accent px-7 py-3.5 font-display text-[15px] font-bold text-white transition-[filter] hover:brightness-110'
-      }
-    >
+    <BlokKnop href="/kennismaking" data-cta={cta} data-open-kennismaking="">
       Plan een kennismaking
-    </Link>
+    </BlokKnop>
   )
 }
 
@@ -79,7 +71,7 @@ export function PaginaKop({
         }
         knoppen={
           <div className="zij:mt-9 flex flex-wrap gap-3 tablet:justify-center">
-            <Knop cta={knop ?? 'pagina_kop'} licht />
+            <Knop cta={knop ?? 'pagina_kop'} />
           </div>
         }
       />
@@ -234,7 +226,7 @@ export function Kennismaken({
           </h2>
           <p className="mx-auto mt-5 max-w-[620px] text-[18px] leading-[1.6] text-white/75">{zin}</p>
           <div className="mt-9 flex justify-center">
-            <Knop cta="kennismaking" licht />
+            <Knop cta="kennismaking" />
           </div>
         </div>
       </section>

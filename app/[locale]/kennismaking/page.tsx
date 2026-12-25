@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
-import { Link } from '@/i18n/navigation'
+import BlokKnop from '@/components/BlokKnop'
 
 type Props = { params: Promise<{ locale: string }> }
 
@@ -62,14 +62,14 @@ export default async function KennismakingPage({ params }: Props) {
         {/* 17 okt 2026: geen Cal.com meer; de eigen boekingsengine. Het
             kennismakingsvenster opent hier meteen (KennismakingLader in de
             layout); deze knop opent het opnieuw na sluiten. */}
-        <Link
+        <BlokKnop
           href="/kennismaking"
           data-open-kennismaking=""
           data-cta="pagina_kennismaking_knop"
-          className="mt-8 inline-flex rounded-lg bg-accent px-6 py-3 text-[15px] font-semibold text-white transition-[filter] hover:brightness-110"
+          className="mt-8"
         >
           {t.knop}
-        </Link>
+        </BlokKnop>
         <noscript>
           <p className="mt-4 text-[14px] text-slate-300">
             Zonder JavaScript kun je hier geen moment kiezen. Mail naar{' '}
