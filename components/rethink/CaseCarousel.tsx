@@ -87,7 +87,7 @@ const ALLE_KAARTEN: Kaart[] = [
       <div className={`${FOTO} flex flex-col justify-center gap-6 p-8 text-white`}>
         <div>
           <p className="m-0 font-display text-[52px] font-extrabold leading-none md:text-[64px]" style={{ letterSpacing: '-0.03em' }}>1 van 128</p>
-          <p className="m-0 mt-2 text-[15px] text-white/70">klikken op refurbished ging na het herstel nog naar een apparaat dat als nieuw stond</p>
+          <p className="m-0 mt-2 text-[15px] text-white/70">klikken op refurbished ging na het herstel nog naar een apparaat dat als nieuw stond. Gemeten van 21 tot 23 november.</p>
         </div>
         <div className="grid gap-3 text-[13px] text-white/80">
           <div>
@@ -102,8 +102,8 @@ const ALLE_KAARTEN: Kaart[] = [
       </div>
     ),
     cijfers: [
-      { getal: '2 van 3', label: 'klikken op refurbished stond verkeerd voor het herstel' },
-      { getal: '11', label: 'storingen rond de nieuwe site gevonden' },
+      { getal: '2 van 3', label: 'klikken op refurbished ging eerst naar een apparaat dat als nieuw stond' },
+      { getal: '11', label: 'incidenten rond de nieuwe site gevonden' },
       { getal: '667', label: 'handelingen vastgelegd in acht weken' },
     ],
   },
