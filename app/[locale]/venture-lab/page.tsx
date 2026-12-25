@@ -1,6 +1,7 @@
 import PijlKnop from '@/components/PijlKnop'
 import { setRequestLocale } from 'next-intl/server'
 import Image from 'next/image'
+import { KopTekst } from '@/components/rethink/RethinkBlokken'
 import type { Metadata } from 'next'
 import { Link } from '@/i18n/navigation'
 import VentureLabForm from '@/components/VentureLabForm'
@@ -161,15 +162,15 @@ export default async function VentureLabPage({ params }: Props) {
           <div className="grid grid-cols-1 lg:grid-cols-[1fr_440px] gap-16 items-center">
             {/* Left: copy */}
             <div>
-              <p className="text-[#3D8EFF] text-[13px] font-display font-bold tracking-[0.08em] uppercase mb-7 flex items-center gap-[14px]">
+              <p className="koplabel text-[#3D8EFF] mb-7 flex items-center gap-[14px]">
                 <span className="inline-block w-7 h-px bg-[#3D8EFF] opacity-60 flex-shrink-0" aria-hidden="true" />
                 Stevin Venture Lab
               </p>
               <h1
-                className="font-display font-extrabold text-white leading-[1.04] tracking-[-0.03em]"
-                style={{ fontWeight: 700, fontSize: 'clamp(40px, 4.6vw, 64px)', maxWidth: '15ch' }}
+                className="kop text-white"
+                style={{ fontSize: 'clamp(min(34px, 8.7vw), 4.6vw, 64px)', maxWidth: '15ch' }}
               >
-                {c.heroH1a}{c.heroH1b}
+                {c.heroH1a}<span className="kop-rust">{c.heroH1b}</span>
               </h1>
               <p className="text-white/60 leading-[1.6]" style={{ fontSize: '19px', maxWidth: '540px', marginTop: '30px' }}>
                 {c.heroSub}
@@ -257,11 +258,11 @@ export default async function VentureLabPage({ params }: Props) {
         <div className="mx-auto max-w-[1200px]">
           <div className="grid grid-cols-1 lg:grid-cols-[0.85fr_1fr] gap-12 lg:gap-20">
             <div>
-              <p className="text-accent text-[13px] font-display font-bold tracking-[0.08em] uppercase mb-6 flex items-center gap-[14px]">
+              <p className="koplabel text-accent mb-6 flex items-center gap-[14px]">
                 <span className="inline-block w-7 h-px bg-accent opacity-60 flex-shrink-0" aria-hidden="true" />
                 {c.waaromEyebrow}
               </p>
-              <h2 className="font-display font-extrabold text-primary leading-[1.08] tracking-[-0.025em]" style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)' }}>
+              <h2 className="kop text-primary" style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' }}>
                 {c.waaromH2}
               </h2>
             </div>
@@ -277,12 +278,12 @@ export default async function VentureLabPage({ params }: Props) {
       {/* ── WAT WE BOUWEN ── */}
       <section className="bg-white" style={{ padding: '96px 24px' }}>
         <div className="mx-auto max-w-[1200px]">
-          <p className="text-accent text-[13px] font-display font-bold tracking-[0.08em] uppercase mb-6 flex items-center gap-[14px]">
+          <p className="koplabel text-accent mb-6 flex items-center gap-[14px]">
             <span className="inline-block w-7 h-px bg-accent opacity-60 flex-shrink-0" aria-hidden="true" />
             {c.bouwenEyebrow}
           </p>
-          <h2 className="font-display font-extrabold text-primary leading-[1.1] tracking-[-0.025em] mb-4" style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)', maxWidth: '20ch' }}>
-            {c.bouwenH2}
+          <h2 className="kop text-primary mb-4" style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)', maxWidth: '20ch' }}>
+            <KopTekst tekst={c.bouwenH2} rust="zakelijke of maatschappelijke waarde." />
           </h2>
           <p className="text-[17px] text-muted leading-[1.6] max-w-xl mb-12">{c.bouwenSub}</p>
           <div className="flex flex-wrap gap-3">
@@ -298,11 +299,11 @@ export default async function VentureLabPage({ params }: Props) {
       {/* ── HOE HET WERKT ── */}
       <section id="programma" className="bg-surface scroll-mt-24" style={{ padding: '96px 24px' }}>
         <div className="mx-auto max-w-[1200px]">
-          <p className="text-accent text-[13px] font-display font-bold tracking-[0.08em] uppercase mb-6 flex items-center gap-[14px]">
+          <p className="koplabel text-accent mb-6 flex items-center gap-[14px]">
             <span className="inline-block w-7 h-px bg-accent opacity-60 flex-shrink-0" aria-hidden="true" />
             {c.hoeEyebrow}
           </p>
-          <h2 className="font-display font-extrabold text-primary leading-[1.1] tracking-[-0.025em] mb-16" style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)' }}>
+          <h2 className="kop text-primary mb-16" style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' }}>
             {c.hoeH2}
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-t border-border">
@@ -326,11 +327,11 @@ export default async function VentureLabPage({ params }: Props) {
       {/* ── VOOR WIE ── */}
       <section className="bg-white" style={{ padding: '96px 24px' }}>
         <div className="mx-auto max-w-[1200px]">
-          <p className="text-accent text-[13px] font-display font-bold tracking-[0.08em] uppercase mb-6 flex items-center gap-[14px]">
+          <p className="koplabel text-accent mb-6 flex items-center gap-[14px]">
             <span className="inline-block w-7 h-px bg-accent opacity-60 flex-shrink-0" aria-hidden="true" />
             {c.voorEyebrow}
           </p>
-          <h2 className="font-display font-extrabold text-primary leading-[1.1] tracking-[-0.025em] mb-16" style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)' }}>
+          <h2 className="kop text-primary mb-16" style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' }}>
             {c.voorH2}
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-px bg-border border border-border rounded-2xl overflow-hidden">
@@ -353,11 +354,11 @@ export default async function VentureLabPage({ params }: Props) {
         <div className="mx-auto max-w-[1200px]">
           <div className="grid grid-cols-1 lg:grid-cols-[0.9fr_1fr] gap-12 lg:gap-20 items-center">
             <div>
-              <p className="text-[#3D8EFF] text-[13px] font-display font-bold tracking-[0.08em] uppercase mb-6 flex items-center gap-[14px]">
+              <p className="koplabel text-[#3D8EFF] mb-6 flex items-center gap-[14px]">
                 <span className="inline-block w-7 h-px bg-[#3D8EFF] opacity-60 flex-shrink-0" aria-hidden="true" />
                 {c.stevinEyebrow}
               </p>
-              <h2 className="font-display font-extrabold text-white leading-[1.08] tracking-[-0.025em]" style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)', maxWidth: '16ch' }}>
+              <h2 className="kop text-white" style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)', maxWidth: '16ch' }}>
                 {c.stevinH2}
               </h2>
             </div>
@@ -374,8 +375,8 @@ export default async function VentureLabPage({ params }: Props) {
       <section id="interesse" className="bg-surface scroll-mt-24" style={{ padding: '110px 24px' }}>
         <div className="mx-auto max-w-[760px]">
           <div className="text-center mb-12">
-            <h2 className="font-display font-extrabold text-primary leading-[1.1] tracking-[-0.025em] mb-5" style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)' }}>
-              {c.ctaH2}
+            <h2 className="kop text-primary mb-5" style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' }}>
+              <KopTekst tekst={c.ctaH2} rust="een marktprobleem of een team dat wil bouwen?" />
             </h2>
             <p className="text-[18px] text-muted leading-[1.6] max-w-xl mx-auto">{c.ctaSub}</p>
           </div>

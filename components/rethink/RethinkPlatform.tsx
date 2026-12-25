@@ -43,7 +43,7 @@ function Pijlers() {
   return (
     <section className="px-6" style={{ paddingTop: 32, paddingBottom: 104 }}>
       <div className="mx-auto max-w-[1152px]">
-        <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+        <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
           Vier pijlers, een brein eronder.
         </h2>
         <ol className="m-0 mt-12 grid list-none gap-4 p-0">
@@ -88,8 +88,9 @@ export default function RethinkPlatform() {
 
       <section className="px-6" style={{ paddingTop: 104, paddingBottom: 104 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[18ch] font-display font-extrabold text-primary" style={h2Stijl}>
-            Het gaat ons om opdrachten, niet om klikken.
+          <h2 className="m-0 max-w-[18ch] kop text-primary" style={h2Stijl}>
+            Het gaat ons om opdrachten,{' '}
+            <span className="kop-rust">niet om klikken.</span>
           </h2>
           <ol className="m-0 mt-10 flex list-none flex-wrap items-center gap-x-2 gap-y-3 p-0" aria-label="Wat we meten">
             {KETEN.map((k, i) => (
@@ -114,8 +115,9 @@ export default function RethinkPlatform() {
       <Pijlers />
 
       <DonkerBlok seed={41} label="De volgorde">
-        <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-white" style={h2Stijl}>
-          Wat er moet kloppen voordat AI iets voor je kan betekenen.
+        <h2 className="m-0 max-w-[20ch] kop text-white" style={h2Stijl}>
+          Wat er moet kloppen{' '}
+          <span className="kop-rust">voordat AI iets voor je kan betekenen.</span>
         </h2>
         <ol className="m-0 mt-10 grid list-none gap-x-10 gap-y-8 p-0 sm:grid-cols-2 lg:grid-cols-3">
           {LADDER.map((s, i) => (
@@ -131,7 +133,7 @@ export default function RethinkPlatform() {
 
       <section className="px-6" style={{ paddingTop: 104, paddingBottom: 32 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
             Wat je van ons krijgt
           </h2>
           <Punten

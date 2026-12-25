@@ -1,5 +1,6 @@
 import PijlKnop from '@/components/PijlKnop'
 import { setRequestLocale } from 'next-intl/server'
+import { KopTekst } from '@/components/rethink/RethinkBlokken'
 import type { Metadata } from 'next'
 import VentureLabNav from '@/components/VentureLabNav'
 
@@ -81,11 +82,11 @@ export default async function BedrijvenPage({ params }: Props) {
       <section className="hero-mesh-gradient -mt-[72px]" style={{ padding: 'calc(96px + 56px) 24px 96px' }}>
         <div className="mx-auto max-w-[1120px]">
           <VentureLabNav locale={locale} />
-          <p className="text-[#3D8EFF] text-[13px] font-display font-bold tracking-[0.08em] uppercase mb-6 flex items-center gap-[14px]">
+          <p className="koplabel text-[#3D8EFF] mb-6 flex items-center gap-[14px]">
             {c.eyebrow}
           </p>
-          <h1 className="font-display font-extrabold text-white leading-[1.04] tracking-[-0.03em]" style={{ fontWeight: 700, fontSize: 'clamp(40px, 4.6vw, 64px)', maxWidth: '17ch' }}>
-            {c.h1}
+          <h1 className="kop text-white" style={{ fontSize: 'clamp(min(34px, 8.7vw), 4.6vw, 64px)', maxWidth: '17ch' }}>
+            <KopTekst tekst={c.h1} rust="omzetten in nieuwe ventures." />
           </h1>
           <p className="text-white/60 leading-[1.6] mt-7" style={{ fontSize: '19px', maxWidth: '580px' }}>
             {c.sub}
@@ -96,7 +97,7 @@ export default async function BedrijvenPage({ params }: Props) {
       {/* INTRO */}
       <section className="bg-surface" style={{ padding: '96px 24px' }}>
         <div className="mx-auto max-w-[760px]">
-          <h2 className="font-display font-extrabold text-primary tracking-[-0.025em] mb-6" style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)' }}>
+          <h2 className="kop text-primary mb-6" style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' }}>
             {c.introH}
           </h2>
           <div className="space-y-5">
@@ -110,7 +111,7 @@ export default async function BedrijvenPage({ params }: Props) {
       {/* HOE WE HELPEN */}
       <section className="bg-white" style={{ padding: '96px 24px' }}>
         <div className="mx-auto max-w-[760px]">
-          <h2 className="font-display font-extrabold text-primary tracking-[-0.025em] mb-5" style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)' }}>
+          <h2 className="kop text-primary mb-5" style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' }}>
             {c.helpH}
           </h2>
           <p className="text-[17px] text-muted leading-[1.7] mb-8">{c.helpIntro}</p>
@@ -126,7 +127,7 @@ export default async function BedrijvenPage({ params }: Props) {
       {/* SAMENWERKINGEN */}
       <section className="bg-surface" style={{ padding: '96px 24px' }}>
         <div className="mx-auto max-w-[1120px]">
-          <h2 className="font-display font-extrabold text-primary tracking-[-0.025em] mb-12" style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)' }}>
+          <h2 className="kop text-primary mb-12" style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' }}>
             {c.samenH}
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-px bg-border border border-border rounded-2xl overflow-hidden">
@@ -143,7 +144,7 @@ export default async function BedrijvenPage({ params }: Props) {
       {/* CTA */}
       <section className="bg-primary text-center" style={{ padding: '110px 24px' }}>
         <div className="mx-auto max-w-[760px]">
-          <h2 className="font-display font-extrabold text-white tracking-[-0.025em] mb-5" style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)' }}>
+          <h2 className="kop text-white mb-5" style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' }}>
             {c.ctaH}
           </h2>
           <p className="text-white/55 leading-[1.6] mb-9 mx-auto" style={{ fontSize: '18px', maxWidth: '460px' }}>

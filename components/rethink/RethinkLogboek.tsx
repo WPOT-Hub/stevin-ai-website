@@ -38,7 +38,7 @@ export function LogboekBlok({ kop, intro }: { kop: string; intro: string }) {
   return (
     <div className="mx-auto w-full max-w-[1360px]">
       <style>{STIJL}</style>
-      <h2 className="m-0 max-w-[22ch] font-display font-extrabold text-primary" style={h2Stijl}>
+      <h2 className="m-0 max-w-[22ch] kop text-primary" style={h2Stijl}>
         {kop}
       </h2>
       <p className={`m-0 mt-5 max-w-[680px] ${tekst}`}>{intro}</p>

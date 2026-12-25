@@ -35,6 +35,24 @@
   font-display: swap;
 }
 
+/* InterDisplay SemiBold (journaltussenkoppen) en Bold Italic (citaten), los van
+   next/font zodat ze niet op elke pagina vooraf laden (W-1070). De naam moet
+   gelijk blijven aan de constante interDisplay in app/[locale]/layout.tsx. */
+@font-face {
+  font-family: interDisplay;
+  src: url("/fonts/InterDisplay-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: interDisplay;
+  src: url("/fonts/InterDisplay-BoldItalic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
 @theme {
   /* W-535: extra breekpunt op 900px (tussen md en lg), voor blokken die vanaf
      daar naast elkaar gaan staan zoals de hero (KlantLogos, ScrollStappen).
@@ -204,6 +222,47 @@ body {
 h1, h2, h3 {
   font-family: var(--font-display);
   letter-spacing: -0.02em;
+}
+
+/* ── De huisstijl op de site (W-1070, Koen 25 dec 2026) ────────
+   Naar de gids van 23 dec: koppen in Inter Display ExtraBold hoofdletters,
+   labels in Medium, citaten in Bold Italic. Een lange kop heeft een tweede
+   deel in gewone Inter eronder (.kop-rust), want vijf regels hoofdletters
+   vond Koen te druk. Maat en kleur zet de pagina zelf. */
+.kop {
+  font-family: var(--font-display);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.031em;
+  word-spacing: 0.06em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+.kop-rust {
+  display: block;
+  margin-top: 0.42em;
+  font-family: var(--font-sans);
+  font-size: 0.7em;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  word-spacing: normal;
+  text-transform: none;
+}
+.koplabel {
+  font-family: var(--font-display);
+  font-size: clamp(12px, 3.6vw, 14px);
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.citaat {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-align: left;
 }
 
 /* ── De heading-ladder ─────────────────────────────────────────

@@ -83,11 +83,12 @@ export default function RethinkHackathon() {
       <section className="px-6 pb-20 pt-28 sm:pt-32">
         <div className={`mx-auto grid max-w-[1152px] items-center gap-12 ${FOTO ? 'lg:grid-cols-[1fr_440px]' : ''}`}>
           <div>
-            <p className="m-0 mb-5 font-display text-[12px] font-bold uppercase tracking-[0.12em] text-accent">
+            <p className="m-0 mb-5 koplabel text-accent">
               Sustainable AI Hackathon, Utrecht
             </p>
-            <h1 className="m-0 max-w-[20ch] text-balance font-display font-extrabold text-primary" style={{ ...h2Stijl, fontSize: 'clamp(34px, 4vw, 56px)' }}>
-              Werkende software, gebouwd met 80.000 tokens.
+            <h1 className="m-0 max-w-[20ch] text-balance kop text-primary" style={{ ...h2Stijl, fontSize: 'clamp(min(34px, 8.7vw), 4vw, 56px)' }}>
+              Werkende software,{' '}
+            <span className="kop-rust">gebouwd met 80.000 tokens.</span>
             </h1>
             <div className={`mt-6 max-w-[620px] flex flex-col gap-5 ${tekst}`}>
               <p className="m-0">
@@ -119,7 +120,7 @@ export default function RethinkHackathon() {
 
       <section className="px-6 pb-24">
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 kop text-primary" style={h2Stijl}>
             De opdracht
           </h2>
           <div className={`mt-6 max-w-[680px] flex flex-col gap-5 ${tekst}`}>
@@ -137,7 +138,7 @@ export default function RethinkHackathon() {
       </section>
 
       <DonkerBlok seed={31} label="Hoe we het aanpakten">
-        <h2 className="m-0 font-display font-extrabold text-white" style={h2Stijl}>
+        <h2 className="m-0 kop text-white" style={h2Stijl}>
           Hoe we het aanpakten
         </h2>
         <Punten items={AANPAK} donker />
@@ -145,7 +146,7 @@ export default function RethinkHackathon() {
 
       <section className="px-6" style={{ paddingTop: 96, paddingBottom: 24 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 kop text-primary" style={h2Stijl}>
             Zo werken we ook voor jou
           </h2>
           <div className={`mt-6 max-w-[680px] flex flex-col gap-5 ${tekst}`}>

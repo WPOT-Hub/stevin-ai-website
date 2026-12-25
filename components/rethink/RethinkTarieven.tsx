@@ -1,6 +1,6 @@
 import PijlKnop from '@/components/PijlKnop'
 import NodeWatermerk from './NodeWatermerk'
-import { Garantie, PaginaKop } from './RethinkBlokken'
+import { Garantie, KopTekst, PaginaKop } from './RethinkBlokken'
 
 // De nieuwe /tarieven (W-535), in de stijl van de homepage. Koen, 11 okt
 // 23:40: "deze pagina als volgende aanpakken", en twee pakketten zoals op de
@@ -18,7 +18,7 @@ import { Garantie, PaginaKop } from './RethinkBlokken'
 // telefoon en automatisering, opstart 3.499. Geen lagere prijs meer bij
 // jaarbetaling, behalve bij zelf doen (399 en 499).
 
-const h2Stijl = { fontSize: 'clamp(30px, 3.4vw, 48px)', letterSpacing: '-0.03em', lineHeight: '1.08' } as const
+const h2Stijl = { fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' } as const
 
 const PAKKETTEN = [
   {
@@ -150,14 +150,14 @@ export default function RethinkTarieven() {
                   donker ? 'bg-primary text-white' : 'border border-border bg-white text-primary'
                 }`}
               >
-                <p className={`m-0 font-display text-[12px] font-bold uppercase tracking-[0.12em] ${donker ? 'text-accent' : 'text-accent'}`}>
+                <p className="m-0 koplabel text-accent">
                   {p.label}
                 </p>
                 <h2
-                  className="m-0 mt-4 text-balance font-display font-extrabold"
-                  style={{ fontSize: 'clamp(22px, 2.2vw, 28px)', letterSpacing: '-0.02em', lineHeight: '1.2' }}
+                  className="m-0 mt-4 text-balance kop"
+                  style={{ fontSize: 'clamp(22px, 2.2vw, 28px)' }}
                 >
-                  {p.wat}
+                  <KopTekst tekst={p.wat} rust="of we zetten jouw agents aan het werk" />
                 </h2>
                 <p className="m-0 mt-5 font-display">
                   <span className="font-extrabold" style={{ fontSize: 'clamp(30px, 2.8vw, 36px)', letterSpacing: '-0.03em' }}>
@@ -207,8 +207,8 @@ export default function RethinkTarieven() {
       <section className="relative overflow-hidden bg-primary px-6 text-white" style={{ paddingTop: 104, paddingBottom: 104 }}>
         <NodeWatermerk seed={41} thema="donker" />
         <div className="relative mx-auto max-w-[1152px]">
-          <h2 className="m-0 font-display font-extrabold text-white" style={{ ...h2Stijl, maxWidth: '18ch' }}>
-            {BUDGET.kop}
+          <h2 className="m-0 kop text-white" style={{ ...h2Stijl, maxWidth: '18ch' }}>
+            <KopTekst tekst={BUDGET.kop} rust="met je advertentiebudget." />
           </h2>
           <div className="mt-8 max-w-[680px] space-y-5">
             {BUDGET.alineas.map((a, i) => (
@@ -223,7 +223,7 @@ export default function RethinkTarieven() {
       {/* ── 4. MARKT ── */}
       <section className="px-6" style={{ paddingTop: 104, paddingBottom: 72 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 text-balance font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 text-balance kop text-primary" style={h2Stijl}>
             {MARKT.kop}
           </h2>
           <dl className="m-0 mt-8 border-t border-border">
@@ -242,7 +242,7 @@ export default function RethinkTarieven() {
       {/* ── 5. VRAGEN ── */}
       <section className="px-6 pb-24">
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 font-display font-extrabold text-primary" style={{ ...h2Stijl, fontSize: 'clamp(26px, 2.6vw, 36px)' }}>
+          <h2 className="m-0 kop text-primary" style={{ ...h2Stijl, fontSize: 'clamp(26px, 2.6vw, 36px)' }}>
             Vragen over de prijs
           </h2>
           <div className="mt-6 border-t border-border">
@@ -265,7 +265,7 @@ export default function RethinkTarieven() {
       <section id="kennismaken" className="relative overflow-hidden scroll-mt-24 bg-primary px-6 text-white" style={{ paddingTop: 112, paddingBottom: 112 }}>
         <NodeWatermerk seed={97} thema="donker" />
         <div className="relative mx-auto max-w-[880px] text-center">
-          <h2 className="m-0 font-display font-extrabold text-white" style={h2Stijl}>
+          <h2 className="m-0 kop text-white" style={h2Stijl}>
             Wat zouden wij bij jou als eerste doen?
           </h2>
           <p className="mx-auto mt-5 max-w-[620px] text-[18px] leading-[1.6] text-white/75">

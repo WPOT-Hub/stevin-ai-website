@@ -65,10 +65,10 @@ const ALLE_KAARTEN: Kaart[] = [
     // gelogen", LOGBOEK Hans Schepers). Letterlijk laten staan (W-1062).
     beeld: (
       <div className={`${FOTO} flex flex-col justify-center gap-6 p-8 text-white`}>
-        <p className="m-0 font-display text-[28px] font-extrabold leading-[1.15] md:text-[34px]" style={{ letterSpacing: '-0.02em' }}>
+        <p className="m-0 citaat text-[28px] md:text-[34px]">
           “Ik was al blij als er iemand een keer belde. Nu zijn we weer offertes aan het maken.”
         </p>
-        <p className="m-0 text-[14px] text-white/70">Hans, Hans Schepers Stoffering</p>
+        <p className="m-0 font-display text-[14px] font-medium text-white/70">Hans, Hans Schepers Stoffering</p>
       </div>
     ),
     cijfers: [
@@ -148,10 +148,10 @@ export default function CaseCarousel({ alles = false, bron = 'case_carrousel', m
   return (
     <section className="overflow-x-clip bg-white px-4 py-20 sm:py-24" aria-label="Klantcases">
       <div className="mx-auto max-w-[1152px] text-center">
-        <p className="m-0 font-display text-[12px] font-bold uppercase tracking-[0.12em] text-accent">Klantcases</p>
+        <p className="m-0 koplabel text-accent">Klantcases</p>
         <h2
-          className="m-0 mt-4 text-balance font-display font-extrabold text-primary"
-          style={{ fontSize: 'clamp(30px, 3.4vw, 48px)', letterSpacing: '-0.03em', lineHeight: '1.08' }}
+          className="m-0 mt-4 text-balance kop text-primary"
+          style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' }}
         >
           Wat we voor klanten deden.
         </h2>

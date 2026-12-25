@@ -85,7 +85,7 @@ export default function RethinkWerkspot({ branche }: { branche: Branche }) {
 
       <section className="px-6 pt-20 sm:pt-24">
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[22ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[22ch] kop text-primary" style={h2Stijl}>
             Waarom ondernemers leads kopen.
           </h2>
           <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
@@ -102,7 +102,7 @@ export default function RethinkWerkspot({ branche }: { branche: Branche }) {
 
       <section className="px-6" style={{ paddingTop: 80, paddingBottom: 96 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[22ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[22ch] kop text-primary" style={h2Stijl}>
             Wat kost een gewonnen opdracht?
           </h2>
           <WerkspotRekensom voorbeeld={branche.voorbeeld} />
@@ -117,7 +117,7 @@ export default function RethinkWerkspot({ branche }: { branche: Branche }) {
 
       <section className="px-6" style={{ paddingBottom: 96 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[22ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[22ch] kop text-primary" style={h2Stijl}>
             Geen ander leadplatform.
           </h2>
           <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
@@ -130,7 +130,7 @@ export default function RethinkWerkspot({ branche }: { branche: Branche }) {
 
       <section className="px-6" style={{ paddingBottom: 96 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[22ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[22ch] kop text-primary" style={h2Stijl}>
             Wat we voor je doen, van eerste keer gezien tot doorverteld.
           </h2>
           <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
@@ -141,7 +141,7 @@ export default function RethinkWerkspot({ branche }: { branche: Branche }) {
       </section>
 
       <DonkerBlok seed={53} label="Je eigen naam">
-        <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-white" style={h2Stijl}>
+        <h2 className="m-0 max-w-[20ch] kop text-white" style={h2Stijl}>
           Wat je na een jaar zelf in handen hebt.
         </h2>
         <p className="m-0 mt-6 max-w-[620px] text-[18px] leading-[1.6] text-white/75">

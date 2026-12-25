@@ -935,10 +935,10 @@ export default function MarketingCheck({ variant = 'marketing' }: { variant?: 'm
     <div className="mx-auto w-full max-w-[680px] px-5 py-10 sm:py-16">
       {fase === 'invoer' && (
         <>
-          <p className="text-[12px] font-bold uppercase tracking-[0.12em] text-[var(--color-accent)]">
+          <p className="koplabel text-[var(--color-accent)]">
             {variant === 'ai' ? 'AI-Ready Scan' : 'Marketing Scan'}
           </p>
-          <h1 className="mt-3 font-display text-[clamp(30px,7vw,44px)] font-extrabold leading-[1.08] tracking-[-0.02em] text-[var(--color-primary)]">
+          <h1 className="mt-3 kop text-[clamp(26px,7vw,44px)] text-[var(--color-primary)]">
             {variant === 'ai' ? <>Eerst meten.<br />Dan met AI bouwen.</> : 'Laat Stevin Agents je marketing scannen'}
           </h1>
           <p className="mt-4 text-[17px] leading-relaxed text-[var(--color-muted)]">

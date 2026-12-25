@@ -38,16 +38,16 @@ export default async function AgencyScanPage({ params }: Props) {
       <section className="bg-white px-6 pb-16 pt-28 sm:pt-32">
         <div className="mx-auto max-w-[1200px]">
 
-          <p className="m-0 mb-5 font-display text-[12px] font-bold uppercase tracking-[0.12em] text-accent">
+          <p className="m-0 mb-5 koplabel text-accent">
             {t('hero_eyebrow')}
           </p>
 
           <h1
-            className="m-0 text-balance font-display font-extrabold text-primary"
-            style={{ fontSize: 'clamp(34px, 4vw, 56px)', letterSpacing: '-0.03em', lineHeight: '1.08', maxWidth: '18ch' }}
+            className="m-0 text-balance kop text-primary"
+            style={{ fontSize: 'clamp(min(34px, 8.7vw), 4vw, 56px)', maxWidth: '18ch' }}
           >
             {t('hero_h1')}{' '}
-            <span>{t('hero_h1_accent')}</span>
+            <span className="kop-rust">{t('hero_h1_accent')}</span>
           </h1>
 
           <p
@@ -73,8 +73,8 @@ export default async function AgencyScanPage({ params }: Props) {
           </p>
 
           <h2
-            className="font-display font-extrabold text-primary leading-[1.08] tracking-[-0.025em] mb-6"
-            style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)', maxWidth: '20ch' }}
+            className="kop text-primary mb-6"
+            style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)', maxWidth: '20ch' }}
           >
             {t('pain_h2')}
           </h2>
@@ -112,11 +112,11 @@ export default async function AgencyScanPage({ params }: Props) {
               </p>
 
               <h2
-                className="font-display font-extrabold text-primary leading-[1.08] tracking-[-0.025em] mb-6"
-                style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)' }}
+                className="kop text-primary mb-6"
+                style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' }}
               >
                 {t('how_h2')}{' '}
-                <span>{t('how_h2_accent')}</span>
+                <span className="kop-rust">{t('how_h2_accent')}</span>
               </h2>
 
               <p className="text-muted leading-[1.6] mb-10" style={{ fontSize: '17px' }}>
@@ -205,8 +205,8 @@ export default async function AgencyScanPage({ params }: Props) {
 
             <div>
               <h2
-                className="font-display font-extrabold text-primary leading-[1.08] tracking-[-0.025em] mb-6"
-                style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)' }}
+                className="kop text-primary mb-6"
+                style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' }}
               >
                 {t('dare_h2')}
               </h2>

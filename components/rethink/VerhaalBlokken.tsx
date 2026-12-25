@@ -4,7 +4,7 @@ import { DonkerBlok, Punten, h2Stijl, tekst } from './RethinkBlokken'
 // van eerste contact tot opvolging, elk traject begint ergens anders, het
 // Stevin-brein vanaf dag 1, de ketel om 22:21, en niet voor iedereen.
 
-const h2 = 'm-0 font-display font-extrabold text-primary'
+const h2 = 'm-0 kop text-primary'
 
 const STARTPUNTEN = [
   { t: 'Marketing en sales', d: 'Hier beginnen we meestal. Meer aanvragen, en je ziet welke aanvraag een opdracht werd.' },
@@ -24,7 +24,7 @@ export function Traject() {
           Een advertentie verdient zich pas terug als iemand de telefoon opneemt, de offerte verstuurt en een week later nog eens belt. Daar
           gaat het vaak mis. Wij pakken het hele stuk aan.
         </p>
-        <h3 className="m-0 mt-16 font-display text-[24px] font-extrabold text-primary sm:text-[28px]" style={{ letterSpacing: '-0.02em' }}>
+        <h3 className="m-0 mt-16 font-display text-[24px] font-bold text-primary sm:text-[28px]" style={{ letterSpacing: '-0.02em' }}>
           Elk traject is anders.
         </h3>
         <p className={`m-0 mt-3 max-w-[680px] ${tekst}`}>Een standaardpakket hebben we niet. We beginnen waar het jou het meeste oplevert.</p>
@@ -41,14 +41,14 @@ export function Traject() {
 export function Ketel() {
   return (
     <DonkerBlok seed={59} label="Het is 22:21">
-      <h2 className="m-0 max-w-[16ch] font-display font-extrabold text-white" style={h2Stijl}>
+      <h2 className="m-0 max-w-[16ch] kop text-white" style={h2Stijl}>
         Het is 22:21 en de ketel valt uit.
       </h2>
       <p className="m-0 mt-6 max-w-[640px] text-[18px] leading-[1.6] text-white/75">
         Je klant belt. Krijgt hij je voicemail, of plant hij meteen een afspraak met je monteur? Veel ondernemers vinden AI onpersoonlijk. Wij
         vinden een voicemail onpersoonlijker.
       </p>
-      <h3 className="m-0 mt-16 font-display text-[24px] font-extrabold text-white sm:text-[28px]" style={{ letterSpacing: '-0.02em' }}>
+      <h3 className="m-0 mt-16 font-display text-[24px] font-bold text-white sm:text-[28px]" style={{ letterSpacing: '-0.02em' }}>
         Vanaf de grond agentic opgebouwd.
       </h3>
       <p className="m-0 mt-3 max-w-[640px] text-[18px] leading-[1.6] text-white/75">

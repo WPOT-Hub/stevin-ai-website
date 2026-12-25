@@ -1,5 +1,5 @@
 import Image from 'next/image'
-import { DonkerBlok, Kennismaken, Vragen, h2Stijl, tekst, type Vraag } from './RethinkBlokken'
+import { DonkerBlok, Kennismaken, KopTekst, Vragen, h2Stijl, tekst, type Vraag } from './RethinkBlokken'
 
 // De nieuwe /simon-stevin (W-535), in de stijl van de homepage. Tekst uit de
 // oude pagina, ingekort; titel, metabeschrijving, H1 en het entity-schema
@@ -30,9 +30,9 @@ export default function RethinkSimonStevin({ kop, vragen }: { kop: string; vrage
       <section className="px-6 pb-20 pt-28 sm:pt-32">
         <div className="mx-auto grid max-w-[1152px] items-center gap-12 lg:grid-cols-[1fr_320px]">
           <div>
-            <p className="m-0 mb-5 font-display text-[12px] font-bold uppercase tracking-[0.12em] text-accent">De naam Stevin</p>
-            <h1 className="m-0 text-balance font-display font-extrabold text-primary" style={{ ...h2Stijl, fontSize: 'clamp(34px, 4vw, 56px)' }}>
-              {kop}
+            <p className="m-0 mb-5 koplabel text-accent">De naam Stevin</p>
+            <h1 className="m-0 text-balance kop text-primary" style={{ ...h2Stijl, fontSize: 'clamp(min(34px, 8.7vw), 4vw, 56px)' }}>
+              <KopTekst tekst={kop} rust="groot geworden in Nederland." />
             </h1>
             <div className={`mt-6 max-w-[620px] space-y-5 ${tekst}`}>
               <p className="m-0">
@@ -60,7 +60,7 @@ export default function RethinkSimonStevin({ kop, vragen }: { kop: string; vrage
       </section>
 
       <DonkerBlok seed={23} label="Vernoemd naar Simon Stevin">
-        <h2 className="m-0 font-display font-extrabold text-white" style={h2Stijl}>
+        <h2 className="m-0 kop text-white" style={h2Stijl}>
           Vernoemd naar Simon Stevin
         </h2>
         <div className="mt-8 flex max-w-[680px] flex-col gap-5 text-[18px] leading-[1.6] text-white/75">
@@ -79,10 +79,10 @@ export default function RethinkSimonStevin({ kop, vragen }: { kop: string; vrage
           </p>
         </div>
         <blockquote className="m-0 mt-12">
-          <p className="m-0 font-display font-extrabold italic text-white" style={{ fontSize: 'clamp(30px, 4vw, 48px)', letterSpacing: '-0.02em' }}>
+          <p className="m-0 citaat text-white" style={{ fontSize: 'clamp(30px, 4vw, 48px)' }}>
             &ldquo;Wonder en is gheen wonder.&rdquo;
           </p>
-          <footer className="mt-3 text-[14px] text-white/60">Simon Stevin, 1586</footer>
+          <footer className="mt-3 font-display text-[14px] font-medium text-white/60">Simon Stevin, 1586</footer>
         </blockquote>
         <div className="mt-8 flex max-w-[680px] flex-col gap-5 text-[18px] leading-[1.6] text-white/75">
           <p className="m-0">

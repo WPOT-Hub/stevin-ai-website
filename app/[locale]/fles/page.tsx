@@ -83,7 +83,7 @@ const VERWIJZINGEN = [
 function Kop({ children, licht = false }: { children: ReactNode; licht?: boolean }) {
   return (
     <h2
-      className={`m-0 max-w-[22ch] text-balance font-display font-extrabold ${licht ? 'text-white' : 'text-primary'}`}
+      className={`m-0 max-w-[22ch] text-balance kop ${licht ? 'text-white' : 'text-primary'}`}
       style={h2Stijl}
     >
       {children}
@@ -96,7 +96,7 @@ function CodeScherm({ fout }: { fout: boolean }) {
   return (
     <main className="-mt-[72px] flex min-h-screen items-center justify-center bg-primary px-5">
       <form method="get" action="/fles" className="w-full max-w-[360px] text-center">
-        <h1 className="m-0 font-display text-[24px] font-extrabold leading-tight text-white">Alleen met de code</h1>
+        <h1 className="m-0 kop text-[24px] text-white">Alleen met de code</h1>
         <p className="m-0 mt-2 text-[14px] leading-relaxed text-white/70">
           Scan de code op je fles, of vul hem hier in.
         </p>
@@ -142,10 +142,10 @@ export default async function FlesPage({ params, searchParams }: Props) {
       <section className="relative overflow-hidden bg-primary px-6 pb-24 pt-[184px] text-white sm:pt-[200px]">
         <NodeWatermerk seed={18} thema="donker" />
         <div className="relative mx-auto max-w-[1152px]">
-          <p className="m-0 mb-5 font-display text-[12px] font-bold uppercase tracking-[0.12em] text-accent">Voor jou</p>
+          <p className="m-0 mb-5 koplabel text-accent">Voor jou</p>
           <h1
-            className="m-0 text-balance font-display font-extrabold italic text-white"
-            style={{ ...h2Stijl, fontSize: 'clamp(44px, 6.4vw, 92px)', lineHeight: 1 }}
+            className="m-0 text-balance citaat text-white"
+            style={{ ...h2Stijl, fontSize: 'clamp(44px, 6.4vw, 92px)' }}
           >
             Spiegheling <span className="text-white">en daet.</span>
           </h1>
@@ -230,7 +230,7 @@ export default async function FlesPage({ params, searchParams }: Props) {
       </section>
 
       <DonkerBlok seed={48} label="Simon Stevin">
-        <p className="m-0 mb-5 font-display text-[12px] font-bold uppercase tracking-[0.12em] text-accent">
+        <p className="m-0 mb-5 koplabel text-accent">
           Onze naamgever
         </p>
         <Kop licht>Een eigenwijze Bruggeling die in Holland groot werd</Kop>
@@ -247,8 +247,8 @@ export default async function FlesPage({ params, searchParams }: Props) {
           </p>
         </div>
         <p
-          className="m-0 mt-12 max-w-[18ch] font-display font-extrabold italic text-white"
-          style={{ fontSize: 'clamp(30px, 3.6vw, 52px)', letterSpacing: '-0.02em', lineHeight: 1.08 }}
+          className="m-0 mt-12 max-w-[18ch] citaat text-white"
+          style={{ fontSize: 'clamp(30px, 3.6vw, 52px)' }}
         >
           Wonder en is gheen wonder.
         </p>
@@ -286,12 +286,12 @@ export default async function FlesPage({ params, searchParams }: Props) {
               { kant: 'De andere kant', woord: 'en daet.', uitleg: 'Doen' },
             ].map((k) => (
               <div key={k.woord} className="rounded-xl bg-primary px-7 py-8 text-white">
-                <p className="m-0 font-display text-[12px] font-bold uppercase tracking-[0.12em] text-accent">
+                <p className="m-0 koplabel text-accent">
                   {k.kant}
                 </p>
                 <p
-                  className="m-0 mt-4 font-display font-extrabold italic"
-                  style={{ fontSize: 'clamp(30px, 3.4vw, 44px)', letterSpacing: '-0.02em', lineHeight: 1.05 }}
+                  className="m-0 mt-4 citaat"
+                  style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 44px)' }}
                 >
                   {k.woord}
                 </p>

@@ -41,27 +41,18 @@ export default function BlogIndex() {
       {/* Header, navy, editorial */}
       <header className="bg-white px-6 pb-16 pt-28 sm:pt-32">
         <div className="mx-auto" style={{ maxWidth: '1200px' }}>
-          <p
-            style={{
-              fontFamily: 'var(--font-display), Inter, sans-serif', fontWeight: 700, color: '#3D8EFF',
-              fontSize: '12px',
-              letterSpacing: '0.12em',
-              textTransform: 'uppercase',
-                            marginBottom: '16px',
-            }}
-          >
+          <p className="m-0 mb-4 koplabel text-accent">
             JOURNAL · 2026
           </p>
           <h1
-            className="font-display font-extrabold text-primary m-0"
+            className="kop text-primary m-0"
             style={{
-              fontSize: 'clamp(34px, 4vw, 56px)',
-              lineHeight: '1.04',
-              letterSpacing: '-0.03em',
+              fontSize: 'clamp(min(34px, 8.7vw), 4vw, 56px)',
               maxWidth: '20ch',
             }}
           >
-            Wat er speelt in marketing, en wat je ermee moet.
+            Wat er speelt in marketing,{' '}
+            <span className="kop-rust">en wat je ermee moet.</span>
           </h1>
           <p
             style={{

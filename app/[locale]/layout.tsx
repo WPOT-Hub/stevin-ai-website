@@ -24,9 +24,14 @@ import SiteJsonLd from '@/components/SiteJsonLd'
 // gebruikt, Medium op vier kleine labels (de browser pakt daar nu SemiBold). Elk
 // gewicht kost 53 KiB op elke pagina; PageSpeed mobiel gaf de homepage een LCP van
 // 8,9 s met 350 KiB aan fonts voor de eerste tekst.
+// W-1070, 25 dec 2026: Medium is terug voor de labels boven de koppen (gids 23 dec).
+// SemiBold ging ervoor uit de voorlading en staat, net als de schuine Bold voor
+// citaten, als eigen @font-face in app/globals.css onder de naam interDisplay.
+// Zelfde aantal bestanden vooraf als voorheen. Hernoem je interDisplay, pas dan ook
+// globals.css aan.
 const interDisplay = localFont({
   src: [
-    { path: '../../public/fonts/InterDisplay-SemiBold.woff2', weight: '600', style: 'normal' },
+    { path: '../../public/fonts/InterDisplay-Medium.woff2', weight: '500', style: 'normal' },
     { path: '../../public/fonts/InterDisplay-Bold.woff2', weight: '700', style: 'normal' },
     { path: '../../public/fonts/InterDisplay-ExtraBold.woff2', weight: '800', style: 'normal' },
   ],

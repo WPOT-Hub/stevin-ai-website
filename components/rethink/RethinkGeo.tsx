@@ -95,7 +95,8 @@ export default function RethinkGeo() {
       <PaginaKop
         brein="alles"
         eyebrow="GEO optimalisatie"
-        kop="Word genoemd als iemand het aan ChatGPT vraagt."
+        kop="Word genoemd"
+        accent="als iemand het aan ChatGPT vraagt."
         knop="geo_kop"
         lede={
           <p className="m-0">
@@ -107,7 +108,7 @@ export default function RethinkGeo() {
 
       <section className="px-6 pt-20 sm:pt-24">
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[22ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[22ch] kop text-primary" style={h2Stijl}>
             Wat is GEO optimalisatie?
           </h2>
           <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
@@ -124,16 +125,17 @@ export default function RethinkGeo() {
 
       <section className="px-6" style={{ paddingTop: 80, paddingBottom: 96 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[22ch] font-display font-extrabold text-primary" style={h2Stijl}>
-            Waar haalt een AI-assistent zijn antwoord vandaan?
+          <h2 className="m-0 max-w-[22ch] kop text-primary" style={h2Stijl}>
+            Waar haalt een AI-assistent{' '}
+            <span className="kop-rust">zijn antwoord vandaan?</span>
           </h2>
           <Punten items={BRONNEN} />
         </div>
       </section>
 
       <DonkerBlok seed={41} label="Eigen meting">
-        <p className="m-0 font-display text-[12px] font-bold uppercase tracking-[0.12em] text-accent">Eigen meting</p>
-        <h2 className="m-0 mt-4 max-w-[24ch] font-display font-extrabold text-white" style={h2Stijl}>
+        <p className="m-0 koplabel text-accent">Eigen meting</p>
+        <h2 className="m-0 mt-4 max-w-[24ch] kop text-white" style={h2Stijl}>
           Een nieuw merk, elke week gemeten.
         </h2>
         <p className="m-0 mt-6 max-w-[680px] text-[18px] leading-[1.6] text-white/75">
@@ -167,7 +169,7 @@ export default function RethinkGeo() {
 
       <section className="px-6" style={{ paddingTop: 96, paddingBottom: 96 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[22ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[22ch] kop text-primary" style={h2Stijl}>
             Zo pakken we het aan.
           </h2>
           <Punten items={AANPAK} />

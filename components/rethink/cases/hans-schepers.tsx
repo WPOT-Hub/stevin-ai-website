@@ -17,17 +17,17 @@ import type { Case } from '@/components/rethink/RethinkCase'
 // W-912: de inhoud staat hier en niet meer in de pagina zelf, zodat de gewone
 // casepagina en de advertentieversie (/lp/case/...) dezelfde tekst tonen.
 export const CASE: Case = {
-  eyebrow: 'Klantcase: Hans Schepers Stoffering',
+  eyebrow: 'Klantcase: Hans Schepers',
   kop: 'Bijna drie keer zoveel aanvragen voor Hans.',
   accent: 'Voor het werk dat hij het liefst doet.',
   knop: 'case_hans_kop',
   lede: 'Hans Schepers herstoffeert meubels in Oirschot. Zijn advertentiebudget ging naar alle klussen tegelijk, en echte aanvragen belandden in de spam. Wij richtten zijn advertenties op herstofferen en reparatie. Nu komen er bijna drie keer zoveel aanvragen binnen als daarvoor.',
   beeld: (
     <figure className="m-0 rounded-2xl border border-border bg-[#F3F6FA] p-8 sm:p-12">
-      <blockquote className="m-0 font-display font-extrabold text-primary" style={{ fontSize: 'clamp(26px, 3.4vw, 40px)', lineHeight: 1.15, letterSpacing: '-0.02em' }}>
+      <blockquote className="m-0 citaat text-primary" style={{ fontSize: 'clamp(26px, 3.4vw, 40px)' }}>
         “Ik was al blij als er iemand een keer belde. Nu zijn we weer offertes aan het maken.”
       </blockquote>
-      <figcaption className="mt-5 text-[15px] text-[#5B6B85]">Hans, Hans Schepers Stoffering</figcaption>
+      <figcaption className="mt-5 font-display text-[15px] font-medium text-[#5B6B85]">Hans, Hans Schepers Stoffering</figcaption>
     </figure>
   ),
   probleemKop: 'Waar hij mee zat.',

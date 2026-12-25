@@ -175,11 +175,9 @@ export default function NotFound() {
             404
           </p>
           <h1
+            className="kop"
             style={{
               fontSize: 'clamp(32px, 6vw, 52px)',
-              fontWeight: 800,
-              lineHeight: 1.08,
-              letterSpacing: '-0.03em',
               margin: '0 0 16px',
             }}
           >

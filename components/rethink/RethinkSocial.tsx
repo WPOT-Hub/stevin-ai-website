@@ -94,7 +94,7 @@ export default function RethinkSocial() {
 
       <section className="px-6 pb-24 pt-20 sm:pt-24">
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
             Waarom social vaak niets oplevert.
           </h2>
           <Punten items={HERKEN} />
@@ -105,7 +105,7 @@ export default function RethinkSocial() {
       </section>
 
       <DonkerBlok seed={23} label="Welke kanalen">
-        <h2 className="m-0 max-w-[18ch] font-display font-extrabold text-white" style={h2Stijl}>
+        <h2 className="m-0 max-w-[18ch] kop text-white" style={h2Stijl}>
           Niet alle vier. De juiste.
         </h2>
         <p className="m-0 mt-6 max-w-[620px] text-[18px] leading-[1.6] text-white/75">
@@ -117,8 +117,9 @@ export default function RethinkSocial() {
 
       <section className="px-6" style={{ paddingTop: 104, paddingBottom: 104 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[18ch] font-display font-extrabold text-primary" style={h2Stijl}>
-            Het gaat ons om opdrachten, niet om klikken.
+          <h2 className="m-0 max-w-[18ch] kop text-primary" style={h2Stijl}>
+            Het gaat ons om opdrachten,{' '}
+            <span className="kop-rust">niet om klikken.</span>
           </h2>
           <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
             We meten tot omzet: van klik naar aanvraag, telefoontje, offerte, opdracht en omzet. We vertellen Meta welke aanvraag

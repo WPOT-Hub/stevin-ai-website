@@ -53,10 +53,10 @@ export default async function ApplyPage({ params }: Props) {
       <section className="hero-mesh-gradient -mt-[72px]" style={{ padding: 'calc(96px + 56px) 24px 80px' }}>
         <div className="mx-auto max-w-[1120px]">
           <VentureLabNav locale={locale} />
-          <p className="text-[#3D8EFF] text-[13px] font-display font-bold tracking-[0.08em] uppercase mb-6 flex items-center gap-[14px]">
+          <p className="koplabel text-[#3D8EFF] mb-6 flex items-center gap-[14px]">
             {c.eyebrow}
           </p>
-          <h1 className="font-display font-extrabold text-white leading-[1.05] tracking-[-0.03em]" style={{ fontWeight: 700, fontSize: 'clamp(40px, 4.6vw, 64px)', maxWidth: '18ch' }}>
+          <h1 className="kop text-white" style={{ fontSize: 'clamp(min(34px, 8.7vw), 4.6vw, 64px)', maxWidth: '18ch' }}>
             {c.h1}
           </h1>
           <p className="text-white/60 leading-[1.6] mt-7" style={{ fontSize: '19px', maxWidth: '600px' }}>
@@ -75,7 +75,7 @@ export default async function ApplyPage({ params }: Props) {
       {/* VERWACHTING */}
       <section className="bg-white" style={{ padding: '0 24px 110px' }}>
         <div className="mx-auto max-w-[680px]">
-          <h2 className="font-display font-extrabold text-primary tracking-[-0.025em] mb-6" style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)' }}>
+          <h2 className="kop text-primary mb-6" style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' }}>
             {c.afterH}
           </h2>
           <div className="space-y-5">
