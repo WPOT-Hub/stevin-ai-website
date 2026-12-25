@@ -3,7 +3,7 @@
 import Image from 'next/image'
 import { useRef, useState } from 'react'
 import type { ReactNode } from 'react'
-import { Link } from '@/i18n/navigation'
+import PijlKnop from '@/components/PijlKnop'
 
 // Kaartenstapel met de klantcases (W-860). Eigen opbouw, geen bibliotheek. Alleen
 // echte beelden en cijfers uit de klantdossiers, geen bedragen, geen citaten
@@ -227,14 +227,14 @@ export default function CaseCarousel({ alles = false, bron = 'case_carrousel', m
                     ))}
                   </dl>
                   {metLink && (
-                  <Link
+                  <PijlKnop
                     href={`/case-studies/${k.slug}`}
                     tabIndex={voor ? 0 : -1}
                     data-cta={`${bron}_${k.slug}`}
-                    className="inline-flex w-fit items-center gap-2 rounded-full bg-primary px-6 py-3 font-display text-[15px] font-semibold text-white transition-[filter] hover:brightness-125"
+                    className="w-fit"
                   >
-                    Lees de case <span aria-hidden="true">{'\u2192'}</span>
-                  </Link>
+                    Lees de case
+                  </PijlKnop>
                   )}
                 </div>
               </article>
@@ -278,13 +278,9 @@ export default function CaseCarousel({ alles = false, bron = 'case_carrousel', m
 
       {metOverzicht && (
       <div className="mt-10 text-center">
-        <Link
-          href="/case-studies"
-          data-cta={`${bron}_alle`}
-          className="inline-flex items-center rounded-full border border-primary px-8 py-4 font-display text-[16px] font-semibold text-primary transition-colors hover:bg-primary hover:text-white"
-        >
+        <PijlKnop href="/case-studies" data-cta={`${bron}_alle`}>
           Bekijk alle cases
-        </Link>
+        </PijlKnop>
       </div>
       )}
     </section>

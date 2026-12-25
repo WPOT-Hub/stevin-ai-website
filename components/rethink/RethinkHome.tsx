@@ -226,8 +226,7 @@ export default function RethinkHome() {
                 kop="Wat deed jouw bureau in november?"
                 intro="Een hele maand, elke handeling. Met wie akkoord gaf, het bewijs en hoe je het terugdraait. Ook het werk dat we niet doorrekenen staat erin."
               />
-              {/* Onder het paneel een zin en dezelfde knop als in de hero, in
-                  de hoofdstijl (logoblauw met witte tekst). Google en
+              {/* Onder het paneel een zin en dezelfde knop als in de hero. Google en
                   Meta staan hier ook voor wie de demo niet invult (Koen, 11 okt
                   09:27: "tuurlijk doen we dat straks wel"). */}
               <div className="mx-auto mt-8 flex max-w-[640px] flex-col items-center gap-5 text-center">
@@ -314,13 +313,9 @@ export default function RethinkHome() {
                   <span className="font-display font-bold text-white/90">{PRIJZEN.zelf.prijs}</span> {PRIJZEN.zelf.per}
                 </span>
                 {/* Koen, 19 nov 2026: vanaf 399 staat op de wachtlijst. */}
-                <Link
-                  href="/wachtlijst"
-                  data-cta="prijs_wachtlijst"
-                  className="inline-flex items-center rounded-lg border border-white/30 px-4 py-1.5 text-[14px] font-semibold text-white transition-colors hover:border-white hover:bg-white/10"
-                >
+                <PijlKnop href="/wachtlijst" data-cta="prijs_wachtlijst" maat="kop" donker>
                   Wachtlijst
-                </Link>
+                </PijlKnop>
               </dd>
             </div>
           </dl>

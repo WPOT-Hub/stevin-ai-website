@@ -1,3 +1,4 @@
+import PijlKnop from '@/components/PijlKnop'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { Link } from '@/i18n/navigation'
@@ -446,13 +447,9 @@ export default async function ArticlePage({
                 ? 'Read how we substantiate decisions, preserve context and keep our working method current as the tooling changes.'
                 : 'Lees hoe we beslissingen onderbouwen, context bewaren en onze werkwijze actueel houden terwijl de tooling verandert.'}
             </p>
-            <Link
-              href="/platform"
-              className="inline-flex items-center mt-6 px-6 py-3 font-semibold no-underline rounded-xl transition-colors"
-              style={{ fontSize: '15px', background: 'var(--accent, #3D8EFF)', color: '#fff' }}
-            >
+            <PijlKnop href="/platform" donker className="mt-6 no-underline">
               {locale === 'en' ? 'View our approach' : 'Bekijk onze werkwijze'}
-            </Link>
+            </PijlKnop>
           </div>
         </div>
       </section>
