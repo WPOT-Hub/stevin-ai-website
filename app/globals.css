@@ -742,3 +742,86 @@ body:has(.usp-balk) .shell-main { padding-top: 104px; }
 @media (prefers-reduced-motion: no-preference) {
   .vraagbot-tik { animation: vraagbot-tik 0.7s ease-in-out 1; }
 }
+
+/* ---------------------------------------------------------------
+   BlokKnop (components/BlokKnop.tsx): de twee blokken uit het logo.
+   --h is de hoogte van een blok; hoek (4/14) en gat komen uit het
+   logo, de rest volgt daaruit. In de components-laag, zodat een
+   Tailwind-klasse op de knop (hidden, w-full) wint.
+   --------------------------------------------------------------- */
+@layer components {
+  .blokknop {
+    --h: 50px;
+    --stap: calc(var(--h) * 0.22);
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 4px;
+    padding-bottom: var(--stap);
+    font-family: var(--font-display);
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1;
+    white-space: nowrap;
+    color: #fff;
+  }
+  .blokknop-klein {
+    --h: 34px;
+    gap: 3px;
+    font-size: 13px;
+  }
+  .blokknop-tekst,
+  .blokknop-pijl {
+    display: flex;
+    height: var(--h);
+    align-items: center;
+    justify-content: center;
+    border-radius: calc(var(--h) * 0.286);
+    background: var(--color-accent);
+    transition: transform 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .blokknop-tekst {
+    flex: 1 1 auto;
+    padding: 0 calc(var(--h) * 0.5);
+  }
+  .blokknop-klein .blokknop-tekst {
+    padding: 0 12px;
+  }
+  .blokknop-pijl {
+    flex: none;
+    width: var(--h);
+    transform: translateY(var(--stap));
+  }
+  .blokknop-pijl svg {
+    width: calc(var(--h) * 0.2 + 8px);
+  }
+  .blokknop:active .blokknop-tekst,
+  .blokknop:active .blokknop-pijl,
+  .blokknop:focus-visible .blokknop-tekst,
+  .blokknop:focus-visible .blokknop-pijl {
+    transform: translateY(calc(var(--stap) / 2));
+  }
+  @media (hover: hover) {
+    .blokknop:hover .blokknop-tekst,
+    .blokknop:hover .blokknop-pijl {
+      transform: translateY(calc(var(--stap) / 2));
+    }
+  }
+  /* Onder 375 breed past het tweede blok niet naast logo en menuknop. */
+  @media (max-width: 374px) {
+    .blokknop-klein {
+      padding-bottom: 0;
+    }
+    .blokknop-klein .blokknop-pijl {
+      display: none;
+    }
+    .blokknop-klein .blokknop-tekst {
+      transform: none !important;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .blokknop-tekst,
+    .blokknop-pijl {
+      transition: none;
+    }
+  }
+}

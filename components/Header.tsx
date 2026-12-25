@@ -9,6 +9,7 @@ import { useState, useEffect } from 'react'
 import { useLocale, useTranslations } from 'next-intl'
 import { Link, usePathname } from '@/i18n/navigation'
 import Logo from './Logo'
+import BlokKnop from './BlokKnop'
 import LanguageSwitcher from './LanguageSwitcher'
 
 export default function Header() {
@@ -199,18 +200,17 @@ export default function Header() {
                 schakelaar weg op de Nederlandse site. */}
             {!isNieuweHome && <LanguageSwitcher dark={showDark} />}
 
-            {(
-            <Link
+            {/* Een blauw, dat van het logo (#3D8EFF), met witte tekst (Koen,
+                12 okt: overal wit, ook al haalt wit op dit blauw 3,2:1). */}
+            <BlokKnop
               href={ctaHref}
+              maat="klein"
               data-cta={isNieuweHome ? 'header_kennismaking' : undefined}
               data-open-kennismaking={isNieuweHome ? '' : undefined}
-              // Een blauw, dat van het logo (#3D8EFF), met witte tekst (Koen,
-              // 12 okt: overal wit, ook al haalt wit op dit blauw 3,2:1).
-              className={`hidden flex-none items-center whitespace-nowrap rounded-lg px-4 py-2 text-[13px] font-semibold shadow-sm shadow-accent/20 transition-all duration-200 ${isNieuweHome ? 'bg-accent text-white hover:brightness-110 lg:inline-flex' : 'bg-accent text-white hover:bg-accent-dark 2xl:inline-flex'}`}
+              className={`flex-none ${isNieuweHome ? '' : 'max-2xl:hidden'}`}
             >
               {ctaLabel}
-            </Link>
-            )}
+            </BlokKnop>
           </nav>
 
           <div className="flex items-center gap-1 lg:hidden">
@@ -219,14 +219,14 @@ export default function Header() {
                 vastgezette scrollstukken (nakijkronde 11 okt, hoog). Zelfde
                 venster als de knop op desktop. */}
             {isNieuweHome && (
-              <Link
+              <BlokKnop
                 href="/kennismaking"
+                maat="klein"
                 data-cta="header_kennismaking_mobiel"
                 data-open-kennismaking=""
-                className="whitespace-nowrap rounded-lg bg-accent px-3.5 py-2 text-[13px] font-semibold text-white transition-[filter] hover:brightness-110"
               >
                 Kennismaken
-              </Link>
+              </BlokKnop>
             )}
             {/* Mobile menu button */}
             <button
@@ -282,15 +282,15 @@ export default function Header() {
             )}
 
             <div className="pt-4">
-              <Link
+              <BlokKnop
                 href={ctaHref}
                 data-cta={isNieuweHome ? 'menu_kennismaking' : undefined}
                 data-open-kennismaking={isNieuweHome ? '' : undefined}
-                className={`block w-full text-center px-5 py-3.5 text-sm font-semibold rounded-xl transition-colors ${isNieuweHome ? 'bg-accent text-white hover:brightness-110' : 'bg-accent text-white hover:bg-accent-dark'}`}
+                className="w-full"
                 onClick={() => setMobileOpen(false)}
               >
                 {ctaLabel}
-              </Link>
+              </BlokKnop>
             </div>
           </div>
         </div>

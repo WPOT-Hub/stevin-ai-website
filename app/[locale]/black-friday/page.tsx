@@ -158,7 +158,7 @@ export default async function BlackFridayPage({ params }: Props) {
             elke site zelf, in december en januari.
           </p>
           <div className="mt-10 flex flex-wrap items-center gap-4">
-            <Knop cta="black_friday_hero_gesprek" licht />
+            <Knop cta="black_friday_hero_gesprek" />
             <a
               href="#voorwaarden"
               data-cta="black_friday_hero_voorwaarden"

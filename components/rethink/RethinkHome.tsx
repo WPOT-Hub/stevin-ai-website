@@ -1,4 +1,5 @@
 import { Link } from '@/i18n/navigation'
+import BlokKnop from '@/components/BlokKnop'
 import { KOPPELING_LIVE } from './RethinkIntegraties'
 import KlantLogos from '@/components/KlantLogos'
 import CaseCarousel from './CaseCarousel'
@@ -233,14 +234,13 @@ export default function RethinkHome() {
                 <p className={`${tekst} m-0 text-balance`}>
                   Het gaat ons om omzet, groei en efficiënter werken voor onze klanten.
                 </p>
-                <Link
+                <BlokKnop
                   href="/kennismaking"
                   data-cta="demo_kennismaking"
                   data-open-kennismaking=""
-                  className="inline-flex items-center rounded-lg bg-accent px-7 py-3.5 font-display text-[15px] font-bold text-white transition-[filter] hover:brightness-110"
                 >
                   Plan een kennismaking
-                </Link>
+                </BlokKnop>
               </div>
         </div>
       </section>
@@ -357,14 +357,13 @@ export default function RethinkHome() {
               .
             </p>
             <div className="mt-9 flex justify-center">
-              <Link
+              <BlokKnop
                 href="/kennismaking"
                 data-cta="kennismaking"
                 data-open-kennismaking=""
-                className="inline-flex items-center rounded-lg bg-accent px-7 py-3.5 font-display text-[15px] font-bold text-white transition-[filter] hover:brightness-110"
               >
                 Plan een kennismaking
-              </Link>
+              </BlokKnop>
             </div>
           </div>
         </div>
@@ -409,20 +408,20 @@ function HeroKnoppen() {
     <div className="zij:mt-9 flex flex-wrap gap-3 tablet:justify-center">
       {/* Opent het kennismakingsvenster (zelfde route als header en slot),
           met /kennismaking als terugval zonder JS. */}
-      <Link
+      <BlokKnop
         href="/kennismaking"
         data-cta="hero_kennismaking"
         data-open-kennismaking=""
-        className="inline-flex w-full items-center justify-center rounded-lg bg-accent px-6 py-3.5 font-display text-[15px] font-bold text-white transition-[filter] hover:brightness-110 sm:w-auto"
+        className="w-full sm:w-auto"
       >
         Plan een kennismaking
-      </Link>
+      </BlokKnop>
       {/* Een eigen vlak, anders schemerde een node van het brein door de knop
           heen (980 en 1024 breed). */}
       <a
         href="#hoe-het-werkt"
         data-cta="hero_hoe"
-        className="hidden items-center rounded-lg border border-white/25 bg-primary/80 px-6 py-3.5 font-display text-[15px] font-bold text-white transition-colors hover:border-white/60 zij:inline-flex"
+        className="hidden h-[50px] items-center self-center rounded-[14px] border border-white/25 bg-primary/80 px-6 font-display text-[15px] font-bold text-white transition-colors hover:border-white/60 zij:inline-flex"
       >
         Bekijk hoe het werkt
       </a>
