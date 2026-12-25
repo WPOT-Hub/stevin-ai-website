@@ -10,7 +10,7 @@ import { STEVIN_PAKKET_JAAR, WERKSPOT_LEADPRIJS } from '@/data/werkspot-alternat
 const eur = (n: number) =>
   Number.isFinite(n) ? n.toLocaleString('nl-NL', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }) : '-'
 const getal = (s: string) => {
-  const n = Number(s.replace(',', '.'))
+  const n = Number(s.replace(/[€\s.]/g, '').replace(',', '.'))
   return Number.isFinite(n) && n >= 0 ? n : 0
 }
 

@@ -2,7 +2,7 @@ import { Link } from '@/i18n/navigation'
 import { DonkerBlok, Garantie, Kennismaken, LeesVerder, PaginaKop, Punten, Vragen, h2Stijl, tekst } from './RethinkBlokken'
 import { ECOMY_METING, GEO_GELEZEN } from '@/data/geo-meting'
 
-// W-973: /geo-optimalisatie. Concept, noindex tot Koen de tekst heeft gezien.
+// W-973: /geo-optimalisatie. Live sinds 25 dec 2026 op Koens go.
 //
 // Aanleiding (25 dec 2026): Perplexity liet Stevin.AI van een shortlist van
 // "bureaus met AI en GEO voor het mkb in Breda" af, met als reden dat GEO niet
@@ -84,7 +84,7 @@ const VRAGEN = [
   },
   {
     v: 'Is dit iets voor mijn bedrijf?',
-    a: 'Als je klanten vragen "wie kan dit bij mij in de buurt", dan wel. Bij een van onze klanten, een meubelstoffeerder, kwam van 15 augustus tot 13 november 2026 al 3,5 procent van het bezoek via een AI-assistent. Verkoop je alleen via een webwinkel, dan telt Google Shopping vaak zwaarder.',
+    a: 'Als je klanten vragen "wie kan dit bij mij in de buurt", dan wel. Verkoop je alleen via een webwinkel, dan telt Google Shopping vaak zwaarder.',
   },
 ]
 
@@ -137,7 +137,7 @@ export default function RethinkGeo() {
           Een nieuw merk, elke week gemeten.
         </h2>
         <p className="m-0 mt-6 max-w-[680px] text-[18px] leading-[1.6] text-white/75">
-          Voor Ecomy, installateur van zonnepanelen, thuisbatterijen en laadpalen rond Nijmegen, ging de nieuwe site live op {e.live}. Vanaf
+          Voor Ecomy, installateur van zonnepanelen, thuisbatterijen en laadpalen rond Nijmegen, ging de nieuwe site live op {e.live}. Vanaf{' '}
           {e.nulpunt.datum} stellen we elke maandag 36 vragen, zoals de vraag welk bedrijf zonnepanelen kan plaatsen in Wijchen, aan drie AI-assistenten.
         </p>
         <div className="mt-10 grid gap-8 sm:grid-cols-2">
