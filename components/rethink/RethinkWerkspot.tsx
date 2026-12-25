@@ -1,7 +1,7 @@
 import { Link } from '@/i18n/navigation'
 import { DonkerBlok, Garantie, Kennismaken, LeesVerder, PaginaKop, Punten, Vragen, h2Stijl, tekst } from './RethinkBlokken'
 import WerkspotRekensom from './WerkspotRekensom'
-import { BRANCHES, STEVIN_PAKKET_JAAR, WERKSPOT_LEADPRIJS, type Branche } from '@/data/werkspot-alternatief'
+import { BRANCHES, STEVIN_PAKKET_MAAND, WERKSPOT_LEADPRIJS, type Branche } from '@/data/werkspot-alternatief'
 
 // W-973: /werkspot-alternatief/<branche>. Kern van Koen, 4 dec 2026: ondernemers
 // kopen leads bij Werkspot omdat het zekerheid geeft, maar ze bouwen niet aan
@@ -109,8 +109,8 @@ export default function RethinkWerkspot({ branche }: { branche: Branche }) {
           <p className="m-0 mt-10 max-w-[680px] text-[14px] leading-[1.55] text-[#5A6A85]">
             Werkspot publiceert een bandbreedte van {WERKSPOT_LEADPRIJS.van} tot {WERKSPOT_LEADPRIJS.tot} euro per lead (FAQ van Werkspot,
             bijgewerkt op 24 augustus 2026, gelezen op {WERKSPOT_LEADPRIJS.gelezen}). De prijs verschilt per opdracht en staat vast zodra je
-            reageert. Een prijs per vak publiceren ze niet. De pakketprijs van Stevin.AI van {STEVIN_PAKKET_JAAR} euro per maand is exclusief
-            btw en geldt bij een jaarcontract.
+            reageert. Een prijs per vak publiceren ze niet. De pakketprijs van Stevin.AI vanaf {STEVIN_PAKKET_MAAND} euro per maand is exclusief
+            btw en de eenmalige opstart.
           </p>
         </div>
       </section>

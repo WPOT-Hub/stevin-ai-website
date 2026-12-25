@@ -152,7 +152,7 @@ const VRAGEN = [
   },
   {
     v: 'Wat kost het?',
-    a: 'Dat hangt af van het werk, niet van je advertentiebudget. Je betaalt vanaf €1.399 per maand als je voor een jaar kiest, en vanaf €1.499 als je per maand betaalt. Beide bedragen zijn exclusief btw. Wij raden het jaar aan. Alle prijzen staan op de pagina Tarieven. Los werk rekenen we per uur en spreken we vooraf af.',
+    a: 'Dat hangt af van het werk, niet van je advertentiebudget. Marketing en sales kan vanaf €1.499 per maand. Nemen we ook je opvolging, telefoon en automatisering op ons, dan is het vanaf €2.499. Beide bedragen zijn exclusief btw. Alle prijzen staan op de pagina Tarieven. Los werk rekenen we per uur en spreken we vooraf af.',
   },
 ]
 

@@ -102,7 +102,11 @@ const PRIJZEN = {
   kop: 'Het laatste bureau dat je inschakelt.',
   zin: ['We beginnen waar het jou het meeste oplevert.', 'Daarna bouwen we agents die steeds meer werk voor je doen.'],
   // W-905: euroteken erbij en "excl. btw" (zo staat het ook in onze offertes).
-  hoofd: { wat: 'Wij worden jouw bureau', prijs: 'vanaf €1.399', per: 'per maand, excl. btw' },
+  // Koen, 25 dec 2026 (W-1059): 1.499 en 2.499, geen lagere prijs meer bij jaarbetaling.
+  hoofd: [
+    { wat: 'Marketing en sales', prijs: 'vanaf €1.499', per: 'per maand, excl. btw' },
+    { wat: 'Van eerste contact tot opvolging', prijs: 'vanaf €2.499', per: 'per maand, excl. btw' },
+  ],
   zelf: { wat: 'Je doet het zelf, of we zetten jouw agents aan het werk', prijs: 'vanaf €399', per: 'per maand, excl. btw' },
   // Onder de twee prijzen (Koen, 11 okt 13:57). De uitleg (2.000 tegen 10.000
   // budget, geen marge) hoort op /tarieven.
@@ -286,20 +290,22 @@ export default function RethinkHome() {
             ))}
           </p>
           <dl className="m-0 mt-10 border-t border-white/12">
-            <div className="flex flex-col gap-1.5 border-b border-white/12 py-6 sm:flex-row sm:items-baseline sm:justify-between sm:gap-8">
-              <dt
-                className="font-display font-extrabold text-white"
-                style={{ fontSize: 'clamp(24px, 2.6vw, 34px)', letterSpacing: '-0.025em', lineHeight: '1.15' }}
-              >
-                {PRIJZEN.hoofd.wat}
-              </dt>
-              <dd className="m-0 font-display text-white sm:whitespace-nowrap">
-                <span className="font-extrabold" style={{ fontSize: 'clamp(24px, 2.6vw, 34px)', letterSpacing: '-0.025em' }}>
-                  {PRIJZEN.hoofd.prijs}
-                </span>{' '}
-                <span className="text-[15px] font-medium text-white/60">{PRIJZEN.hoofd.per}</span>
-              </dd>
-            </div>
+            {PRIJZEN.hoofd.map((h) => (
+              <div key={h.wat} className="flex flex-col gap-1.5 border-b border-white/12 py-6 sm:flex-row sm:items-baseline sm:justify-between sm:gap-8">
+                <dt
+                  className="font-display font-extrabold text-white"
+                  style={{ fontSize: 'clamp(24px, 2.6vw, 34px)', letterSpacing: '-0.025em', lineHeight: '1.15' }}
+                >
+                  {h.wat}
+                </dt>
+                <dd className="m-0 font-display text-white sm:whitespace-nowrap">
+                  <span className="font-extrabold" style={{ fontSize: 'clamp(24px, 2.6vw, 34px)', letterSpacing: '-0.025em' }}>
+                    {h.prijs}
+                  </span>{' '}
+                  <span className="text-[15px] font-medium text-white/60">{h.per}</span>
+                </dd>
+              </div>
+            ))}
             <div className="flex flex-col gap-1 border-b border-white/12 py-4 sm:flex-row sm:items-baseline sm:justify-between sm:gap-8">
               <dt className="text-balance text-[17px] leading-snug text-white/75">{PRIJZEN.zelf.wat}</dt>
               {/* W-905: met "excl. btw" erbij past prijs en knop niet meer naast elkaar op een telefoon, dus de knop mag eronder. */}

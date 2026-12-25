@@ -11,7 +11,6 @@
 
 export const WERKSPOT_LEADPRIJS = { van: 3, tot: 75, gelezen: '4 december 2026' } as const
 
-export const STEVIN_PAKKET_JAAR = 1399
 export const STEVIN_PAKKET_MAAND = 1499
 
 export type Branche = {

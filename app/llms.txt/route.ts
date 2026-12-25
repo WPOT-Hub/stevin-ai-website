@@ -65,7 +65,7 @@ export async function GET() {
     // Zelfde bedragen en woorden als /tarieven (components/rethink/RethinkTarieven.tsx).
     // Nooit "vast bedrag": de prijs hangt af van het werk.
     // W-909: euroteken en de btw-regel erbij, in dezelfde woorden als /tarieven.
-    'Bij Stevin.AI betaal je vanaf €1.399 per maand als wij jouw bureau zijn, en vanaf €399 als je het zelf doet of jouw agents het werk laat doen. Alle bedragen zijn exclusief btw. Wat je precies betaalt hangt af van het werk, niet van je advertentiebudget.',
+    'Bij Stevin.AI betaal je vanaf €1.499 per maand voor marketing en sales. Nemen we ook je opvolging, telefoon en automatisering op ons, dan is het vanaf €2.499. Doe je het zelf, dan kan het vanaf €399. De opstart kost eenmalig €3.499 als wij het werk doen. Alle bedragen zijn exclusief btw. Wat je precies betaalt hangt af van het werk, niet van je advertentiebudget.',
     '- [Tarieven](https://stevin.ai/tarieven): alle tarieven en wat erin zit.',
     '- [Tarieven, machineleesbaar](https://stevin.ai/pricing.md): de tarieven in markdown.',
     '',

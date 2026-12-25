@@ -11094,7 +11094,7 @@ function ArticleZoektrendsEnergieBody() {
 // zijn op 29 nov op de eigen pagina's van de bureaus gelezen; welke pagina's
 // staat in de PR. Bewust zonder bureaunamen: het gaat om de bandbreedte.
 // Koen besloot op 12 okt dat /tarieven geen marktprijzen meer toont naast
-// "vanaf 1.399"; dit stuk doet dat wel, met datum en bron, op zijn go van
+// "vanaf 1.499"; dit stuk doet dat wel, met datum en bron, op zijn go van
 // 29 nov ("Ja prima" op precies die invalshoek).
 function ArticleKostenUitbestedenBody() {
   return (
@@ -11180,15 +11180,15 @@ function ArticleKostenUitbestedenBody() {
       <H2 num="06">Wat Stevin.AI kost, en waarom het meer is</H2>
 
       <p>
-        <b>Bij Stevin.AI betaal je vanaf €1.399 per maand, excl. btw, bij jaarbetaling, en €1.499 als je per maand betaalt. Dat is meer dan de meeste pakketten hierboven. Google Ads valt daaronder, samen met je andere kanalen, en je advertentiebudget betaal je zelf aan Google, zonder marge.</b>
+        <b>Bij Stevin.AI betaal je vanaf €1.499 per maand, excl. btw. Dat is meer dan de meeste pakketten hierboven. Google Ads valt daaronder, samen met je andere kanalen, en je advertentiebudget betaal je zelf aan Google, zonder marge.</b>
       </p>
 
       <p>
-        Met een budget van €1.000 per maand kom je zo op €2.399 per maand. Daarvoor zetten we eerst de meting goed, zodat elke aanvraag telt, en koppelen we je CRM, zodat je ziet welke aanvraag een opdracht werd. Pas daarna gaat er extra budget naar campagnes. Dan beheren we zoektermen, biedingen, advertenties en landingspagina&apos;s, en ook kanalen als Meta en je website.
+        Met een budget van €1.000 per maand kom je zo op €2.499 per maand, budget inbegrepen. Daarvoor zetten we eerst de meting goed, zodat elke aanvraag telt, en koppelen we je CRM, zodat je ziet welke aanvraag een opdracht werd. Pas daarna gaat er extra budget naar campagnes. Dan beheren we zoektermen, biedingen, advertenties en landingspagina&apos;s, en ook kanalen als Meta en je website.
       </p>
 
       <p>
-        Elke wijziging staat met datum en reden in een logboek dat je zelf kunt inzien. Het account staat op naam van jouw bedrijf. De opstart is maatwerk, en de prijs daarvan hoor je vooraf. Staat alles goed en wil je het daarna zelf doen, dan kan dat vanaf €399 per maand.
+        Elke wijziging staat met datum en reden in een logboek dat je zelf kunt inzien. Het account staat op naam van jouw bedrijf. De opstart kost eenmalig €3.499. Staat alles goed en wil je het daarna zelf doen, dan kan dat vanaf €399 per maand.
       </p>
 
       <p>

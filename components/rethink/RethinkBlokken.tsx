@@ -285,8 +285,8 @@ export function Kosten({ kop, kanaal }: { kop: string; kanaal: string }) {
       {/* W-931: flex met gap, want m-0 op de alinea's zet de marge van space-y uit (zelfde oplossing als W-916). */}
       <div className="mt-8 flex max-w-[680px] flex-col gap-5 text-[18px] leading-[1.6]">
         <p className="m-0 text-white/75">
-          Wij worden jouw bureau vanaf €1.399 per maand bij jaarbetaling, €1.499 als je per maand betaalt. {kanaal} valt daaronder,
-          samen met je andere kanalen. Staat alles goed en wil je het zelf doen, of jouw agents het werk laten doen, dan is het vanaf €399
+          Marketing en sales doen we vanaf €1.499 per maand. {kanaal} valt daaronder, samen met je andere kanalen. De opstart kost
+          eenmalig €3.499. Staat alles goed en wil je het zelf doen, of jouw agents het werk laten doen, dan is het vanaf €399
           per maand. Alle bedragen zijn exclusief btw.
         </p>
         {/* Zelfde uitleg als het budgetblok op /tarieven (BUDGET in RethinkTarieven.tsx). */}
