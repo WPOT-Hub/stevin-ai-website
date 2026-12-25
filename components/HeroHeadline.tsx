@@ -44,7 +44,7 @@ const H1: Record<'nl' | 'en', Record<Variant, { eyebrow: string; line: string; a
     // helemaal weg: "deze tekst wil ik van de website". Een lege eyebrow wordt
     // niet gerenderd, dus ook het blauwe streepje ervoor verdwijnt.
     a: { eyebrow: '', line: 'Elke maand een marketingfactuur.', accent: 'Geen idee wat ze ervoor gedaan hebben.' },
-    c: { eyebrow: 'Groeien met grip', line: 'Marketing die elke maand beter wordt.', accent: 'En alles blijft van jou.' },
+    c: { eyebrow: 'Groeien met grip', line: 'Marketing die elke maand beter wordt.', accent: 'En je accounts blijven van jou.' },
     d: { eyebrow: 'Voor merken en marketingteams', line: 'Wat een systeem voor je kan uitrekenen,', accent: 'hangt af van wat het van jou weet.' },
     e: { eyebrow: '', line: 'Je betaalt elke maand.', accent: 'Maar je kunt niet nakijken wat er gebeurd is.' },
     // F: "Google en Meta" in plaats van "je marketing" (Koen, 9 okt). In 399
@@ -54,7 +54,7 @@ const H1: Record<'nl' | 'en', Record<Variant, { eyebrow: string; line: string; a
   },
   en: {
     a: { eyebrow: '', line: 'A marketing invoice every month.', accent: 'No idea what they did for it.' },
-    c: { eyebrow: 'Growth with grip', line: 'Marketing that gets better every month.', accent: 'And everything stays yours.' },
+    c: { eyebrow: 'Growth with grip', line: 'Marketing that gets better every month.', accent: 'And your accounts stay yours.' },
     d: { eyebrow: 'For brands and marketing teams', line: 'What a system can work out for you', accent: 'depends on what it knows about you.' },
     e: { eyebrow: '', line: 'You pay every month.', accent: 'But you cannot check what actually happened.' },
     f: { eyebrow: '', line: 'Every month, money goes to Google and Meta.', accent: 'What it brings in, you do not really know.' },

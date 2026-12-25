@@ -24,8 +24,8 @@ type Props = { params: Promise<{ locale: string }> }
 const COPY = {
   nl: {
     hero_sub_1: 'We schrijven op wat je marketing in een gewone week hoort op te leveren, en we zien het als dat niet meer gebeurt. ',
-    hero_sub_bold: 'Alles staat op jouw naam.',
-    hero_sub_2: ' Je kijkt zelf mee, en stop je, dan neem je alles mee.',
+    hero_sub_bold: 'Je accounts staan op jouw naam.',
+    hero_sub_2: ' Je kijkt zelf mee.',
     cta_primary: 'Start de diagnose',
     cta_micro: 'Binnen twee weken weet je wat er klopt en wat niet. Het rapport mag je houden.',
 
@@ -57,9 +57,9 @@ const COPY = {
     // registerblok). Het antwoord op het citaat over "nergens een centraal
     // geheugen" hierboven. Woorden uit de voorwaarden: dossier, vastleggen.
     geheugen_eyebrow: 'Alles blijft terug te vinden',
-    geheugen_h2: 'Wie er ook vertrekt, je begint niet opnieuw.',
+    geheugen_h2: 'Vertrekt er iemand uit je team, dan begin je niet opnieuw.',
     geheugen_quote: { q: 'Heb het gevoel dat we altijd weer opnieuw beginnen.', a: 'Concertzaal, over hun bureau' },
-    geheugen_body: 'Alles wat we vastleggen, staat in een dossier dat van jou is: wat er geprobeerd is, wat het kostte en wat het opleverde. Wie na ons komt, je eigen mensen of een ander bureau, leest zich in. Typ "zomer" en kijk wat er tevoorschijn komt.',
+    geheugen_body: 'Alles wat we vastleggen, staat in een dossier over jouw bedrijf: wat er geprobeerd is, wat het kostte en wat het opleverde. Komt er iemand nieuw bij, dan ligt het er nog. Typ "zomer" en kijk wat er tevoorschijn komt.',
 
     register_eyebrow: 'Kijk het zelf na',
     register_h2: 'Wie betaalt jouw advertenties?',
@@ -98,7 +98,7 @@ const COPY = {
 
     werk_eyebrow: 'Wie het werk doet',
     werk_h2: 'Wie het werk doet, kies je zelf.',
-    werk_body: 'Je eigen mensen, je huidige bureau of wij. Wij blijven degene die nakijkt of het klopt. Doen wij het, dan zie je ook wat wij doen. Wil je het zelf leren, dan draaien we mee tot het staat, meestal zes tot twaalf maanden. Stoppen kan altijd, met alles wat van jou is.',
+    werk_body: 'Je eigen mensen, je huidige bureau of wij. Wij blijven degene die nakijkt of het klopt. Doen wij het, dan zie je ook wat wij doen. Wil je het zelf leren, dan draaien we mee tot het staat, meestal zes tot twaalf maanden. Stop je, dan blijven je accounts en je data van jou.',
     werk_link: 'Bekijk de tarieven',
 
     slot_eyebrow: 'De volgende stap',
@@ -109,8 +109,8 @@ const COPY = {
   },
   en: {
     hero_sub_1: 'We write down what your marketing should bring in during a normal week, and we see it when that stops happening. ',
-    hero_sub_bold: 'Everything is in your name.',
-    hero_sub_2: ' You can always look along, and if you stop, you take everything with you.',
+    hero_sub_bold: 'Your accounts are in your name.',
+    hero_sub_2: ' You can always look along.',
     cta_primary: 'Start the diagnosis',
     cta_micro: 'Within two weeks you know what is right and what is not. You keep the report.',
 
@@ -133,9 +133,9 @@ const COPY = {
     herken_bron: 'From real conversations, names removed.',
 
     geheugen_eyebrow: 'Everything stays findable',
-    geheugen_h2: 'Whoever leaves, you do not start over.',
+    geheugen_h2: 'If someone leaves your team, you do not start over.',
     geheugen_quote: { q: 'I feel like we always start over again.', a: 'Concert hall, about their agency' },
-    geheugen_body: 'Everything we record goes into a file that is yours: what was tried, what it cost and what it brought in. Whoever comes after us, your own people or another agency, can read up on it. Type "summer" and see what comes up.',
+    geheugen_body: 'Everything we record goes into a file about your business: what was tried, what it cost and what it brought in. When someone new joins, it is still there. Type "summer" and see what comes up.',
 
     register_eyebrow: 'Check it yourself',
     register_h2: 'Who pays for your ads?',
@@ -167,7 +167,7 @@ const COPY = {
 
     werk_eyebrow: 'Who does the work',
     werk_h2: 'You choose who does the work.',
-    werk_body: 'Your own people, your current agency, or us. We stay the ones who check that it is right. If we do the work, you see what we do too. Want to do it yourself later? Then we run alongside until it is in place, usually six to twelve months. You can always stop, and take everything that is yours.',
+    werk_body: 'Your own people, your current agency, or us. We stay the ones who check that it is right. If we do the work, you see what we do too. Want to do it yourself later? Then we run alongside until it is in place, usually six to twelve months. If you stop, your accounts and your data stay yours.',
     werk_link: 'See pricing',
 
     slot_eyebrow: 'The next step',

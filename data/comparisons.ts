@@ -71,7 +71,7 @@ Wil je alle drie de grote advertentiekanalen in een pakket en past je budget bij
 
 Daarna zetten we het fundament goed en beheren we actief, met signalen die dag en nacht meekijken, ook op ons eigen werk. Elke wijziging krijgt een naam, een moment en een reden, in een logboek waar je altijd in kunt kijken. Onder alles ligt een marketinggeheugen dat onthoudt wat werkte per seizoen en kanaal, zodat een volgende campagne niet bij nul begint.
 
-En het belangrijkste verschil: accounts, data en kennis blijven van jou, met een exit die vanaf dag een is ingebouwd.`,
+En het belangrijkste verschil: de accounts staan op jouw naam en je data blijft van jou.`,
     costs: `Aizy hanteert vaste pakketten (stand juli 2026): 199 euro per maand om zelf te draaien, 850 euro voor Google en Meta onder 2.000 euro advertentiebudget, 1.400 euro tot 5.000 euro budget, 1.850 euro daarboven, en maatwerk boven de 10.000 euro. Beheer begint dus bij 850 euro per maand.
 
 Stevin.AI begint bij 399 euro per maand, en volledig beheer is maatwerk na de diagnose. Geen verborgen marges op je mediabudget en geen instaptarief dat stiekem verdubbelt.
@@ -81,7 +81,7 @@ Het praktische verschil zit in de onderkant: zit je onder de 2.000 euro adverten
 
 Aizy verkoopt prestatie en gemak: zet het aan, het systeem optimaliseert, jij houdt tijd over. Voor een bedrijf met budget en haast is dat een aantrekkelijk aanbod.
 
-Wij verkopen zekerheid: dat de basis klopt, dat je kunt zien wat er gebeurt en waarom, en dat je zonder verlies weg kunt lopen. Dat is trager te verkopen, want een diagnose duurt langer dan een aanmelding.
+Wij verkopen zekerheid: dat de basis klopt, dat je kunt zien wat er gebeurt en waarom, en dat je accounts en je data van jou zijn. Dat is trager te verkopen, want een diagnose duurt langer dan een aanmelding.
 
 Een ding is opvallend en het is te controleren: op de publieke pagina's van Aizy staat niets over eigenaarschap van je advertentie-accounts, niets over eigenaarschap van je data, en geen opzegtermijn (gecontroleerd juli 2026). Dat hoeft niets te betekenen, maar het zijn wel de vragen die wij bewust vooraan zetten. Stel ze aan elke partij waarmee je praat, ook aan ons.`,
     faqs: [
@@ -95,11 +95,11 @@ Een ding is opvallend en het is te controleren: op de publieke pagina's van Aizy
       },
       {
         question: 'Blijven mijn accounts van mij?',
-        answer: 'Bij Stevin.AI ja, dat is vastgelegd: accounts op naam van je eigen bedrijf, exporteerbare data en een overdraagbaar dossier. Vraag dit bij elke partij expliciet na en laat het op papier zetten, wat je ook kiest.',
+        answer: 'Bij Stevin.AI ja, dat is vastgelegd: de accounts staan op naam van je eigen bedrijf en je data blijft van jou. Vraag dit bij elke partij expliciet na en laat het op papier zetten, wat je ook kiest.',
       },
       {
         question: 'Kan ik overstappen als het niet bevalt?',
-        answer: 'Dat hangt af van hoe het geregeld is. Controleer drie dingen: op wiens naam staan de advertentie-accounts, kun je je data exporteren, en wat is de opzegtermijn. Bij Stevin.AI is de exit vanaf dag een ingebouwd.',
+        answer: 'Dat hangt af van hoe het geregeld is. Controleer drie dingen: op wiens naam staan de advertentie-accounts, kun je je data exporteren, en wat is de opzegtermijn. Bij Stevin.AI kan het: de accounts staan vanaf dag een op jouw naam.',
       },
     ],
     publishedAt: '2026-07-25',

@@ -114,30 +114,30 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     ...previewRobots,
     metadataBase: new URL('https://stevin.ai'),
     title: {
-      default: 'Stevin.AI · We set your marketing right. Everything stays yours.',
+      default: 'Stevin.AI · We set your marketing right. Your accounts stay yours.',
       template: '%s | Stevin.AI',
     },
-    description: 'Stevin sets your marketing up right and watches it day and night. First a diagnosis on your own data, then a proposal. Your accounts, data and knowledge stay yours.',
+    description: 'Stevin sets your marketing up right and watches it day and night. First a diagnosis on your own data, then a proposal. Your accounts and data stay yours.',
     openGraph: {
       type: 'website',
       locale: 'en_GB',
       siteName: 'Stevin.AI',
-      title: 'Stevin.AI · We set your marketing right. Everything stays yours.',
-      description: 'Stevin sets your marketing up right and watches it day and night. Everything stays yours.',
+      title: 'Stevin.AI · We set your marketing right. Your accounts stay yours.',
+      description: 'Stevin sets your marketing up right and watches it day and night. Your accounts stay yours.',
       url: 'https://stevin.ai/en',
       images: [
         {
           url: '/en/opengraph-image',
           width: 1200,
           height: 630,
-          alt: 'Stevin.AI · We set your marketing right. Everything stays yours.',
+          alt: 'Stevin.AI · We set your marketing right. Your accounts stay yours.',
         },
       ],
     },
     twitter: {
       card: 'summary_large_image',
-      title: 'Stevin.AI · We set your marketing right. Everything stays yours.',
-      description: 'Stevin sets your marketing up right and watches it day and night. Everything stays yours.',
+      title: 'Stevin.AI · We set your marketing right. Your accounts stay yours.',
+      description: 'Stevin sets your marketing up right and watches it day and night. Your accounts stay yours.',
       images: ['/en/opengraph-image'],
     },
   }

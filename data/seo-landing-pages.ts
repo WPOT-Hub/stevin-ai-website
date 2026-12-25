@@ -413,7 +413,7 @@ export const seoLandingPages: SeoLandingPageContent[] = [
       h2: "Twee dingen die wij niet doen.",
       items: [
         { t: "Wij bouwen geen webshop", d: "Een site die aanvragen binnenhaalt en netjes doorzet, ja. Voorraad en betalingen zijn een ander vak. Dat koppelen we als de vraag er is, dat bouwen we niet." },
-        { t: "Wij houden je domein niet", d: "Domein, hosting en de site zelf staan op naam van jouw bedrijf, niet op de onze. Stop je met ons, dan houd je alles." },
+        { t: "Wij houden je domein niet", d: "Domein, hosting en de site zelf staan op naam van jouw bedrijf, niet op de onze. Stop je met ons, dan blijven ze van jou." },
       ],
     },
     faq: [
