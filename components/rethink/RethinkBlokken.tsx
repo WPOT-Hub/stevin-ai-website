@@ -260,7 +260,8 @@ export function Garantie() {
         </h2>
         <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
           Je campagne draait een maand. Het voelt niet goed? Kan gebeuren. Ben je na de eerste maand niet tevreden, dan betaal je die
-          maand niet en stopt de opdracht. Ga je door, dan liggen de eerste drie maanden vast. Daarna zeg je per maand op.
+          maand niet en stopt de opdracht. Ga je door en doen wij het voor je, dan liggen de eerste drie maanden vast. Daarna zeg je
+          per maand op, met een maand opzegtermijn.
         </p>
         <p className="m-0 mt-4 max-w-[680px] text-[14px] leading-[1.55] text-[#5A6A85]">
           Geldt voor het maandbedrag van de eerste maand. Niet voor de opstartkosten en niet voor je advertentiebudget, want dat gaat
