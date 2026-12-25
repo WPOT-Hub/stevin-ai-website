@@ -21,12 +21,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     locale,
     // W-860 (19 nov 2026): korter en met de prijs erin. De vorige titel was met het achtervoegsel 73 tekens en
     // werd afgekapt; 546 vertoningen op plaats 7,1 leverden nul klikken op (Search Console, 20 okt tot 16 nov).
-    title: 'Social media uitbesteden vanaf €1.399 per maand',
-    // W-535: was 'vanaf 399'. Uitbesteden is vanaf 1.399 (wij worden jouw bureau); 399 is zelf doen.
+    title: 'Social media uitbesteden vanaf €1.499 per maand',
+    // W-535: was 'vanaf 399'. Uitbesteden is vanaf 1.499 (marketing en sales); 399 is zelf doen.
     // W-909: euroteken en excl. btw erbij. "Vaste prijs" is eruit om binnen 155 tekens te blijven
     // (met die woorden erbij 167, en dan kapt metaOmschrijving de laatste zin af); nu 154.
     description:
-      'Facebook, Instagram, LinkedIn en TikTok uitbesteden vanaf €1.399 per maand, excl. btw. Geen opslag op je budget, accounts op jouw naam. Gemeten tot omzet.',
+      'Facebook, Instagram, LinkedIn en TikTok uitbesteden vanaf €1.499 per maand, excl. btw. Geen opslag op je budget, accounts op jouw naam. Gemeten tot omzet.',
   })
 }
 

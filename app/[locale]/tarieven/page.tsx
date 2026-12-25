@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     // W-535 (zoekwoorden 12 okt): "marketing uitbesteden" 480 per maand; de H1 zegt al marketing.
     title: 'Marketing uitbesteden: wat het kost',
     description:
-      'Vanaf €1.399 per maand als wij jouw bureau zijn, vanaf €399 als je het zelf doet, excl. btw. De prijs hangt af van het werk, niet van je advertentiebudget.',
+      'Marketing en sales vanaf €1.499 per maand, met opvolging en automatisering vanaf €2.499, excl. btw. De prijs hangt af van het werk, niet van je budget.',
   })
 }
 

@@ -13,8 +13,10 @@ import { Garantie, PaginaKop } from './RethinkBlokken'
 // heeft, dan een knop. Elk antwoord staat op zichzelf, zodat het ook los
 // gelezen klopt (AI-zoekmachines knippen op betekenis).
 //
-// Bedragen gelijk aan de homepage (PRIJZEN in RethinkHome.tsx) en aan de oude
-// pagina: 1.399 en 399 bij jaarbetaling, 1.499 en 499 per maand.
+// Bedragen gelijk aan de homepage (PRIJZEN in RethinkHome.tsx). Koen, 25 dec 2026
+// (W-1059): vanaf 1.499 voor marketing en sales, vanaf 2.499 met opvolging,
+// telefoon en automatisering, opstart 3.499. Geen lagere prijs meer bij
+// jaarbetaling, behalve bij zelf doen (399 en 499).
 
 const h2Stijl = { fontSize: 'clamp(30px, 3.4vw, 48px)', letterSpacing: '-0.03em', lineHeight: '1.08' } as const
 
@@ -22,14 +24,28 @@ const PAKKETTEN = [
   {
     id: 'bureau',
     label: 'Hier begint bijna iedereen',
-    wat: 'Wij worden jouw bureau',
-    prijs: 'vanaf €1.399',
-    sub: 'Excl. btw, bij jaarbetaling. €1.499 als je per maand betaalt. De opstart is maatwerk, de prijs hoor je vooraf.',
+    wat: 'Marketing en sales',
+    prijs: 'vanaf €1.499',
+    sub: 'Excl. btw. De opstart kost eenmalig €3.499.',
     punten: [
-      'We beginnen waar het jou het meeste oplevert. Meestal is dat marketing en sales.',
-      'Daarna sturen we bij op aanvragen en omzet, niet op klikken.',
-      'Elk besluit leggen we vast, met de reden erbij.',
-      'Stap voor stap bouwen we agents die het werk overnemen.',
+      'We doen je campagnes en verbeteren je website.',
+      'We meten welke aanvraag een opdracht werd, via je CRM.',
+      'We sturen bij op aanvragen en omzet, niet op klikken.',
+      'Het Stevin-brein legt vanaf dag 1 elk besluit vast, met de reden erbij.',
+    ],
+  },
+  {
+    id: 'traject',
+    label: 'Het hele traject',
+    wat: 'Van eerste contact tot opvolging',
+    prijs: 'vanaf €2.499',
+    sub: 'Excl. btw. De opstart kost eenmalig €3.499.',
+    punten: [
+      'Alles van marketing en sales.',
+      'Elke aanvraag krijgt snel antwoord, ook \'s avonds.',
+      'Offertes die blijven liggen, volgen we op.',
+      'We bouwen agents die het terugkerende werk van je team overnemen.',
+      'Een groot bouwproject krijgt een eigen prijs, die je vooraf hoort.',
     ],
   },
   {
@@ -61,7 +77,7 @@ const BUDGET = {
 }
 
 // De marktprijzen van andere bureaus (225 tot 2.000 per maand, uit PR #113)
-// staan er bewust niet meer: naast "vanaf 1.399" verkoop je jezelf tegen 225,
+// staan er bewust niet meer: naast "vanaf 1.499" verkoop je jezelf tegen 225,
 // en het zijn prijzen van anderen die we niet kunnen nagaan (Koen, 12 okt
 // 00:20). Het percentagemodel staat al in het budgetblok.
 const MARKT = {
@@ -80,12 +96,16 @@ const MARKT = {
 
 const VRAGEN = [
   {
+    v: 'Waar begin ik?',
+    a: 'Krijg je te weinig aanvragen, dan begin je bij marketing en sales. Komen er genoeg aanvragen binnen, maar blijven ze liggen, dan begin je bij het hele traject.',
+  },
+  {
     v: 'Zit mijn advertentiebudget in de prijs?',
     a: 'Nee. Je advertentiebudget betaal je rechtstreeks aan Google, Meta of een ander platform. Wij rekenen er geen marge op.',
   },
   {
     v: 'Wat kost Google Ads uitbesteden bij Stevin.AI?',
-    a: 'Vanaf €1.399 per maand, excl. btw, bij jaarbetaling. Google Ads valt daaronder, samen met je andere kanalen, zoals Meta en je website.',
+    a: 'Vanaf €1.499 per maand, excl. btw. Google Ads valt daaronder, samen met je andere kanalen, zoals Meta en je website.',
   },
   {
     v: 'Kan ik later overstappen naar zelf doen?',
@@ -109,8 +129,8 @@ export default function RethinkTarieven() {
         knop="tarieven_kop"
         lede={
           <p className="m-0">
-            Bij Stevin.AI betaal je vanaf €1.399 per maand als wij jouw bureau zijn, en vanaf €399 als je het zelf doet of jouw agents het werk
-            laat doen. Alle bedragen zijn exclusief btw. Wat je precies betaalt hangt af van het werk, niet van je advertentiebudget. Dat budget betaal je rechtstreeks aan Google
+            Bij Stevin.AI betaal je vanaf €1.499 per maand voor marketing en sales. Nemen we ook je opvolging, telefoon en automatisering op ons,
+            dan is het vanaf €2.499. Doe je het zelf, dan kan het vanaf €399. Alle bedragen zijn exclusief btw. Wat je precies betaalt hangt af van het werk, niet van je advertentiebudget. Dat budget betaal je rechtstreeks aan Google
             en Meta, en daar verdienen wij niets aan.
           </p>
         }
@@ -120,7 +140,7 @@ export default function RethinkTarieven() {
           iedereen (Koen, 11 okt: "in de regel zal iedereen onder managed
           starten, daar selecteren we op"). */}
       <section className="px-6 pb-20 pt-20 sm:pt-24" aria-label="Pakketten">
-        <div className="mx-auto grid max-w-[1152px] gap-5 md:grid-cols-[1.15fr_1fr]">
+        <div className="mx-auto grid max-w-[1152px] gap-5 lg:grid-cols-3">
           {PAKKETTEN.map((p, i) => {
             const donker = i === 0
             return (
@@ -140,10 +160,10 @@ export default function RethinkTarieven() {
                   {p.wat}
                 </h2>
                 <p className="m-0 mt-5 font-display">
-                  <span className="font-extrabold" style={{ fontSize: 'clamp(30px, 3vw, 40px)', letterSpacing: '-0.03em' }}>
+                  <span className="font-extrabold" style={{ fontSize: 'clamp(30px, 2.8vw, 36px)', letterSpacing: '-0.03em' }}>
                     {p.prijs}
                   </span>{' '}
-                  <span className={`text-[15px] font-medium ${donker ? 'text-white/60' : 'text-muted'}`}>per maand</span>
+                  <span className={`whitespace-nowrap text-[15px] font-medium ${donker ? 'text-white/60' : 'text-muted'}`}>per maand</span>
                 </p>
                 <p className={`m-0 mt-2 text-[14px] leading-snug ${donker ? 'text-white/60' : 'text-muted'}`}>{p.sub}</p>
                 <ul className={`m-0 mt-7 list-none space-y-3 border-t p-0 pt-6 ${donker ? 'border-white/12' : 'border-border'}`}>

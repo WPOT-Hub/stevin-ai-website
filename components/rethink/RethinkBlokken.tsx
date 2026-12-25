@@ -260,7 +260,8 @@ export function Garantie() {
         </h2>
         <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
           Je campagne draait een maand. Het voelt niet goed? Kan gebeuren. Ben je na de eerste maand niet tevreden, dan betaal je die
-          maand niet.
+          maand niet en stopt de opdracht. Ga je door en doen wij het voor je, dan liggen de eerste drie maanden vast. Daarna zeg je
+          per maand op, met een maand opzegtermijn.
         </p>
         <p className="m-0 mt-4 max-w-[680px] text-[14px] leading-[1.55] text-[#5A6A85]">
           Geldt voor het maandbedrag van de eerste maand. Niet voor de opstartkosten en niet voor je advertentiebudget, want dat gaat
@@ -285,8 +286,8 @@ export function Kosten({ kop, kanaal }: { kop: string; kanaal: string }) {
       {/* W-931: flex met gap, want m-0 op de alinea's zet de marge van space-y uit (zelfde oplossing als W-916). */}
       <div className="mt-8 flex max-w-[680px] flex-col gap-5 text-[18px] leading-[1.6]">
         <p className="m-0 text-white/75">
-          Wij worden jouw bureau vanaf €1.399 per maand bij jaarbetaling, €1.499 als je per maand betaalt. {kanaal} valt daaronder,
-          samen met je andere kanalen. Staat alles goed en wil je het zelf doen, of jouw agents het werk laten doen, dan is het vanaf €399
+          Marketing en sales doen we vanaf €1.499 per maand. {kanaal} valt daaronder, samen met je andere kanalen. De opstart kost
+          eenmalig €3.499. Staat alles goed en wil je het zelf doen, of jouw agents het werk laten doen, dan is het vanaf €399
           per maand. Alle bedragen zijn exclusief btw.
         </p>
         {/* Zelfde uitleg als het budgetblok op /tarieven (BUDGET in RethinkTarieven.tsx). */}

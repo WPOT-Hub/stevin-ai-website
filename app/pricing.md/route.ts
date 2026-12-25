@@ -22,6 +22,8 @@
  * /tarieven sinds W-905. De verwijzing naar /en/tarieven is weg: de Engelse
  * site geeft sinds W-535 een 410.
  *
+ * 25 dec 2026 (W-1059): nieuwe prijzen van Koen, 1.499 en 2.499 met opstart 3.499.
+ *
  * Endpoint: https://stevin.ai/pricing.md (text/markdown)
  */
 
@@ -32,16 +34,26 @@ const body = `# Tarieven, Stevin.AI
 
 Stevin.AI is een agentic agency voor het mkb. We halen klanten binnen en bouwen agents die het werk eromheen doen, van het eerste contact tot de opvolging. Jij ziet welke aanvraag een opdracht werd, en we verdienen niets aan je advertentiebudget.
 
-Bij Stevin.AI betaal je vanaf €1.399 per maand als wij jouw bureau zijn, en vanaf €399 als je het zelf doet of jouw agents het werk laat doen. Alle bedragen zijn exclusief btw. Wat je precies betaalt hangt af van het werk, niet van je advertentiebudget. Dat budget betaal je rechtstreeks aan Google en Meta, en daar verdienen wij niets aan.
+Bij Stevin.AI betaal je vanaf €1.499 per maand voor marketing en sales. Nemen we ook je opvolging, telefoon en automatisering op ons, dan is het vanaf €2.499. Doe je het zelf, dan kan het vanaf €399. Alle bedragen zijn exclusief btw. Wat je precies betaalt hangt af van het werk, niet van je advertentiebudget. Dat budget betaal je rechtstreeks aan Google en Meta, en daar verdienen wij niets aan.
 
-## Wij worden jouw bureau
+## Marketing en sales
 
-Vanaf €1.399 per maand, excl. btw, bij jaarbetaling. €1.499 als je per maand betaalt. De opstart is maatwerk, de prijs hoor je vooraf.
+Vanaf €1.499 per maand, excl. btw. De opstart kost eenmalig €3.499.
 
-- We beginnen waar het jou het meeste oplevert. Meestal is dat marketing en sales.
-- Daarna sturen we bij op aanvragen en omzet, niet op klikken.
-- Elk besluit leggen we vast, met de reden erbij.
-- Stap voor stap bouwen we agents die het werk overnemen.
+- We doen je campagnes en verbeteren je website.
+- We meten welke aanvraag een opdracht werd, via je CRM.
+- We sturen bij op aanvragen en omzet, niet op klikken.
+- Het Stevin-brein legt vanaf dag 1 elk besluit vast, met de reden erbij.
+
+## Van eerste contact tot opvolging
+
+Vanaf €2.499 per maand, excl. btw. De opstart kost eenmalig €3.499.
+
+- Alles van marketing en sales.
+- Elke aanvraag krijgt snel antwoord, ook 's avonds.
+- Offertes die blijven liggen, volgen we op.
+- We bouwen agents die het terugkerende werk van je team overnemen.
+- Een groot bouwproject krijgt een eigen prijs, die je vooraf hoort.
 
 ## Je doet het zelf, of we zetten jouw agents aan het werk
 
@@ -51,6 +63,10 @@ Vanaf €399 per maand, excl. btw, bij jaarbetaling. €499 als je per maand bet
 - Jij, je eigen team of jouw agents voeren het uit.
 - Een klus toch door ons? Dan hoor je de prijs vooraf.
 - Terug naar het bureau kan altijd.
+
+## Looptijd en garantie
+
+Doen wij het voor je, dan liggen de eerste drie maanden vast. Daarna zeg je per maand op, met een maand opzegtermijn. Ben je na de eerste maand niet tevreden, dan betaal je die maand niet en stopt de opdracht. De opstart krijg je niet terug.
 
 ## Je prijs groeit niet mee met je advertentiebudget
 

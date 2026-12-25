@@ -56,7 +56,7 @@ const KLEIN = [
   },
   {
     t: 'Waar je aan vastzit',
-    d: 'Betaal je per maand, dan zeg je per maand op. Je accounts staan op jouw naam. Ben je na de eerste maand niet tevreden, dan betaal je die maand niet.',
+    d: 'De eerste drie maanden liggen vast, daarna zeg je per maand op, met een maand opzegtermijn. Ben je na de eerste maand niet tevreden, dan betaal je die maand niet en stopt de opdracht. Je accounts staan op jouw naam.',
   },
 ]
 
@@ -144,15 +144,15 @@ const VRAGEN = [
   },
   {
     v: 'Van wie zijn de accounts en de data, en zit ik ergens aan vast?',
-    a: 'Van jou. Advertentieaccounts, Analytics en de koppelingen staan op naam van jouw bedrijf en jij houdt beheerdersrechten. Betaal je per maand, dan stop je wanneer je wilt. Je accounts en je data blijven van jou.',
+    a: 'Van jou. Advertentieaccounts, Analytics en de koppelingen staan op naam van jouw bedrijf en jij houdt beheerdersrechten. De eerste drie maanden liggen vast, daarna zeg je per maand op, met een maand opzegtermijn. Je accounts en je data blijven van jou.',
   },
   {
     v: 'Is een groot bureau met veel reviews niet veiliger?',
-    a: 'Reviews zeggen hoe tevreden klanten zijn. Ze zeggen niet wie er aan jouw account werkt. Vraag dat bij elk bureau, en vraag ook wat je terugziet en hoe snel je kunt stoppen. Bij ons werk je met de mensen die het bouwen en zie je elke handeling in je logboek. Betaal je per maand, dan zeg je per maand op.',
+    a: 'Reviews zeggen hoe tevreden klanten zijn. Ze zeggen niet wie er aan jouw account werkt. Vraag dat bij elk bureau, en vraag ook wat je terugziet en hoe snel je kunt stoppen. Bij ons werk je met de mensen die het bouwen en zie je elke handeling in je logboek. De eerste drie maanden liggen vast, daarna zeg je per maand op, met een maand opzegtermijn.',
   },
   {
     v: 'Wat kost het?',
-    a: 'Dat hangt af van het werk, niet van je advertentiebudget. Je betaalt vanaf €1.399 per maand als je voor een jaar kiest, en vanaf €1.499 als je per maand betaalt. Beide bedragen zijn exclusief btw. Wij raden het jaar aan. Alle prijzen staan op de pagina Tarieven. Los werk rekenen we per uur en spreken we vooraf af.',
+    a: 'Dat hangt af van het werk, niet van je advertentiebudget. Marketing en sales kan vanaf €1.499 per maand. Nemen we ook je opvolging, telefoon en automatisering op ons, dan is het vanaf €2.499. Beide bedragen zijn exclusief btw. Alle prijzen staan op de pagina Tarieven. Los werk rekenen we per uur en spreken we vooraf af.',
   },
 ]
 
