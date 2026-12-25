@@ -10,7 +10,7 @@ import type { Case } from '@/components/rethink/RethinkCase'
 // casepagina en de advertentieversie (/lp/case/...) dezelfde tekst tonen.
 export const CASE: Case = {
   eyebrow: 'Klantcase: Ecomy Energie',
-  kop: 'Elke aanvraag direct op zijn telefoon.',
+  kop: 'Elke aanvraag direct op Marcels telefoon.',
   accent: 'Met een nieuw logo en een nieuwe site.',
   knop: 'case_ecomy_kop',
   lede: 'Marcel installeert al ruim dertig jaar zonnepanelen, thuisbatterijen en laadpalen in Wijchen. Zijn website was vijf pagina’s uit een ander tijdperk en aanvragen verdwenen in een volle mailbox. Wij hebben het hele merk opnieuw neergezet, in een paar weken.',

@@ -34,7 +34,7 @@ const ALLE_KAARTEN: Kaart[] = [
     slug: 'ecomy-energie',
     openbaar: true,
     klant: 'Ecomy Energie',
-    kop: 'Elke aanvraag direct op zijn telefoon.',
+    kop: 'Elke aanvraag direct op Marcels telefoon.',
     tekst: 'Bij Marcel verdwenen aanvragen in een volle mailbox. Hij kreeg een nieuw logo, een nieuwe site en een check die de panelen op je eigen dak legt. Een aanvraag komt nu meteen bij hem binnen, met naam en nummer.',
     beeld: (
       <div className={`${FOTO} bg-[#F3F6FA]`}>
@@ -102,7 +102,7 @@ const ALLE_KAARTEN: Kaart[] = [
       </div>
     ),
     cijfers: [
-      { getal: '2 van 3', label: 'klikken op refurbished ging eerst naar een apparaat dat als nieuw stond' },
+      { getal: '2 van 3', label: 'klikken op refurbished gingen eerst naar een apparaat dat als nieuw stond' },
       { getal: '11', label: 'incidenten rond de nieuwe site gevonden' },
       { getal: '667', label: 'handelingen vastgelegd in acht weken' },
     ],
