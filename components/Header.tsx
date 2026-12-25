@@ -5,12 +5,46 @@
 // scripts/check-header-lock.ts draait in prebuild en laat de build falen als
 // dat gedrag verandert.
 
-import { useState, useEffect } from 'react'
+import { useState, useEffect, type ComponentProps } from 'react'
 import { useLocale, useTranslations } from 'next-intl'
 import { Link, usePathname } from '@/i18n/navigation'
 import Logo from './Logo'
-import BlokKnop from './BlokKnop'
 import LanguageSwitcher from './LanguageSwitcher'
+
+// De knop in de kop: tekst, pijl en een blauwe streep eronder, zonder vlak
+// (W-1063, Koen koos deze op 25 dec 2026 uit drie richtingen). Streep en pijl
+// met open punt komen uit de huisstijlgids. De tekst volgt de kleurwissel van
+// de balk. Het tikvlak is 44px hoog, de streep zit dichter op de tekst.
+// Onder 360 breed valt de pijl weg, anders raakt de knop het logo (W-931).
+function KopKnop({
+  dark,
+  className = '',
+  children,
+  ...rest
+}: ComponentProps<typeof Link> & { dark: boolean }) {
+  return (
+    <Link
+      {...rest}
+      className={`group inline-flex h-11 flex-none items-center whitespace-nowrap font-display text-[14px] font-bold leading-none transition-colors duration-500 ${
+        dark ? 'text-white' : 'text-primary'
+      } ${className}`}
+    >
+      <span className="inline-flex h-[30px] items-center gap-2.5 border-b-2 border-accent">
+        {children}
+        <svg
+          className="h-3 w-4 text-accent transition-transform duration-200 group-hover:translate-x-0.5 motion-reduce:transition-none max-[359px]:hidden"
+          viewBox="0 0 16 12"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+          aria-hidden="true"
+        >
+          <path d="M0 6h14M9 1l5 5-5 5" />
+        </svg>
+      </span>
+    </Link>
+  )
+}
 
 export default function Header() {
   const t = useTranslations('nav')
@@ -200,17 +234,15 @@ export default function Header() {
                 schakelaar weg op de Nederlandse site. */}
             {!isNieuweHome && <LanguageSwitcher dark={showDark} />}
 
-            {/* Een blauw, dat van het logo (#3D8EFF), met witte tekst (Koen,
-                12 okt: overal wit, ook al haalt wit op dit blauw 3,2:1). */}
-            <BlokKnop
+            <KopKnop
               href={ctaHref}
-              maat="klein"
+              dark={showDark}
               data-cta={isNieuweHome ? 'header_kennismaking' : undefined}
               data-open-kennismaking={isNieuweHome ? '' : undefined}
-              className={`flex-none ${isNieuweHome ? '' : 'max-2xl:hidden'}`}
+              className={isNieuweHome ? '' : 'max-2xl:hidden'}
             >
               {ctaLabel}
-            </BlokKnop>
+            </KopKnop>
           </nav>
 
           <div className="flex items-center gap-1 lg:hidden">
@@ -219,14 +251,15 @@ export default function Header() {
                 vastgezette scrollstukken (nakijkronde 11 okt, hoog). Zelfde
                 venster als de knop op desktop. */}
             {isNieuweHome && (
-              <BlokKnop
+              <KopKnop
                 href="/kennismaking"
-                maat="klein"
+                dark={showDark}
                 data-cta="header_kennismaking_mobiel"
                 data-open-kennismaking=""
+                className="mr-1"
               >
                 Kennismaken
-              </BlokKnop>
+              </KopKnop>
             )}
             {/* Mobile menu button */}
             <button
@@ -282,15 +315,15 @@ export default function Header() {
             )}
 
             <div className="pt-4">
-              <BlokKnop
+              <Link
                 href={ctaHref}
                 data-cta={isNieuweHome ? 'menu_kennismaking' : undefined}
                 data-open-kennismaking={isNieuweHome ? '' : undefined}
-                className="w-full"
+                className={`block w-full text-center px-5 py-3.5 text-sm font-semibold rounded-xl transition-colors ${isNieuweHome ? 'bg-accent text-white hover:brightness-110' : 'bg-accent text-white hover:bg-accent-dark'}`}
                 onClick={() => setMobileOpen(false)}
               >
                 {ctaLabel}
-              </BlokKnop>
+              </Link>
             </div>
           </div>
         </div>

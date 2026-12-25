@@ -1,5 +1,4 @@
 import { Link } from '@/i18n/navigation'
-import BlokKnop from '@/components/BlokKnop'
 import NodeWatermerk from './NodeWatermerk'
 import { Garantie, PaginaKop } from './RethinkBlokken'
 
@@ -195,13 +194,14 @@ export default function RethinkTarieven() {
           })}
         </div>
         <div className="mx-auto mt-8 flex max-w-[1152px] justify-center">
-          <BlokKnop
+          <Link
             href="/kennismaking"
             data-cta="tarieven_pakketten"
             data-open-kennismaking=""
+            className="inline-flex items-center rounded-lg bg-accent px-7 py-3.5 font-display text-[15px] font-bold text-white transition-[filter] hover:brightness-110"
           >
             Plan een kennismaking
-          </BlokKnop>
+          </Link>
         </div>
       </section>
 
@@ -274,13 +274,14 @@ export default function RethinkTarieven() {
             Dat hoor je in een half uur. Past het niet, dan zeggen we dat ook.
           </p>
           <div className="mt-9 flex justify-center">
-            <BlokKnop
+            <Link
               href="/kennismaking"
               data-cta="kennismaking"
               data-open-kennismaking=""
+              className="inline-flex items-center rounded-lg bg-accent px-7 py-3.5 font-display text-[15px] font-bold text-white transition-[filter] hover:brightness-110"
             >
               Plan een kennismaking
-            </BlokKnop>
+            </Link>
           </div>
         </div>
       </section>
