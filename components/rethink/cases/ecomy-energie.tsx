@@ -2,16 +2,16 @@ import Image from 'next/image'
 import { BeeldKader, Insluiting, TelefoonMelding, Tijdlijn } from '@/components/rethink/CaseVisuals'
 import type { Case } from '@/components/rethink/RethinkCase'
 
-// W-860. NIET LIVE ZETTEN ZONDER AKKOORD VAN MARCEL (ECOMY). Staat op noindex
-// en niet in de sitemap, zonder citaat tot Marcel akkoord geeft. Bron:
+// W-860. Live met akkoord van Marcel (gemeld door Koen, 10 dec 2026). Zonder
+// citaat tot Marcel de exacte zin goedkeurt. Bron:
 // Stevin-company/legal/klanten/mbe-ecomy (LOGBOEK.md, 29 okt tot 22 nov 2026).
 // Geen bedragen en geen resultaten: hoeveel aanvragen de check opleverde is niet nagekeken.
 // W-912: de inhoud staat hier en niet meer in de pagina zelf, zodat de gewone
 // casepagina en de advertentieversie (/lp/case/...) dezelfde tekst tonen.
 export const CASE: Case = {
   eyebrow: 'Klantcase: Ecomy Energie',
-  kop: 'Nieuw logo, nieuwe site,',
-  accent: 'en een check die je dak tekent.',
+  kop: 'Elke aanvraag direct op zijn telefoon.',
+  accent: 'Met een nieuw logo en een nieuwe site.',
   knop: 'case_ecomy_kop',
   lede: 'Marcel installeert al ruim dertig jaar zonnepanelen, thuisbatterijen en laadpalen in Wijchen. Zijn website was vijf pagina’s uit een ander tijdperk en aanvragen verdwenen in een volle mailbox. Wij hebben het hele merk opnieuw neergezet, in een paar weken.',
   beeld: (

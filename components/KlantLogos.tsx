@@ -37,10 +37,9 @@
 // de school, transparant, groen); hier grijs zoals de rest. Tien logo's:
 // telefoon 2, 3, 3, tablet 5 en 5, desktop een regel zolang die past.
 // W-1062, 25 dec 2026: Aqua Hersteldienst erbij, op Koens verzoek.
-// - aqua-hersteldienst.webp: het logo dat wij maakten (projectmap
-//   klanten/aqua-nes/logo/aqua-hersteldienst-logo.png), lege rand eraf en
-//   verkleind naar 160 hoog, niet vervormd. Elf logo's: telefoon 2, 3, 2, 2,
-//   2, tablet 5 en 6.
+// - aqua-hersteldienst.webp: het logo dat wij maakten, lege rand eraf en verkleind
+//   naar 160 hoog, niet vervormd. Elf logo's: telefoon 2, 3, 2, 2, 2, vanaf
+//   768 breed 5 en 6.
 
 type Klant = { src: string; naam: string; h: number; o: number }
 
@@ -110,7 +109,7 @@ export default function KlantLogos({ locale }: { locale: string }) {
                 mixBlendMode: 'multiply',
               }}
             />,
-            (i === 1 || i === 6 || i === 8) && <span key={`breuk-${i}`} aria-hidden="true" className="h-0 basis-full sm:hidden" />,
+            (i === 1 || i === 6 || i === 8) && <span key={`breuk-${i}`} aria-hidden="true" className="h-0 basis-full md:hidden" />,
             i === 4 && <span key="breuk-4" aria-hidden="true" className="h-0 basis-full" />,
           ])}
         </div>

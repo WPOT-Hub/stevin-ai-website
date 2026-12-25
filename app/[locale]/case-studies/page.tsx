@@ -50,7 +50,7 @@ export default async function CaseStudiesPage({ params }: Props) {
     {
       slug: 'ecomy-energie',
       industry: 'Energie',
-      title: 'Elke aanvraag direct op zijn telefoon.',
+      title: 'Elke aanvraag direct op Marcels telefoon.',
       subtitle: 'Een installateur in Wijchen kreeg een nieuw logo, een nieuwe site en een check die je dak tekent.',
       metric: '3 weken',
       metricLabel: 'van oude site naar nieuwe',
@@ -61,7 +61,7 @@ export default async function CaseStudiesPage({ params }: Props) {
       title: 'Advertentiegeld ging naar de verkeerde klikken.',
       subtitle: 'Refurbished apparaten stonden in Google als nieuw. Dat hebben we gevonden en rechtgezet.',
       metric: '1 van 128',
-      metricLabel: 'klikken stond na het herstel nog verkeerd',
+      metricLabel: 'klikken op refurbished ging na het herstel nog naar een apparaat dat als nieuw stond',
     },
   ]
 
@@ -104,7 +104,7 @@ export default async function CaseStudiesPage({ params }: Props) {
                   </h2>
                   <p className="text-[15px] text-muted leading-[1.6]">{cs.subtitle}</p>
                 </div>
-                <div className="flex-shrink-0">
+                <div className="flex-shrink-0 sm:w-[260px]">
                   <p className="text-4xl font-display font-extrabold text-[#3D8EFF]">{cs.metric}</p>
                   <p className="text-sm text-muted">{cs.metricLabel}</p>
                 </div>

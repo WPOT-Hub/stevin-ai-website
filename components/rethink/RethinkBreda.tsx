@@ -372,7 +372,7 @@ export default function RethinkBreda({ advertentie = false }: { advertentie?: bo
         <LeesVerder
           items={[
             { label: 'Klantcase: Hans Schepers Stoffering', href: '/case-studies/hans-schepers', d: 'Bijna drie keer zoveel aanvragen, voor het werk dat hij het liefst doet.' },
-            { label: 'Klantcase: Sterker Witgoed', href: '/case-studies/sterker-witgoed', d: '667 handelingen in acht weken, elk met bewijs vastgelegd.' },
+            { label: 'Klantcase: Sterker Witgoed', href: '/case-studies/sterker-witgoed', d: 'Advertentiegeld ging naar de verkeerde klikken. Dat hebben we rechtgezet.' },
             { label: 'Alle klantcases', href: '/case-studies', d: 'Wat we voor klanten deden, met de cijfers erbij.' },
           ]}
         />
