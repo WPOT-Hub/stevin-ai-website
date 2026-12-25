@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 
 /**
  * "Van advies naar uitvoering" als scrollverhaal (Koen, 11 okt 01:14: "misschien
@@ -45,7 +45,7 @@ export default function ScrollStappen({
   naschrift,
 }: {
   eyebrow: string
-  kop: string
+  kop: ReactNode
   vaststelling: string
   stappen: string[]
   doel: string
@@ -182,10 +182,10 @@ export default function ScrollStappen({
       <div ref={stickyRef} className={actief ? 'sticky top-0 flex min-h-[100svh] items-center' : ''}>
         <div className="grid w-full grid-cols-1 gap-10 py-8 tussen:grid-cols-[0.8fr_1.2fr] tussen:items-center tussen:gap-20 tussen:py-16">
           <div>
-            <p className="mb-4 font-display text-[12px] font-bold uppercase tracking-[0.12em] text-accent">{eyebrow}</p>
+            <p className="mb-4 koplabel text-accent">{eyebrow}</p>
             <h2
-              className="m-0 font-display font-extrabold text-white"
-              style={{ fontSize: 'clamp(30px, 3.4vw, 48px)', letterSpacing: '-0.03em', lineHeight: '1.08', maxWidth: '14ch' }}
+              className="m-0 kop text-white"
+              style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)', maxWidth: '14ch' }}
             >
               {kop}
             </h2>

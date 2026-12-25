@@ -103,7 +103,7 @@ export default function RethinkIntegraties() {
 
       <section className="bg-white px-6 pb-8 pt-20 sm:pt-24">
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
             Dit staat elke dag in het brein.
           </h2>
           <p className={`m-0 mt-5 max-w-[620px] ${tekst}`}>Per account, met de wijzigingen erbij.</p>
@@ -130,7 +130,7 @@ export default function RethinkIntegraties() {
 
       <section id="chatgpt-claude" hidden={!KOPPELING_LIVE} className="scroll-mt-24 bg-[#F3F7FF] px-6 py-20 sm:py-24">
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[22ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[22ch] kop text-primary" style={h2Stijl}>
             Stevin in ChatGPT of Claude.
           </h2>
           <p className={`m-0 mt-5 max-w-[620px] ${tekst}`}>Vraag hoe je campagnes lopen, in je eigen woorden.</p>
@@ -152,7 +152,7 @@ export default function RethinkIntegraties() {
 
       <section className="bg-white px-6 py-20 sm:py-24">
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[22ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[22ch] kop text-primary" style={h2Stijl}>
             Dit koppelen we ook.
           </h2>
           <p className={`m-0 mt-5 max-w-[620px] ${tekst}`}>

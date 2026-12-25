@@ -109,7 +109,7 @@ export default function RethinkLeadopvolging({ kop, accent }: { kop: string; acc
 
       <section className="px-6 pb-24 pt-20 sm:pt-24">
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
             Waar leads nu verdwijnen
           </h2>
           <Punten items={PIJN} kolommen={3} />
@@ -117,7 +117,7 @@ export default function RethinkLeadopvolging({ kop, accent }: { kop: string; acc
       </section>
 
       <DonkerBlok seed={23} label="De route">
-        <h2 className="m-0 max-w-[18ch] font-display font-extrabold text-white" style={h2Stijl}>
+        <h2 className="m-0 max-w-[18ch] kop text-white" style={h2Stijl}>
           Zo automatiseer je leadopvolging
         </h2>
         <p className="m-0 mt-6 max-w-[620px] text-[18px] leading-[1.6] text-white/75">
@@ -128,7 +128,7 @@ export default function RethinkLeadopvolging({ kop, accent }: { kop: string; acc
 
       <section className="px-6" style={{ paddingTop: 104, paddingBottom: 32 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
             Ook als niemand kan opnemen
           </h2>
           <Punten items={OPNEMEN} kolommen={3} />
@@ -137,7 +137,7 @@ export default function RethinkLeadopvolging({ kop, accent }: { kop: string; acc
 
       <section className="px-6" style={{ paddingTop: 80, paddingBottom: 32 }}>
         <div className="mx-auto max-w-[1152px] rounded-[20px] bg-[#F3F7FF] px-8 py-10 sm:px-12">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
             Probeer het zelf
           </h2>
           <p className={`m-0 mt-5 max-w-[680px] ${tekst}`}>
@@ -159,8 +159,9 @@ export default function RethinkLeadopvolging({ kop, accent }: { kop: string; acc
 
       <section className="px-6" style={{ paddingTop: 80, paddingBottom: 32 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[18ch] font-display font-extrabold text-primary" style={h2Stijl}>
-            Het gaat ons om opdrachten, niet om klikken.
+          <h2 className="m-0 max-w-[18ch] kop text-primary" style={h2Stijl}>
+            Het gaat ons om opdrachten,{' '}
+            <span className="kop-rust">niet om klikken.</span>
           </h2>
           <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
             We volgen elke aanvraag tot offerte, opdracht en omzet. Zo

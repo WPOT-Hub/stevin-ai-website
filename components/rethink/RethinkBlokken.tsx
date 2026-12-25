@@ -16,7 +16,22 @@ import HeroUniversum, { type Kies } from './HeroUniversum'
  * staat er al.
  */
 
-export const h2Stijl = { fontSize: 'clamp(30px, 3.4vw, 48px)', letterSpacing: '-0.03em', lineHeight: '1.08' } as const
+/**
+ * Koppen (W-1070, Koen 25 dec 2026): `.kop` = hoofdletters, `.kop-rust` = het
+ * tweede deel van een lange kop, in gewone Inter eronder. Zie docs/TYPOGRAFIE.md.
+ */
+export function KopTekst({ tekst: t, rust }: { tekst: string; rust: string }) {
+  // Staat het tweede deel niet (meer) aan het eind, dan blijft de kop heel.
+  if (!t.endsWith(rust)) return t
+  return (
+    <>
+      {t.slice(0, -rust.length)}
+      <span className="kop-rust">{rust}</span>
+    </>
+  )
+}
+
+export const h2Stijl = { fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' } as const
 export const tekst = 'text-[18px] leading-[1.6] text-[#2A3A54]'
 
 export type Vraag = { v: string; a: string }
@@ -59,13 +74,13 @@ export function PaginaKop({
         start={brein === 'alles' ? undefined : brein}
         kop={
           <>
-            <p className="m-0 mb-5 font-display text-[12px] font-bold uppercase tracking-[0.12em] text-accent">{eyebrow}</p>
+            <p className="m-0 mb-5 koplabel text-accent">{eyebrow}</p>
             <h1
-              className="m-0 text-balance font-display font-extrabold text-white"
-              style={{ ...h2Stijl, fontSize: 'clamp(34px, 4.4vw, 60px)' }}
+              className="m-0 text-balance kop text-white"
+              style={{ ...h2Stijl, fontSize: 'clamp(min(34px, 8.7vw), 4.4vw, 56px)' }}
             >
               {kop}
-              {accent ? ` ${accent}` : null}
+              {accent ? <> <span className="kop-rust">{accent}</span></> : null}
             </h1>
             <div className="mt-5 text-balance text-[18px] leading-[1.5] text-white/75">{lede}</div>
           </>
@@ -82,13 +97,13 @@ export function PaginaKop({
     <section className="px-6 pb-16 pt-28 sm:pt-32">
       <div className="mx-auto max-w-[1152px]">
         {boven}
-        <p className="m-0 mb-5 font-display text-[12px] font-bold uppercase tracking-[0.12em] text-accent">{eyebrow}</p>
+        <p className="m-0 mb-5 koplabel text-accent">{eyebrow}</p>
         <h1
-          className="m-0 max-w-[20ch] text-balance font-display font-extrabold text-primary"
-          style={{ ...h2Stijl, fontSize: 'clamp(34px, 4vw, 56px)' }}
+          className="m-0 max-w-[20ch] text-balance kop text-primary"
+          style={{ ...h2Stijl, fontSize: 'clamp(min(34px, 8.7vw), 4vw, 56px)' }}
         >
           {kop}
-          {accent ? ` ${accent}` : null}
+          {accent ? <> <span className="kop-rust">{accent}</span></> : null}
         </h1>
         <div className={`m-0 mt-6 max-w-[680px] ${tekst}`}>{lede}</div>
         {knop ? (
@@ -154,7 +169,7 @@ export function Vragen({ kop, vragen, schema: metSchema = true }: { kop: string;
     <section className="px-6" style={{ paddingTop: 96, paddingBottom: 96 }}>
       {metSchema ? <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} /> : null}
       <div className="mx-auto max-w-[1152px]">
-        <h2 className="m-0 font-display font-extrabold text-primary" style={{ ...h2Stijl, fontSize: 'clamp(26px, 2.6vw, 36px)' }}>
+        <h2 className="m-0 kop text-primary" style={{ ...h2Stijl, fontSize: 'clamp(26px, 2.6vw, 36px)' }}>
           {kop}
         </h2>
         <div className="mt-6 border-t border-border">
@@ -222,7 +237,7 @@ export function Kennismaken({
       >
         <NodeWatermerk seed={97} thema="donker" />
         <div className="relative mx-auto max-w-[880px] text-center">
-          <h2 className="m-0 text-balance font-display font-extrabold text-white" style={h2Stijl}>
+          <h2 className="m-0 text-balance kop text-white" style={h2Stijl}>
             {kop}
           </h2>
           <p className="mx-auto mt-5 max-w-[620px] text-[18px] leading-[1.6] text-white/75">{zin}</p>
@@ -247,8 +262,8 @@ export function Garantie() {
     <section className="px-6" style={{ paddingTop: 80, paddingBottom: 32 }}>
       <div className="mx-auto flex max-w-[1152px] rounded-[20px] bg-[#F3F7FF] px-8 py-10 sm:px-12">
         <div>
-        <p className="m-0 text-[13px] font-semibold uppercase tracking-[0.08em] text-accent">Starten zonder zorgen</p>
-        <h2 className="m-0 mt-3 max-w-[22ch] font-display font-extrabold text-primary" style={h2Stijl}>
+        <p className="m-0 koplabel text-accent">Starten zonder zorgen</p>
+        <h2 className="m-0 mt-3 max-w-[22ch] kop text-primary" style={{ ...h2Stijl, fontSize: 'clamp(17px, 5.4vw, 48px)' }}>
           100% tevredenheidsgarantie
         </h2>
         <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
@@ -273,7 +288,7 @@ export function Garantie() {
 export function Kosten({ kop, kanaal }: { kop: string; kanaal: string }) {
   return (
     <DonkerBlok seed={41} label="Kosten">
-      <h2 className="m-0 max-w-[20ch] text-balance font-display font-extrabold text-white" style={h2Stijl}>
+      <h2 className="m-0 max-w-[20ch] text-balance kop text-white" style={h2Stijl}>
         {kop}
       </h2>
       {/* W-931: flex met gap, want m-0 op de alinea's zet de marge van space-y uit (zelfde oplossing als W-916). */}

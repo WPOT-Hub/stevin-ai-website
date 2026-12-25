@@ -89,7 +89,7 @@ export default function RethinkGoogleAds() {
 
       <section className="px-6 pb-24 pt-20 sm:pt-24">
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
             Waarom uitbesteden vaak verkeerd voelt.
           </h2>
           <Punten items={HERKEN} />
@@ -98,7 +98,7 @@ export default function RethinkGoogleAds() {
       </section>
 
       <DonkerBlok seed={23} label="Hoe wij het doen">
-        <h2 className="m-0 max-w-[18ch] font-display font-extrabold text-white" style={h2Stijl}>
+        <h2 className="m-0 max-w-[18ch] kop text-white" style={h2Stijl}>
           Eerst goed zetten, dan pas beheren.
         </h2>
         <Punten items={STAPPEN} donker kolommen={3} />
@@ -106,8 +106,9 @@ export default function RethinkGoogleAds() {
 
       <section className="px-6" style={{ paddingTop: 104, paddingBottom: 104 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[18ch] font-display font-extrabold text-primary" style={h2Stijl}>
-            Het gaat ons om opdrachten, niet om klikken.
+          <h2 className="m-0 max-w-[18ch] kop text-primary" style={h2Stijl}>
+            Het gaat ons om opdrachten,{' '}
+            <span className="kop-rust">niet om klikken.</span>
           </h2>
           <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
             We meten tot omzet: van klik naar aanvraag, telefoontje, offerte, opdracht en omzet.

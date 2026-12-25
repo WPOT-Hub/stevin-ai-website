@@ -204,8 +204,9 @@ export default function RethinkBreda({ advertentie = false }: { advertentie?: bo
             className="block h-[120px] w-[120px] sm:h-[160px] sm:w-[160px]"
           />
           <div>
-            <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
-              Ik ben Koen. Ik heb Stevin.AI opgericht.
+            <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
+              Ik ben Koen.{' '}
+            <span className="kop-rust">Ik heb Stevin.AI opgericht.</span>
             </h2>
             <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
               Ik kom uit een ondernemersfamilie en heb altijd een fascinatie gehad voor bedrijven, marketing en sales. Ik zit
@@ -231,7 +232,7 @@ export default function RethinkBreda({ advertentie = false }: { advertentie?: bo
 
       <section className="px-6 pb-4 pt-20 sm:pt-24">
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
             Klein bureau of groot bureau?
           </h2>
           <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
@@ -244,7 +245,7 @@ export default function RethinkBreda({ advertentie = false }: { advertentie?: bo
 
       <section className="px-6 pb-24 pt-20 sm:pt-24">
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
             Wat ondernemers in Breda ons vertellen.
           </h2>
           <Punten items={HERKEN} />
@@ -255,7 +256,7 @@ export default function RethinkBreda({ advertentie = false }: { advertentie?: bo
       </section>
 
       <DonkerBlok seed={31} label="De hele weg">
-        <h2 className="m-0 max-w-[18ch] font-display font-extrabold text-white" style={h2Stijl}>
+        <h2 className="m-0 max-w-[18ch] kop text-white" style={h2Stijl}>
           Van gevonden worden tot betaald krijgen.
         </h2>
         <p className="m-0 mt-6 max-w-[620px] text-[18px] leading-[1.6] text-white/75">
@@ -267,8 +268,9 @@ export default function RethinkBreda({ advertentie = false }: { advertentie?: bo
 
       <section className="px-6" style={{ paddingTop: 104, paddingBottom: advertentie ? 104 : 0 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[22ch] font-display font-extrabold text-primary" style={h2Stijl}>
-            AI is een verzamelnaam geworden. Dit is wat we echt doen.
+          <h2 className="m-0 max-w-[22ch] kop text-primary" style={h2Stijl}>
+            AI is een verzamelnaam geworden.{' '}
+            <span className="kop-rust">Dit is wat we echt doen.</span>
           </h2>
           <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
             Veel van ons werk is geen AI. Het is systemen koppelen, handwerk automatiseren en al je klant- en verkoopcijfers op een
@@ -290,7 +292,7 @@ export default function RethinkBreda({ advertentie = false }: { advertentie?: bo
       {!advertentie && (
       <section className="px-6" style={{ paddingTop: 104, paddingBottom: 104 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
             Twee voorbeelden uit ons werk.
           </h2>
           <Punten items={VOORBEELDEN} />
@@ -320,7 +322,7 @@ export default function RethinkBreda({ advertentie = false }: { advertentie?: bo
       <section className="px-6" style={{ paddingBottom: 104 }}>
         <div className="mx-auto grid max-w-[1152px] items-center gap-10 lg:grid-cols-2">
           <div>
-            <h2 className="m-0 max-w-[16ch] font-display font-extrabold text-primary" style={h2Stijl}>
+            <h2 className="m-0 max-w-[16ch] kop text-primary" style={h2Stijl}>
               Kom langs in Breda.
             </h2>
             <p className={`m-0 mt-6 max-w-[520px] ${tekst}`}>
@@ -349,7 +351,7 @@ export default function RethinkBreda({ advertentie = false }: { advertentie?: bo
 
       <section className="px-6" style={{ paddingBottom: 104 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
             Voor wie we werken.
           </h2>
           <div className="mt-10 grid gap-x-10 gap-y-8 sm:grid-cols-3">

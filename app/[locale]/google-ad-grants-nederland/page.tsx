@@ -88,15 +88,16 @@ export default async function GoogleAdGrantsNederlandPage({ params }: Props) {
       {/* HERO */}
       <section className="bg-white px-6 pb-16 pt-28 sm:pt-32">
         <div className="mx-auto max-w-[1200px]">
-          <p className="m-0 mb-5 font-display text-[12px] font-bold uppercase tracking-[0.12em] text-accent">
+          <p className="m-0 mb-5 koplabel text-accent">
             GOOGLE AD GRANTS · NEDERLAND
           </p>
 
           <h1
-            className="m-0 text-balance font-display font-extrabold text-primary"
-            style={{ fontSize: 'clamp(34px, 4vw, 56px)', letterSpacing: '-0.03em', lineHeight: '1.08', maxWidth: '18ch' }}
+            className="m-0 text-balance kop text-primary"
+            style={{ fontSize: 'clamp(min(34px, 8.7vw), 4vw, 56px)', maxWidth: '18ch' }}
           >
-            Google Ad Grants aanvragen voor je stichting of vereniging
+            Google Ad Grants aanvragen{' '}
+            <span className="kop-rust">voor je stichting of vereniging</span>
           </h1>
 
           <p className="m-0 mt-6 max-w-[640px] text-[18px] leading-[1.6] text-[#2A3A54]">
@@ -128,8 +129,8 @@ export default async function GoogleAdGrantsNederlandPage({ params }: Props) {
             HET PROBLEEM
           </p>
           <h2
-            className="font-display font-extrabold text-primary mb-8"
-            style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)', letterSpacing: '-0.03em', lineHeight: '1.08' }}
+            className="kop text-primary mb-8"
+            style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' }}
           >
             Veel non-profits laten Google Ad Grants liggen.
           </h2>
@@ -148,8 +149,8 @@ export default async function GoogleAdGrantsNederlandPage({ params }: Props) {
             WAT STEVIN DOET
           </p>
           <h2
-            className="font-display font-extrabold text-primary mb-12"
-            style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)', letterSpacing: '-0.03em', lineHeight: '1.08' }}
+            className="kop text-primary mb-12"
+            style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' }}
           >
             Van eligibility-check tot eerste resultaten.
           </h2>
@@ -179,8 +180,8 @@ export default async function GoogleAdGrantsNederlandPage({ params }: Props) {
             KOMT JOUW ORGANISATIE IN AANMERKING?
           </p>
           <h2
-            className="font-display font-extrabold text-primary mb-8"
-            style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)', letterSpacing: '-0.03em', lineHeight: '1.08' }}
+            className="kop text-primary mb-8"
+            style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' }}
           >
             Wat Google verwacht.
           </h2>
@@ -234,8 +235,8 @@ export default async function GoogleAdGrantsNederlandPage({ params }: Props) {
             VRAAG EEN GRATIS CHECK AAN
           </p>
           <h2
-            className="font-display font-extrabold text-primary mb-6"
-            style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)', letterSpacing: '-0.03em', lineHeight: '1.08' }}
+            className="kop text-primary mb-6"
+            style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' }}
           >
             Laat Stevin je aanvraag voorbereiden.
           </h2>
@@ -258,8 +259,8 @@ export default async function GoogleAdGrantsNederlandPage({ params }: Props) {
             VEELGESTELDE VRAGEN
           </p>
           <h2
-            className="font-display font-extrabold text-primary mb-10"
-            style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)', letterSpacing: '-0.03em', lineHeight: '1.08' }}
+            className="kop text-primary mb-10"
+            style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' }}
           >
             Wat je moet weten over Google Ad Grants.
           </h2>

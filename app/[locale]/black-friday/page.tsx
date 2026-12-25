@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   twitter: { card: 'summary_large_image', title: TITEL, description: OMSCHRIJVING, images: ['https://stevin.ai/opengraph-image'] },
 }
 
-const label = 'm-0 mb-5 font-display text-[12px] font-bold uppercase tracking-[0.12em] text-accent'
+const label = 'm-0 mb-5 koplabel text-accent'
 
 const KRIJG_JE = [
   {
@@ -147,10 +147,11 @@ export default async function BlackFridayPage({ params }: Props) {
         <div className="relative mx-auto max-w-[1152px]">
           <p className={label}>Black Friday 2026, tot en met 30 november</p>
           <h1
-            className="m-0 max-w-[20ch] text-balance font-display font-extrabold text-white"
-            style={{ ...h2Stijl, fontSize: 'clamp(34px, 4.4vw, 60px)' }}
+            className="m-0 max-w-[20ch] text-balance kop text-white"
+            style={{ ...h2Stijl, fontSize: 'clamp(min(34px, 8.7vw), 4.4vw, 60px)' }}
           >
-            Een jaar Stevin.AI, en je nieuwe website <span className="text-white">krijg je erbij.</span>
+            Een jaar Stevin.AI,{' '}
+            <span className="kop-rust">en je nieuwe website krijg je erbij.</span>
           </h1>
           <p className="m-0 mt-6 max-w-[640px] text-[18px] leading-[1.55] text-white/75">
             Teken tot en met 30 november voor een jaar met Stevin.AI als jouw bureau, dan bouwen wij de website waar je
@@ -177,8 +178,9 @@ export default async function BlackFridayPage({ params }: Props) {
       {/* Waarom een website */}
       <section className="px-6" style={{ paddingTop: 104, paddingBottom: 104 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
-            De basis die we toch nodig hebben, nu door ons gebouwd.
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
+            De basis die we toch nodig hebben,{' '}
+            <span className="kop-rust">nu door ons gebouwd.</span>
           </h2>
           <div className={`mt-8 flex max-w-[680px] flex-col gap-5 ${tekst}`}>
             <p className="m-0">
@@ -197,8 +199,9 @@ export default async function BlackFridayPage({ params }: Props) {
       {/* Wat je krijgt */}
       <section className="bg-surface px-6" style={{ paddingTop: 104, paddingBottom: 104 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
-            Een site die van jou is, en die meet.
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
+            Een site die van jou is,{' '}
+            <span className="kop-rust">en die meet.</span>
           </h2>
           <Punten items={KRIJG_JE} kolommen={3} />
         </div>
@@ -207,7 +210,7 @@ export default async function BlackFridayPage({ params }: Props) {
       {/* Zo werkt het */}
       <section className="px-6" style={{ paddingTop: 104, paddingBottom: 104 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
             Zo werkt het, in drie stappen.
           </h2>
           <Punten items={STAPPEN} kolommen={3} />
@@ -218,7 +221,7 @@ export default async function BlackFridayPage({ params }: Props) {
       <section id="voorwaarden" className="scroll-mt-24 bg-surface px-6" style={{ paddingTop: 104, paddingBottom: 104 }}>
         <div className="mx-auto max-w-[1152px]">
           <p className={label}>Zonder kleine lettertjes</p>
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
             Wat er precies geldt.
           </h2>
           <ul className={`m-0 mt-8 max-w-[760px] list-none space-y-4 p-0 ${tekst}`}>
@@ -235,7 +238,7 @@ export default async function BlackFridayPage({ params }: Props) {
       {/* Gesprek en formulier */}
       <section id="gesprek" className="scroll-mt-24 px-6" style={{ paddingTop: 104, paddingBottom: 104 }}>
         <div className="mx-auto max-w-[900px]">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
             Past het bij jouw bedrijf?
           </h2>
           <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>

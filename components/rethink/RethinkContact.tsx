@@ -38,8 +38,8 @@ export default function RethinkContact() {
       <section className="px-6 pb-24 pt-[184px] sm:pt-[200px]">
         <div className="mx-auto grid max-w-[1152px] gap-14 lg:grid-cols-[1.05fr_1fr] lg:gap-16">
           <div>
-            <p className="m-0 mb-5 font-display text-[12px] font-bold uppercase tracking-[0.12em] text-accent">Contact</p>
-            <h1 className="m-0 text-balance font-display font-extrabold text-primary" style={{ ...h2Stijl, fontSize: 'clamp(34px, 4vw, 56px)' }}>
+            <p className="m-0 mb-5 koplabel text-accent">Contact</p>
+            <h1 className="m-0 text-balance kop text-primary" style={{ ...h2Stijl, fontSize: 'clamp(min(34px, 8.7vw), 4vw, 56px)' }}>
               Wat zouden wij bij jou als eerste doen?
             </h1>
             <p className={`m-0 mt-6 max-w-[560px] ${tekst}`}>

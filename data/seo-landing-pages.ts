@@ -34,8 +34,8 @@ export const seoLandingPages: SeoLandingPageContent[] = [
     metaDescription:
       'Marketing intelligence brengt je ads, GA4, CRM en tracking samen in een helder verhaal. Zie wat aandacht nodig heeft voordat je rapportage het oppikt.',
     eyebrow: 'Marketing intelligence',
-    h1: 'Marketing intelligence die besluitvorming',
-    h1Accent: 'sneller maakt',
+    h1: 'Marketing intelligence',
+    h1Accent: 'die besluitvorming sneller maakt',
     sub: 'Marketing intelligence is het samenbrengen van data uit ads, GA4, CRM en tracking in een verhaal waar je op kunt sturen. Geen dashboard dat vertelt wat er gebeurd is, maar signalen die zeggen wat er nu aandacht nodig heeft.',
     ctaPrimary: { label: 'Start de diagnose', href: '/contact' },
     ctaSecondary: { label: 'Bekijk het platform', href: '/platform' },
@@ -138,8 +138,8 @@ export const seoLandingPages: SeoLandingPageContent[] = [
     metaDescription:
       'Leadopvolging automatiseren: elk formulier, elke call en elk signaal op een plek, direct doorgestuurd naar je team of CRM. Geen warme lead blijft liggen.',
     eyebrow: 'Leadopvolging',
-    h1: 'Leadopvolging die geen warme lead',
-    h1Accent: 'laat liggen',
+    h1: 'Leadopvolging',
+    h1Accent: 'die geen warme lead laat liggen',
     sub: 'Wie zijn leadopvolging wil automatiseren, wil twee dingen: sneller reageren en niets missen. Stevin brengt formulieren, calls en signalen uit al je bronnen samen en stuurt ze direct naar de juiste persoon of je CRM.',
     ctaPrimary: { label: 'Start de diagnose', href: '/contact' },
     ctaSecondary: { label: 'Website met CRM', href: '/blog/crm-koppelen-aan-je-website' },

@@ -71,12 +71,12 @@ export default async function CaseStudiesPage({ params }: Props) {
       {/* Hero */}
       <section className="bg-white px-6 pb-16 pt-28 sm:pt-32">
         <div className="mx-auto max-w-[1200px]">
-          <p className="m-0 mb-5 font-display text-[12px] font-bold uppercase tracking-[0.12em] text-accent">
+          <p className="m-0 mb-5 koplabel text-accent">
             {t('eyebrow')}
           </p>
           <h1
-            className="m-0 text-balance font-display font-extrabold text-primary"
-            style={{ fontSize: 'clamp(34px, 4vw, 56px)', letterSpacing: '-0.03em', lineHeight: '1.08', maxWidth: '20ch' }}
+            className="m-0 text-balance kop text-primary"
+            style={{ fontSize: 'clamp(min(34px, 8.7vw), 4vw, 56px)', maxWidth: '20ch' }}
           >
             {t('h1')}
           </h1>

@@ -1,4 +1,5 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server'
+import { KopTekst } from '@/components/rethink/RethinkBlokken'
 import type { Metadata } from 'next'
 import { Link } from '@/i18n/navigation'
 import ContactForm from '@/components/ContactForm'
@@ -35,16 +36,16 @@ export default async function AuditPage({ params }: Props) {
         <div className="mx-auto max-w-[1200px]">
 
           {/* Eyebrow */}
-          <p className="m-0 mb-5 font-display text-[12px] font-bold uppercase tracking-[0.12em] text-accent">
+          <p className="m-0 mb-5 koplabel text-accent">
             {t('hero_eyebrow')}
           </p>
 
           <h1
-            className="m-0 text-balance font-display font-extrabold text-primary"
-            style={{ fontSize: 'clamp(34px, 4vw, 56px)', letterSpacing: '-0.03em', lineHeight: '1.08', maxWidth: '16ch' }}
+            className="m-0 text-balance kop text-primary"
+            style={{ fontSize: 'clamp(min(34px, 8.7vw), 4vw, 56px)', maxWidth: '16ch' }}
           >
             {t('hero_h1')}{' '}
-            <span>{t('hero_h1_accent')}</span>
+            <span className="kop-rust">{t('hero_h1_accent')}</span>
           </h1>
 
           <p
@@ -92,10 +93,10 @@ export default async function AuditPage({ params }: Props) {
                 {t('signals_eyebrow')}
               </p>
               <h2
-                className="font-display font-extrabold text-primary leading-[1.08] tracking-[-0.025em] mb-6"
-                style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)' }}
+                className="kop text-primary mb-6"
+                style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' }}
               >
-                {t('signals_h2')}
+                <KopTekst tekst={t('signals_h2')} rust="als het te laat is." />
               </h2>
               <ul className="space-y-4">
                 {signals.map((item) => (
@@ -166,11 +167,13 @@ export default async function AuditPage({ params }: Props) {
                 {t('form_eyebrow')}
               </p>
               <h2
-                className="font-display font-extrabold text-primary leading-[1.08] tracking-[-0.025em] mb-4"
-                style={{ fontWeight: 800, fontSize: 'clamp(30px, 3.4vw, 48px)' }}
+                className="kop text-primary mb-4"
+                style={{ fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' }}
               >
-                {t('form_h2_line1')}<br />{t('form_h2_line2')}<br />
-                <span>{t('form_h2_line3')}</span>
+                {t('form_h2_line1')}{' '}
+                <span className="kop-rust">
+                  {t('form_h2_line2')}<br />{t('form_h2_line3')}
+                </span>
               </h2>
               <p className="text-muted text-[16px] leading-relaxed mt-4">
                 {t('form_sub')}

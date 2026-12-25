@@ -7,7 +7,7 @@ import { LogboekBlok } from './RethinkLogboek'
 import HeroUniversum from './HeroUniversum'
 import ScrollStappen from './ScrollStappen'
 import NodeWatermerk from './NodeWatermerk'
-import { Garantie } from './RethinkBlokken'
+import { Garantie, KopTekst } from './RethinkBlokken'
 import { Ketel, Traject, VoorWie } from './VerhaalBlokken'
 
 /**
@@ -28,8 +28,8 @@ import { Ketel, Traject, VoorWie } from './VerhaalBlokken'
  * pagina.
  */
 
-const h2 = 'font-display font-extrabold text-primary m-0'
-const h2Stijl = { fontSize: 'clamp(30px, 3.4vw, 48px)', letterSpacing: '-0.03em', lineHeight: '1.08' } as const
+const h2 = 'kop text-primary m-0'
+const h2Stijl = { fontSize: 'clamp(min(30px, 8.4vw), 3.4vw, 48px)' } as const
 const tekst = 'text-[18px] leading-[1.6] text-[#2A3A54]'
 
 // Echte kleurlogo's (Koen, 10 okt 23:32). Herkomst en controle:
@@ -254,7 +254,7 @@ export default function RethinkHome() {
         <div className="mx-auto max-w-[1200px] border-b border-white/10 pb-20 lg:pb-24">
           <ScrollStappen
             eyebrow="Uitvoering"
-            kop={UITVOERING.kop}
+            kop={<KopTekst tekst={UITVOERING.kop} rust="Wij regelen de rest." />}
             vaststelling={UITVOERING.vaststelling}
             stappen={UITVOERING.stappen}
             doel={UITVOERING.doel}
@@ -275,7 +275,7 @@ export default function RethinkHome() {
               geen opsomming. Managed groot, zelf doen kleiner eronder. De kop
               en Koens zin erboven (11 okt 09:27 en 09:48); pay per fix en
               klant blijven staan op /tarieven. */}
-          <h2 className="m-0 font-display font-extrabold text-white" style={{ ...h2Stijl, maxWidth: '16ch' }}>
+          <h2 className="m-0 kop text-white" style={{ ...h2Stijl, maxWidth: '16ch' }}>
             {PRIJZEN.kop}
           </h2>
           {/* Elke zin op een eigen regel: als een doorlopende alinea bleef er
@@ -334,7 +334,7 @@ export default function RethinkHome() {
 
           {/* Een knop: de diagnoseknop en de zin eronder zijn eraf (11 okt). */}
           <div className="mt-20 text-center sm:mt-24">
-            <h2 className="m-0 font-display font-extrabold text-white" style={h2Stijl}>
+            <h2 className="m-0 kop text-white" style={h2Stijl}>
               Wat zouden wij bij jou als eerste doen?
             </h2>
             <p className="mx-auto mt-5 max-w-[620px] text-[18px] leading-[1.6] text-white/75">
@@ -377,12 +377,12 @@ export default function RethinkHome() {
 function HeroKop() {
   return (
     <>
-      <p className="m-0 mb-5 font-display text-[12px] font-bold uppercase tracking-[0.12em] text-accent">
+      <p className="m-0 mb-5 koplabel text-accent">
         AI-marketingbureau voor het mkb
       </p>
       <h1
-        className="m-0 font-display font-extrabold text-white"
-        style={{ fontSize: 'clamp(44px, 6.2vw, 84px)', letterSpacing: '-0.045em', lineHeight: '0.98' }}
+        className="m-0 kop text-white"
+        style={{ fontSize: 'clamp(30px, min(8.9vw, 3vw + 23px), 76px)' }}
       >
         Dubbel winst.{' '}
         <span className="block">

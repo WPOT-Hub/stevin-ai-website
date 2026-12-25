@@ -1,9 +1,34 @@
 # Typografie stevin.ai: de heading-ladder
 
-Datum: 2 augustus 2026. Status: stap 1 live, stap 2 en 3 open.
+Datum: 2 augustus 2026, koppen op de pagina's herzien op 25 december 2026 (W-1070).
 Dit is de bron van waarheid voor koppen op de hele site. Wie aan headings
 werkt (mens, Claude of Codex) volgt dit document; afwijken = eerst dit
 document aanpassen.
+
+## De huisstijl op de pagina's (W-1070, 25 december 2026)
+
+Volgt de huisstijlgids van 23 december 2026. Gaat voor op alles hieronder,
+behalve in de Journal-leeskolom (`.journal-body` en de titel van een artikel).
+Die blijft zoals hij was. De vier klassen staan in `app/globals.css`.
+
+| Klasse | Waarvoor | Letter |
+|---|---|---|
+| `.kop` | elke H1 en H2 op een pagina | InterDisplay 800, hoofdletters, regelafstand 0.95, tracking -0.031em |
+| `.kop-rust` | het tweede deel van een lange kop, op een eigen regel eronder | Inter 400, gewone letters, 0.7 van de kop |
+| `.koplabel` | het blauwe label boven een kop | InterDisplay 500, hoofdletters, 12 tot 14px, spatie 2px |
+| `.citaat` | een uitspraak van een klant of van Simon Stevin | InterDisplay 700 cursief, regelafstand 1.1, links uitgelijnd |
+
+Koen vond een lange kop van vijf regels hoofdletters te druk en koos op
+25 december 2026 voor twee letters: vet met rustige Inter eronder. Een kop die
+op een telefoon meer dan drie regels hoofdletters wordt, krijgt een `.kop-rust`.
+Een korte kop blijft helemaal in hoofdletters. Staat de kop in een tekstveld,
+gebruik dan `KopTekst` uit `components/rethink/RethinkBlokken.tsx`.
+
+De klassen zetten de letter, de pagina zet de maat en de kleur. Zet geen
+`font-extrabold`, `lineHeight` of `letterSpacing` meer naast `.kop`.
+
+Let op lange woorden. "Tevredenheidsgarantie" past in hoofdletters op een
+telefoon alleen als de maat meeschaalt met het scherm.
 
 ## Het principe
 

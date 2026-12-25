@@ -112,7 +112,7 @@ const STAPPEN = [
   },
 ]
 
-const label = 'm-0 mb-5 font-display text-[12px] font-bold uppercase tracking-[0.12em] text-accent'
+const label = 'm-0 mb-5 koplabel text-accent'
 
 export default async function PhpLekCheckPage({ params }: Props) {
   const { locale } = await params
@@ -150,10 +150,11 @@ export default async function PhpLekCheckPage({ params }: Props) {
         <div className="relative mx-auto max-w-[1152px]">
           <p className={label}>PHP-lekcheck</p>
           <h1
-            className="m-0 max-w-[20ch] text-balance font-display font-extrabold text-white"
-            style={{ ...h2Stijl, fontSize: 'clamp(34px, 4.4vw, 60px)' }}
+            className="m-0 max-w-[20ch] text-balance kop text-white"
+            style={{ ...h2Stijl, fontSize: 'clamp(min(34px, 8.7vw), 4.4vw, 60px)' }}
           >
-            Staat de update tegen het <span className="text-white">PHP-lek</span> al op je website?
+            Staat de update tegen het PHP-lek{' '}
+            <span className="kop-rust">al op je website?</span>
           </h1>
           <p className="m-0 mt-6 max-w-[640px] text-[18px] leading-[1.55] text-white/75">
             In oktober werden drie lekken in PHP bekend, en hosters haalden sites offline. Vul je website in en zie in een paar seconden
@@ -169,8 +170,9 @@ export default async function PhpLekCheckPage({ params }: Props) {
       {/* Wat er aan de hand is */}
       <section className="px-6" style={{ paddingTop: 104, paddingBottom: 104 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
-            Het lek zit in PHP zelf, niet in je website.
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
+            Het lek zit in PHP zelf,{' '}
+            <span className="kop-rust">niet in je website.</span>
           </h2>
           <div className={`mt-8 max-w-[680px] flex flex-col gap-5 ${tekst}`}>
             <p className="m-0">
@@ -232,7 +234,7 @@ export default async function PhpLekCheckPage({ params }: Props) {
       {/* Wat je nu doet */}
       <section className="bg-surface px-6" style={{ paddingTop: 104, paddingBottom: 104 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
             Vier dingen, in deze volgorde.
           </h2>
           <Punten items={STAPPEN} />
@@ -243,7 +245,7 @@ export default async function PhpLekCheckPage({ params }: Props) {
       <section id="aanbod" className="scroll-mt-24 px-6" style={{ paddingTop: 104, paddingBottom: 104 }}>
         <div className="mx-auto max-w-[900px]">
           <p className={label}>Black Friday 2026, tot en met 30 november</p>
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
             Een nieuwe website zonder PHP, gratis.
           </h2>
           <div className={`mt-8 flex flex-col gap-5 ${tekst}`}>

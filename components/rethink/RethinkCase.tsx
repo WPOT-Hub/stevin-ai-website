@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { Link } from '@/i18n/navigation'
-import { DonkerBlok, Kennismaken, PaginaKop, Punten, h2Stijl, tekst } from './RethinkBlokken'
+import { DonkerBlok, Kennismaken, KopTekst, PaginaKop, Punten, h2Stijl, tekst } from './RethinkBlokken'
 
 // Klantcase (W-860). Een case noemt een klant bij naam en gebruikt alleen
 // cijfers die in het klantdossier staan (KLANTFEITEN.md in Stevin-company).
@@ -51,8 +51,8 @@ export default function RethinkCase({ c, advertentie }: { c: Case; advertentie?:
           advertentie ? (
             <div className="mb-12 max-w-[760px] border-l-4 border-accent pl-5 sm:pl-6">
               <p
-                className="m-0 text-balance font-display font-extrabold text-primary"
-                style={{ fontSize: 'clamp(26px, 3vw, 40px)', letterSpacing: '-0.03em', lineHeight: '1.08' }}
+                className="m-0 text-balance kop text-primary"
+                style={{ fontSize: 'clamp(26px, 3vw, 40px)' }}
               >
                 {advertentie.zin}
               </p>
@@ -66,7 +66,7 @@ export default function RethinkCase({ c, advertentie }: { c: Case; advertentie?:
 
       <section className="px-6 pb-24 pt-20 sm:pt-24">
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
             {c.probleemKop}
           </h2>
           <Punten items={c.problemen} />
@@ -74,8 +74,8 @@ export default function RethinkCase({ c, advertentie }: { c: Case; advertentie?:
       </section>
 
       <DonkerBlok seed={41} label="Wat we deden">
-        <h2 className="m-0 max-w-[18ch] font-display font-extrabold text-white" style={h2Stijl}>
-          {c.aanpakKop}
+        <h2 className="m-0 max-w-[18ch] kop text-white" style={h2Stijl}>
+          <KopTekst tekst={c.aanpakKop} rust="dan meten, dan pas sturen." />
         </h2>
         <p className="m-0 mt-6 max-w-[620px] text-[18px] leading-[1.6] text-white/75">{c.aanpakZin}</p>
         <Punten items={c.aanpak} donker />
@@ -84,7 +84,7 @@ export default function RethinkCase({ c, advertentie }: { c: Case; advertentie?:
 
       <section className="px-6" style={{ paddingTop: 104, paddingBottom: 104 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
             {c.uitkomstKop}
           </h2>
           {c.uitkomstBeeld ? <div className="mt-10">{c.uitkomstBeeld}</div> : null}

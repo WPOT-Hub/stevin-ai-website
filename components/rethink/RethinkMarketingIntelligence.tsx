@@ -78,7 +78,7 @@ export default function RethinkMarketingIntelligence({ kop, accent }: { kop: str
 
       <section className="px-6 pb-24 pt-20 sm:pt-24">
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
             Waarom dashboards alleen niet genoeg zijn
           </h2>
           <Punten items={PIJN} kolommen={3} />
@@ -86,8 +86,9 @@ export default function RethinkMarketingIntelligence({ kop, accent }: { kop: str
       </section>
 
       <DonkerBlok seed={23} label="Wat het betekent">
-        <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-white" style={h2Stijl}>
-          Wat marketing intelligence bij Stevin betekent
+        <h2 className="m-0 max-w-[20ch] kop text-white" style={h2Stijl}>
+          Wat marketing intelligence{' '}
+            <span className="kop-rust">bij Stevin betekent</span>
         </h2>
         <p className="m-0 mt-6 max-w-[620px] text-[18px] leading-[1.6] text-white/75">
           Al je marketing en sales in één brein. Het weet wat je wilt bereiken, en zegt wat er nu moet gebeuren. Je data blijft van jou.
@@ -109,8 +110,9 @@ export default function RethinkMarketingIntelligence({ kop, accent }: { kop: str
 
       <section className="px-6" style={{ paddingTop: 104, paddingBottom: 32 }}>
         <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] font-display font-extrabold text-primary" style={h2Stijl}>
-            Waar marketing intelligence direct verschil maakt
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
+            Waar marketing intelligence{' '}
+            <span className="kop-rust">direct verschil maakt</span>
           </h2>
           <ul className="m-0 mt-8 max-w-[760px] list-none space-y-4 border-t border-border p-0 pt-6">
             {WAAR.map((w) => (
