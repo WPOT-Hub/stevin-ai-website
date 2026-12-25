@@ -1,3 +1,4 @@
+import PijlKnop from '@/components/PijlKnop'
 import Logo from '@/components/Logo'
 import type { CampaignDomain } from '@/content/campaign-landings/domains'
 import type { CampaignAngle } from '@/content/campaign-landings/types'
@@ -59,7 +60,7 @@ export function CampaignLanding({ domain, angle }: CampaignLandingProps) {
             <p className="m-0 mt-3 text-[16px] leading-[1.6] text-muted">
               Een half uur online met Koen. Je kiest zelf een moment, je zit nergens aan vast.
             </p>
-            <a
+            <PijlKnop
               href={`https://stevin.ai/kennismaking?${new URLSearchParams({
                 utm_source: 'lp',
                 utm_medium: 'cold',
@@ -67,10 +68,10 @@ export function CampaignLanding({ domain, angle }: CampaignLandingProps) {
                 utm_content: angle.id,
               }).toString()}`}
               data-cta="campaign_kennismaking"
-              className="mt-7 inline-flex rounded-lg bg-accent px-6 py-3.5 text-[16px] font-semibold text-white transition-[filter] hover:brightness-110"
+              className="mt-7"
             >
               Kies een moment
-            </a>
+            </PijlKnop>
           </section>
         </div>
 

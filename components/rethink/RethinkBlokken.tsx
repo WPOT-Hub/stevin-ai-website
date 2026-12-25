@@ -1,3 +1,4 @@
+import PijlKnop from '@/components/PijlKnop'
 import type { ReactNode } from 'react'
 import { Link } from '@/i18n/navigation'
 import NodeWatermerk from './NodeWatermerk'
@@ -20,20 +21,12 @@ export const tekst = 'text-[18px] leading-[1.6] text-[#2A3A54]'
 
 export type Vraag = { v: string; a: string }
 
+/** `licht` = lichte tekst, voor een donkere achtergrond. */
 export function Knop({ cta, licht = false }: { cta: string; licht?: boolean }) {
   return (
-    <Link
-      href="/kennismaking"
-      data-cta={cta}
-      data-open-kennismaking=""
-      className={
-        licht
-          ? 'inline-flex items-center rounded-lg bg-accent px-7 py-3.5 font-display text-[15px] font-bold text-white transition-[filter] hover:brightness-110'
-          : 'inline-flex items-center rounded-lg bg-accent px-7 py-3.5 font-display text-[15px] font-bold text-white transition-[filter] hover:brightness-110'
-      }
-    >
+    <PijlKnop href="/kennismaking" data-cta={cta} data-open-kennismaking="" donker={licht}>
       Plan een kennismaking
-    </Link>
+    </PijlKnop>
   )
 }
 

@@ -1,6 +1,6 @@
+import PijlKnop from '@/components/PijlKnop'
 import { setRequestLocale } from 'next-intl/server'
 import type { Metadata } from 'next'
-import { Link } from '@/i18n/navigation'
 import VentureLabNav from '@/components/VentureLabNav'
 
 type Props = { params: Promise<{ locale: string }> }
@@ -209,12 +209,9 @@ export default async function ProgrammaPage({ params }: Props) {
           <p className="text-white/55 leading-[1.6] mb-9 mx-auto" style={{ fontSize: '18px', maxWidth: '520px' }}>
             {c.ctaSub}
           </p>
-          <Link
-            href="/venture-lab/apply"
-            className="inline-flex items-center gap-2 bg-accent text-white font-display font-bold text-[15px] px-8 py-4 rounded-lg transition-[filter] hover:brightness-110"
-          >
+          <PijlKnop href="/venture-lab/apply" donker>
             {c.ctaBtn}
-          </Link>
+          </PijlKnop>
         </div>
       </section>
     </main>

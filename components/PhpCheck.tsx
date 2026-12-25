@@ -2,6 +2,7 @@
 
 // W-652: invoer en uitslag van de PHP-lekcheck. De meting zelf draait in
 // app/api/php-check/route.ts; de regels staan in lib/php-check.ts.
+import PijlKnop from '@/components/PijlKnop'
 import { useState } from 'react'
 import { Link } from '@/i18n/navigation'
 import type { PhpUitslag } from '@/lib/php-check'
@@ -179,12 +180,9 @@ export default function PhpCheck() {
               </p>
             )}
             {u.php && u.toon !== 'goed' && (
-              <a
-                href="#aanbod"
-                className="inline-flex mt-6 items-center gap-2 bg-accent text-white font-display font-bold text-[15px] px-6 py-3 rounded-lg transition-[filter] hover:brightness-110"
-              >
+              <PijlKnop href="#aanbod" className="mt-6">
                 Liever een site zonder PHP?
-              </a>
+              </PijlKnop>
             )}
           </div>
         )}
