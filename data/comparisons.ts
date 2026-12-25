@@ -71,7 +71,7 @@ Wil je alle drie de grote advertentiekanalen in een pakket en past je budget bij
 
 Daarna zetten we het fundament goed en beheren we actief, met signalen die dag en nacht meekijken, ook op ons eigen werk. Elke wijziging krijgt een naam, een moment en een reden, in een logboek waar je altijd in kunt kijken. Onder alles ligt een marketinggeheugen dat onthoudt wat werkte per seizoen en kanaal, zodat een volgende campagne niet bij nul begint.
 
-En het belangrijkste verschil: accounts, data en kennis blijven van jou, met een exit die vanaf dag een is ingebouwd.`,
+En het belangrijkste verschil: de accounts staan op jouw naam en je data blijft van jou.`,
     costs: `Aizy hanteert vaste pakketten (stand juli 2026): 199 euro per maand om zelf te draaien, 850 euro voor Google en Meta onder 2.000 euro advertentiebudget, 1.400 euro tot 5.000 euro budget, 1.850 euro daarboven, en maatwerk boven de 10.000 euro. Beheer begint dus bij 850 euro per maand.
 
 Stevin.AI begint bij 399 euro per maand, en volledig beheer is maatwerk na de diagnose. Geen verborgen marges op je mediabudget en geen instaptarief dat stiekem verdubbelt.
@@ -99,7 +99,7 @@ Een ding is opvallend en het is te controleren: op de publieke pagina's van Aizy
       },
       {
         question: 'Kan ik overstappen als het niet bevalt?',
-        answer: 'Dat hangt af van hoe het geregeld is. Controleer drie dingen: op wiens naam staan de advertentie-accounts, kun je je data exporteren, en wat is de opzegtermijn. Bij Stevin.AI staan de accounts vanaf dag een op jouw naam.',
+        answer: 'Dat hangt af van hoe het geregeld is. Controleer drie dingen: op wiens naam staan de advertentie-accounts, kun je je data exporteren, en wat is de opzegtermijn. Bij Stevin.AI kan het: de accounts staan vanaf dag een op jouw naam.',
       },
     ],
     publishedAt: '2026-07-25',
