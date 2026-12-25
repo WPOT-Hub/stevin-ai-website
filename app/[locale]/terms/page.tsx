@@ -105,6 +105,11 @@ function TermsDutch() {
           toegevoegd of onder een ander adres bereikbaar zijn. Door het platform te
           gebruiken accepteer je deze voorwaarden.
         </p>
+        <p className="mt-3">
+          Deze versie geldt voor overeenkomsten vanaf 25 december 2026. Gaf je eerder
+          akkoord, dan blijft de versie gelden die je toen accepteerde, tot wij een
+          wijziging aankondigen volgens artikel 12.
+        </p>
       </section>
 
       <section>
@@ -295,6 +300,11 @@ function TermsEnglish() {
           and bots. This list is illustrative and not limiting: the terms apply to
           the platform as a whole, including parts added later or reachable at a
           different address. By using the platform you accept these terms.
+        </p>
+        <p className="mt-3">
+          This version applies to agreements made on or after 25 December 2026. If you
+          agreed earlier, the version you accepted then remains in force until we
+          announce a change under article 12.
         </p>
       </section>
 

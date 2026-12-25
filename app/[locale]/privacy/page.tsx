@@ -76,9 +76,9 @@ function PrivacyDutch() {
       <section>
         <h2 className="text-xl font-semibold">Wie zijn wij</h2>
         <p>
-          Stevin.AI (&quot;Stevin&quot;) is een AI-platform geleverd door
-          Stevin.AI B.V., gevestigd in Breda. Wij helpen marketingteams en bureaus om
-          campagne-issues eerder te signaleren dan de reguliere rapportage doet.
+          Stevin.AI (&quot;Stevin&quot;) is een agentic agency: een bureau met een
+          eigen platform. Achter Stevin staat Stevin.AI B.V., gevestigd in Breda. Wij halen
+          klanten voor je binnen en bouwen agents die werk daaromheen doen.
         </p>
       </section>
 
@@ -148,7 +148,8 @@ function PrivacyDutch() {
           Account-gegevens bewaren wij zolang je een actief account hebt, plus 12 maanden na
           beeindiging voor administratieve en fiscale verplichtingen. Campagne-data wordt
           verwijderd binnen 60 dagen na het ontkoppelen van een platform of het opzeggen van
-          de dienst.
+          de dienst. Ben je voor 25 december 2026 klant geworden, dan geldt de termijn uit de
+          versie die je toen accepteerde.
         </p>
       </section>
 
@@ -285,9 +286,9 @@ function PrivacyEnglish() {
       <section>
         <h2 className="text-xl font-semibold">Who we are</h2>
         <p>
-          Stevin.AI (&quot;Stevin&quot;) is an AI platform operated by
-          Stevin.AI B.V., a company registered in Breda, the Netherlands. We help marketing teams and
-          agencies detect campaign issues earlier than regular reporting does.
+          Stevin.AI (&quot;Stevin&quot;) is an agentic agency: an agency with its
+          own platform. Stevin is operated by Stevin.AI B.V., registered in Breda, the
+          Netherlands. We win customers for you and build agents that do work around that.
         </p>
       </section>
 
@@ -300,8 +301,9 @@ function PrivacyEnglish() {
           </li>
           <li>
             <strong>Campaign and analytics data</strong>: only through OAuth integrations that
-            you initiate (Google Ads, Meta, GA4, etc.). We receive read access to campaign
-            metrics, no payment or billing information.
+            you initiate (Google Ads, Meta, GA4, etc.). For the platform we receive read access
+            to campaign metrics. If we also manage your campaigns, we receive the rights needed
+            to change them. We never receive credit card or payment details.
           </li>
           <li>
             <strong>Platform usage data</strong>: page visits, feature usage, timestamps, to
@@ -350,7 +352,9 @@ function PrivacyEnglish() {
         <p>
           We retain account data for as long as you have an active account, plus 12 months
           after termination for administrative and tax obligations. Campaign data is deleted
-          within 60 days after a platform is disconnected or the service is cancelled.
+          within 60 days after a platform is disconnected or the service is cancelled. If you
+          became a client before 25 December 2026, the period in the version you accepted
+          then applies.
         </p>
       </section>
 
