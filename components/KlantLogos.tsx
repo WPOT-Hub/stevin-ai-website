@@ -36,6 +36,11 @@
 // logo. kbs-laurentius.webp stond al op de Breda-pagina (officieel logo van
 // de school, transparant, groen); hier grijs zoals de rest. Tien logo's:
 // telefoon 2, 3, 3, tablet 5 en 5, desktop een regel zolang die past.
+// W-1062, 25 dec 2026: Aqua Hersteldienst erbij, op Koens verzoek.
+// - aqua-hersteldienst.webp: het logo dat wij maakten (projectmap
+//   klanten/aqua-nes/logo/aqua-hersteldienst-logo.png), lege rand eraf en
+//   verkleind naar 160 hoog, niet vervormd. Elf logo's: telefoon 2, 3, 2, 2,
+//   2, tablet 5 en 6.
 
 type Klant = { src: string; naam: string; h: number; o: number }
 
@@ -54,6 +59,7 @@ const KLANTEN: Klant[] = [
   { src: '/logos/klanten/autorijschool-bart.webp', naam: 'Autorijschool Bart', h: 40, o: 0.9 },
   { src: '/logos/klanten/rigo-bouw.webp', naam: 'Rigo Bouw', h: 42, o: 0.7 },
   { src: '/logos/klanten/sterker-witgoed.webp', naam: 'Sterker Witgoed', h: 44, o: 0.65 },
+  { src: '/logos/klanten/aqua-hersteldienst.webp', naam: 'Aqua Hersteldienst', h: 34, o: 0.75 },
   { src: '/logos/klanten/ecomy.webp', naam: 'Ecomy Energie', h: 25, o: 0.6 },
   { src: '/logos/klanten/kbs-laurentius.webp', naam: 'KBS Laurentius', h: 42, o: 0.95 },
 ]
@@ -82,8 +88,10 @@ export default function KlantLogos({ locale }: { locale: string }) {
             W-567, 17 okt: met negen logo's past een regel pas vanaf 1280 breed
             (samen ca. 790px logo plus 8 keer 40px ruimte). Daarom nu op een
             telefoon 2, 3, 2, 2, van tablet tot 1280 5 en 4, en vanaf xl een
-            regel. Breekpunt tussen is hier niet meer nodig. */}
-        <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-6 sm:gap-x-12 sm:gap-y-8 xl:gap-x-7">
+            regel. Breekpunt tussen is hier niet meer nodig.
+            W-1062, 25 dec: elf logo's passen niet op een regel (de laatste viel
+            alleen op de tweede). Daarom vanaf tablet overal 5 en 6. */}
+        <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-6 sm:gap-x-6 sm:gap-y-8 lg:gap-x-14">
           {KLANTEN.map((k, i) => [
             // eslint-disable-next-line @next/next/no-img-element
             <img
@@ -102,8 +110,8 @@ export default function KlantLogos({ locale }: { locale: string }) {
                 mixBlendMode: 'multiply',
               }}
             />,
-            (i === 1 || i === 6) && <span key={`breuk-${i}`} aria-hidden="true" className="h-0 basis-full sm:hidden" />,
-            i === 4 && <span key="breuk-4" aria-hidden="true" className="h-0 basis-full xl:hidden" />,
+            (i === 1 || i === 6 || i === 8) && <span key={`breuk-${i}`} aria-hidden="true" className="h-0 basis-full sm:hidden" />,
+            i === 4 && <span key="breuk-4" aria-hidden="true" className="h-0 basis-full" />,
           ])}
         </div>
       </div>

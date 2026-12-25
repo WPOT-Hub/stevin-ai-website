@@ -6,7 +6,7 @@ import type { Case } from '@/components/rethink/RethinkCase'
 // telden toen niet mee, dus een percentage zou deels de meting zelf meten).
 // Het gokpagina- en opruimverhaal staat in een aparte, verstopte case
 // (/case-studies/hans-gokpagina, noindex) waar onderaan naar verwezen wordt.
-// Citaat: Hans' eigen zin van de PS5-pagina, door Koen goedgekeurd (26 nov).
+// Citaat: de eerste twee zinnen van de tekst die Hans op 21 nov 2026 bevestigde (LOGBOEK), letterlijk (W-1062).
 // Cijfer (27 nov 2026, Koen: "bijna drie keer"): Google Ads API, account Hans, gelezen
 // 27 nov 2026 10:18, per conversieactie. 1 jul t/m 20 okt (112 dagen): formulier 23,
 // Telefoonklik 2, Mail klik 1, samen 26. 21 okt t/m 25 nov (36 dagen): formulier 16,
@@ -25,7 +25,7 @@ export const CASE: Case = {
   beeld: (
     <figure className="m-0 rounded-2xl border border-border bg-[#F3F6FA] p-8 sm:p-12">
       <blockquote className="m-0 font-display font-extrabold text-primary" style={{ fontSize: 'clamp(26px, 3.4vw, 40px)', lineHeight: 1.15, letterSpacing: '-0.02em' }}>
-        “Ik was al blij als er iemand een keer belde.”
+        “Ik was al blij als er iemand een keer belde. Nu zijn we weer offertes aan het maken.”
       </blockquote>
       <figcaption className="mt-5 text-[15px] text-[#5B6B85]">Hans, Hans Schepers Stoffering</figcaption>
     </figure>

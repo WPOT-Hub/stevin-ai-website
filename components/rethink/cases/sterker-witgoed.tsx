@@ -11,8 +11,8 @@ import type { Case } from '@/components/rethink/RethinkCase'
 // casepagina en de advertentieversie (/lp/case/...) dezelfde tekst tonen.
 export const CASE: Case = {
   eyebrow: 'Klantcase: Sterker Witgoed',
-  kop: '667 handelingen in acht weken.',
-  accent: 'Elk met bewijs vastgelegd.',
+  kop: 'Advertentiegeld ging naar de verkeerde klikken.',
+  accent: 'Dat hebben we rechtgezet.',
   knop: 'case_sterker_kop',
   lede: 'Sterker Witgoed verkoopt nieuw en refurbished witgoed in een webwinkel. Faysal betaalde elke maand veel aan advertenties en zag er te weinig voor terug. Wij keken eerst naar zijn winkel, niet naar Google: wat verkoopt hij echt, en welke klikken leveren niets op?',
   beeld: (
@@ -72,5 +72,5 @@ export const CASE: Case = {
 export const META = {
   path: '/case-studies/sterker-witgoed',
   title: 'Klantcase Sterker Witgoed',
-  description: 'Een webwinkel in witgoed kreeg elke handeling vastgelegd, een herstelde productfeed en een begeleide livegang.',
+  description: 'Refurbished apparaten stonden in Google als nieuw. Lees hoe we dat vonden en rechtzetten voor een webwinkel in witgoed.',
 }
