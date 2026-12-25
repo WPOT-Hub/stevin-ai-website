@@ -56,7 +56,7 @@ const KLEIN = [
   },
   {
     t: 'Waar je aan vastzit',
-    d: 'Betaal je per maand, dan zeg je per maand op. Je accounts staan op jouw naam. Ben je na de eerste maand niet tevreden, dan betaal je die maand niet.',
+    d: 'De eerste drie maanden liggen vast, daarna zeg je per maand op. Ben je na de eerste maand niet tevreden, dan betaal je die maand niet en stopt de opdracht. Je accounts staan op jouw naam.',
   },
 ]
 
@@ -144,11 +144,11 @@ const VRAGEN = [
   },
   {
     v: 'Van wie zijn de accounts en de data, en zit ik ergens aan vast?',
-    a: 'Van jou. Advertentieaccounts, Analytics en de koppelingen staan op naam van jouw bedrijf en jij houdt beheerdersrechten. Betaal je per maand, dan stop je wanneer je wilt. Je accounts en je data blijven van jou.',
+    a: 'Van jou. Advertentieaccounts, Analytics en de koppelingen staan op naam van jouw bedrijf en jij houdt beheerdersrechten. De eerste drie maanden liggen vast, daarna zeg je per maand op. Je accounts en je data blijven van jou.',
   },
   {
     v: 'Is een groot bureau met veel reviews niet veiliger?',
-    a: 'Reviews zeggen hoe tevreden klanten zijn. Ze zeggen niet wie er aan jouw account werkt. Vraag dat bij elk bureau, en vraag ook wat je terugziet en hoe snel je kunt stoppen. Bij ons werk je met de mensen die het bouwen en zie je elke handeling in je logboek. Betaal je per maand, dan zeg je per maand op.',
+    a: 'Reviews zeggen hoe tevreden klanten zijn. Ze zeggen niet wie er aan jouw account werkt. Vraag dat bij elk bureau, en vraag ook wat je terugziet en hoe snel je kunt stoppen. Bij ons werk je met de mensen die het bouwen en zie je elke handeling in je logboek. De eerste drie maanden liggen vast, daarna zeg je per maand op.',
   },
   {
     v: 'Wat kost het?',

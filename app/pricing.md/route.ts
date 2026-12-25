@@ -64,6 +64,10 @@ Vanaf €399 per maand, excl. btw, bij jaarbetaling. €499 als je per maand bet
 - Een klus toch door ons? Dan hoor je de prijs vooraf.
 - Terug naar het bureau kan altijd.
 
+## Looptijd en garantie
+
+Doen wij het voor je, dan liggen de eerste drie maanden vast. Daarna zeg je per maand op. Ben je na de eerste maand niet tevreden, dan betaal je die maand niet en stopt de opdracht. De opstart krijg je niet terug.
+
 ## Je prijs groeit niet mee met je advertentiebudget
 
 Je budget zegt weinig over hoeveel werk het is. Een campagne van 2.000 euro kan lastiger zijn dan een van 10.000. Wij rekenen naar het werk dat er ligt, niet naar je budget. Wat je bij Google en Meta uitgeeft, gaat naar Google en Meta.
