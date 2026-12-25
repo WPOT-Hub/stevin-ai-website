@@ -100,7 +100,7 @@ export default function RethinkLeadopvolging({ kop, accent }: { kop: string; acc
             AI op de juiste manier is juist klantvriendelijk.
           </p>
           <p className={`m-0 mt-5 max-w-[720px] ${tekst}`}>
-            Iedereen vindt het normaal dat je na 23:00 een storing niet meer doorbelt. Toch fijn als jouw klant dan geholpen wordt. Op zo&apos;n
+            Het is 22:21 en de ketel van je klant valt uit. Toch fijn als hij dan meteen een afspraak kan maken. Op zo&apos;n
             moment is AI klantvriendelijk, en gaat je dure aanvraag niet verloren. Grote bedrijven automatiseren hun aftersales al jaren. Nu kun
             jij dat ook.
           </p>
