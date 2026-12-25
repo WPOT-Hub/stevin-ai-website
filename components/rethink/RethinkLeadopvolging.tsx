@@ -72,7 +72,7 @@ const VRAGEN = [
   },
   {
     v: 'Kan ik het zelf proberen?',
-    a: 'Ja, met ons eigen systeem. Bel +31 76 201 0000 en praat met de telefoonassistent. Stel een vraag in de chat op deze site. Of stuur een appje naar hetzelfde nummer.',
+    a: 'Ja, met ons eigen systeem. Stuur een appje naar +31 76 201 0000 en plan een kennismaking. Of stel een vraag in de chat op deze site.',
   },
 ]
 
@@ -100,7 +100,7 @@ export default function RethinkLeadopvolging({ kop, accent }: { kop: string; acc
             AI op de juiste manier is juist klantvriendelijk.
           </p>
           <p className={`m-0 mt-5 max-w-[720px] ${tekst}`}>
-            Het is 22:21 en de ketel van je klant valt uit. Toch fijn als hij dan meteen een afspraak kan maken. Op zo&apos;n
+            Het is 22:21 en de ketel van je klant valt uit. Toch fijn als je klant dan meteen een afspraak kan maken. Op zo&apos;n
             moment is AI klantvriendelijk, en gaat je dure aanvraag niet verloren. Grote bedrijven automatiseren hun aftersales al jaren. Nu kun
             jij dat ook.
           </p>
@@ -141,17 +141,14 @@ export default function RethinkLeadopvolging({ kop, accent }: { kop: string; acc
             Probeer het zelf
           </h2>
           <p className={`m-0 mt-5 max-w-[680px] ${tekst}`}>
-            Dit werkt bij ons net zo. Hoor en lees zelf wat een beller of bezoeker meemaakt.
+            Dit werkt bij ons net zo. Stuur een appje en plan meteen een kennismaking, ook &apos;s avonds.
           </p>
           <p className="m-0 mt-6 flex flex-wrap gap-x-8 gap-y-3 text-[16px]">
-            <a href="tel:+31762010000" className="text-accent underline underline-offset-4 transition-colors hover:text-accent-dark">
-              Bel +31 76 201 0000
-            </a>
             <a
               href="https://wa.me/31762010000?text=Hoi%2C%20ik%20kom%20van%20de%20pagina%20leadopvolging%20op%20stevin.ai."
               className="text-accent underline underline-offset-4 transition-colors hover:text-accent-dark"
             >
-              Stuur een appje
+              Stuur een appje naar +31 76 201 0000
             </a>
             <span className="text-[#2A3A54]">Of stel een vraag in de chat op deze site.</span>
           </p>

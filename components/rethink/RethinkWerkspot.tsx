@@ -58,7 +58,7 @@ export default function RethinkWerkspot({ branche }: { branche: Branche }) {
     },
     {
       v: 'Wat als het niet werkt?',
-      a: 'Dan betaal je na de eerste maand niet voor die maand. Het maandbedrag van de eerste maand, niet de opstartkosten en niet het advertentiebudget. Stoppen kan altijd en je neemt je accounts en data mee, want die staan op jouw naam.',
+      a: 'Dan betaal je na de eerste maand niet voor die maand. Het maandbedrag van de eerste maand, niet de opstartkosten en niet het advertentiebudget. Je accounts staan op jouw naam.',
     },
     {
       v: 'Waarom zouden jullie dit voor mij doen?',
