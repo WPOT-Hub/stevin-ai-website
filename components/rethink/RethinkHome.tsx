@@ -1,6 +1,6 @@
 import PijlKnop from '@/components/PijlKnop'
 import { Link } from '@/i18n/navigation'
-import { KlantRij } from '@/components/KlantLogos'
+import KlantWissel from './KlantWissel'
 import { KOPPELING_LIVE } from './RethinkIntegraties'
 import RouteReis, { type Halte } from './RouteReis'
 import { Garantie, tekst } from './RethinkBlokken'
@@ -134,9 +134,9 @@ export default function RethinkHome() {
 
       <section className="bg-white px-6 pt-28 sm:pt-40" aria-label="Klanten en koppelingen">
         <div className="mx-auto max-w-[1152px]">
-          <KlantRij />
+          <KlantWissel />
           <p
-            className="m-0 mt-20 max-w-[820px] font-display font-medium leading-[1.4] text-primary sm:mt-28"
+            className="m-0 mt-16 max-w-[820px] font-display font-medium leading-[1.4] text-primary sm:mt-28"
             style={{ fontSize: 'clamp(21px, 2.2vw, 29px)' }}
           >
             Je hoeft niets te vervangen. We verbinden wat je al gebruikt.{' '}
