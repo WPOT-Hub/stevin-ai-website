@@ -1,9 +1,9 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { Pause, Play } from 'lucide-react'
 import StevinUniversum, { HERINNERINGEN } from './StevinUniversum'
 import { ADVISOR, BREIN, BRONNEN, METINGEN, type BronId } from './netwerk'
+import BewegingKnop, { useBeweging } from './BewegingKnop'
 import { pushDataLayerEvent } from '@/lib/datalayer'
 
 /**
@@ -23,20 +23,11 @@ import { pushDataLayerEvent } from '@/lib/datalayer'
 
 export type Kies = BronId | 'brein' | 'advisor'
 
-// Pauzeknop voor alle beweging die vanzelf loopt (WCAG 2.2.2): het brein, de
-// logoband en de watermerken. CSS en de lus van het brein lezen het attribuut.
-// Een klein icoon in een hoek van het breinvlak, geen tekstknop in de hero.
-const BEWEGING_SLEUTEL = 'stevin_beweging'
-function zetBewegingAttribuut(uit: boolean) {
-  if (uit) document.documentElement.dataset.beweging = 'uit'
-  else delete document.documentElement.dataset.beweging
-}
-
 // Tekst en brein naast elkaar: vanaf 900px breed in een liggend venster.
 // Daaronder, en op een staande tablet, staat alles onder elkaar. Dezelfde
 // voorwaarde staat als variant zij in app/globals.css (Koen, 11 okt: rond
 // 980 breed hing het brein in een lege vlakte).
-const ZIJ = '(min-width: 900px) and (min-aspect-ratio: 1/1)'
+export const ZIJ = '(min-width: 900px) and (min-aspect-ratio: 1/1)'
 
 // Plek en maat van het brein naast de tekst, uit wat er echt staat. De bol
 // heeft straal 240 in eigen eenheden; StevinUniversum rekent met
@@ -54,7 +45,7 @@ const ZIJ = '(min-width: 900px) and (min-aspect-ratio: 1/1)'
 //     Anders liepen bronlabels en grote stippen tijdens het draaien onder de
 //     kop en de knoppen door: gemeten 11 okt, in 60 seconden ongeveer 36
 //     procent van de tijd op 980, 31 op 1024 en 7 op 1180.
-function breinNaastTekst(W: number, H: number, rand: number) {
+export function breinNaastTekst(W: number, H: number, rand: number) {
   const R0 = 240
   const deel = 0.72 + 0.4 * Math.min(1, Math.max(0, (1280 - W) / 300))
   const k = Math.max(0.6, Math.min((Math.min(H, 1180) / 620) * 0.92, (W - rand - 95) / ((deel + 1.04) * R0)))
@@ -112,27 +103,7 @@ export default function HeroUniversum({
     return () => mq.removeEventListener('change', zet)
   }, [])
 
-  const [bewegingUit, setBewegingUit] = useState(false)
-  useEffect(() => {
-    try {
-      if (window.localStorage.getItem(BEWEGING_SLEUTEL) === 'uit') {
-        zetBewegingAttribuut(true)
-        setBewegingUit(true)
-      }
-    } catch {
-      /* opslag geblokkeerd: dan staat beweging gewoon aan */
-    }
-  }, [])
-  const wisselBeweging = () => {
-    const uit = !bewegingUit
-    setBewegingUit(uit)
-    zetBewegingAttribuut(uit)
-    try {
-      window.localStorage.setItem(BEWEGING_SLEUTEL, uit ? 'uit' : 'aan')
-    } catch {
-      /* opslag geblokkeerd: de keuze geldt dan alleen voor deze pagina */
-    }
-  }
+  const { bewegingUit, wisselBeweging } = useBeweging()
 
   // demo_node alleen bij kiezen, niet als je dezelfde knop nog eens indrukt
   // om hem uit te zetten.
@@ -197,17 +168,7 @@ export default function HeroUniversum({
   const gekozen = alle.find((n) => n.id === focus)
   const gekozenHerinnering = herinnering != null ? HERINNERINGEN[herinnering] : null
 
-  const pauzeKnop = (plek: string) => (
-    <button
-      type="button"
-      onClick={wisselBeweging}
-      aria-label={bewegingUit ? 'Beweging aan' : 'Beweging uit'}
-      title={bewegingUit ? 'Beweging aan' : 'Beweging uit'}
-      className={`pointer-events-auto absolute h-8 w-8 place-items-center rounded-full text-white/50 transition-colors hover:bg-white/10 hover:text-white focus-visible:text-white ${plek}`}
-    >
-      {bewegingUit ? <Play size={16} aria-hidden="true" /> : <Pause size={16} aria-hidden="true" />}
-    </button>
-  )
+  const pauzeKnop = (plek: string) => <BewegingKnop uit={bewegingUit} onWissel={wisselBeweging} plek={plek} />
 
   // Naast elkaar: plek en maat van het brein, en daarop de gloed erachter en
   // het donkere verloop over de tekst. Voor de eerste meting de oude waarden.
