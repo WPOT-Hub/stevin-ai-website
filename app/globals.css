@@ -776,6 +776,14 @@ body:has(.usp-balk) .shell-main { padding-top: 104px; }
   .vraagbot-tik { animation: vraagbot-tik 0.7s ease-in-out 1; }
 }
 
+/* Homepage op telefoon: de chatknop is een rond icoon in de hoek, anders ligt
+   hij over de kop van de route (W-1076, gezien op de live pagina 26 dec). */
+@media (max-width: 639px) {
+  body:has(.route-reis) .vraagbot-knop { bottom: 16px; width: 52px; height: 52px; padding: 0; justify-content: center; }
+  body:has(.route-reis) .vraagbot-knop svg { width: 22px; height: 22px; }
+  body:has(.route-reis) .vraagbot-label { display: none; }
+}
+
 /* De knop van stevin.ai: tekst, pijl en blauwe streep (components/PijlKnop.tsx,
    W-1063 en W-1068). Het tikvlak is minstens 44px hoog, de streep zit dichter
    op de tekst. In de kop valt de pijl onder 360 breed weg, anders raakt de knop
