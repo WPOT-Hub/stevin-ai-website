@@ -41,7 +41,7 @@
 //   naar 160 hoog, niet vervormd. Elf logo's: telefoon 2, 3, 2, 2, 2, vanaf
 //   768 breed 5 en 6.
 
-type Klant = { src: string; naam: string; h: number; o: number }
+export type Klant = { src: string; naam: string; h: number; o: number }
 
 // Hoogte EN dekking per logo met de hand gezet. Optisch even zwaar is iets
 // anders dan even veel pixels: Tonissteiner is zwart en breed en drukt de rij
@@ -49,7 +49,7 @@ type Klant = { src: string; naam: string; h: number; o: number }
 // woordmerk lager en lichter, en het grijze beeldmerk hoger en voller.
 // mix-blend-mode multiply haalt de witte achtergrond uit de bestanden die er
 // een hebben (Parrhesia), zonder de originelen te bewerken.
-const KLANTEN: Klant[] = [
+export const KLANTEN: Klant[] = [
   { src: '/logos/klanten/antwerp-drone-company.webp', naam: 'Antwerp Drone Company', h: 44, o: 1 },
   { src: '/logos/klanten/tonissteiner.svg', naam: 'Tonissteiner', h: 23, o: 0.62 },
   { src: '/logos/klanten/parrhesia.webp', naam: 'Parrhesia', h: 40, o: 0.82 },
@@ -68,7 +68,7 @@ const COPY = {
   en: { label: 'Companies we work for' },
 } as const
 
-function Logo({ src, naam, h, o }: Klant) {
+export function Logo({ src, naam, h, o }: Klant) {
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
@@ -76,27 +76,8 @@ function Logo({ src, naam, h, o }: Klant) {
       alt={naam}
       loading="lazy"
       decoding="async"
-      style={{ height: `${h}px`, width: 'auto', maxWidth: '170px', objectFit: 'contain', filter: 'grayscale(1)', opacity: o, mixBlendMode: 'multiply' }}
+      style={{ height: `${h}px`, width: 'auto', maxWidth: 'min(170px, 100%)', objectFit: 'contain', filter: 'grayscale(1)', opacity: o, mixBlendMode: 'multiply' }}
     />
-  )
-}
-
-// Vijf logo's op de homepage in plaats van elf (W-1076, Koen 26 dec 2026: "Ik
-// wil ook vooral rust"). De volledige strook staat op de andere pagina's.
-const VIJF = ['Hans Schepers Stoffering', 'Sterker Witgoed', 'Tonissteiner', 'Ecomy Energie', 'Aqua Hersteldienst']
-
-export function KlantRij() {
-  return (
-    <ul className="m-0 flex list-none flex-wrap items-center justify-center gap-x-10 gap-y-8 p-0 lg:justify-between">
-      {VIJF.map((naam) => KLANTEN.find((k) => k.naam === naam)).map(
-        (k) =>
-          k && (
-            <li key={k.src}>
-              <Logo {...k} />
-            </li>
-          ),
-      )}
-    </ul>
   )
 }
 

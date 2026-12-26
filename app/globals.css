@@ -776,6 +776,17 @@ body:has(.usp-balk) .shell-main { padding-top: 104px; }
   .vraagbot-tik { animation: vraagbot-tik 0.7s ease-in-out 1; }
 }
 
+/* Klantlogo's op de homepage: twee blokken schuiven over het vak terwijl het
+   logo eronder wisselt (components/rethink/KlantWissel.tsx). Halverwege staan
+   ze even stil en is het vak helemaal dicht. */
+@keyframes klant-veeg {
+  0% { transform: translateX(-102%); }
+  44%, 56% { transform: translateX(0); }
+  100% { transform: translateX(102%); }
+}
+.klant-veeg { animation: klant-veeg 1100ms cubic-bezier(0.65, 0, 0.35, 1) both; }
+.klant-veeg-terug { animation-direction: reverse; }
+
 /* Homepage op telefoon: de chatknop is een rond icoon in de hoek, anders ligt
    hij over de kop van de route (W-1076, gezien op de live pagina 26 dec). */
 @media (max-width: 639px) {
