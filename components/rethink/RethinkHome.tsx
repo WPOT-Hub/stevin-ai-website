@@ -58,7 +58,7 @@ const HALTES: Halte[] = [
     // Koen, 26 dec 2026: "Bestaande klanten onderhouden moet er nog bij" en
     // "We stimuleren herhaalaankoop en ambassadeurs".
     bron: 'klantgegevens',
-    kop: 'Hij komt terug.\nEn neemt iemand mee.',
+    kop: 'Hij komt terug.\nEn neemt\niemand mee.',
     tekst:
       'Wie tevreden is, koopt nog eens en vertelt het aan zijn buurman. Je agent vraagt om een review en laat iets horen als het tijd is voor onderhoud.',
   },
