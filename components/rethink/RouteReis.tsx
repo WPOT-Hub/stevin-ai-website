@@ -90,7 +90,7 @@ export default function RouteReis({ begin, haltes }: { begin: ReactNode; haltes:
   const focus = huidig >= 0 ? haltes[huidig].bron : null
 
   return (
-    <section className="relative -mt-[72px] bg-primary text-white">
+    <section className="route-reis relative -mt-[72px] bg-primary text-white">
       <div
         ref={vlakRef}
         className="sticky top-0 z-[2] h-[54svh] overflow-hidden bg-[linear-gradient(var(--color-primary)_96%,transparent)] zij:z-0 zij:h-[100svh] zij:bg-none"
