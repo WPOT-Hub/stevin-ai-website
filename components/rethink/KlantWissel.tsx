@@ -69,6 +69,8 @@ export default function KlantWissel() {
       // Eerst laden, dan pas vegen: anders laat de veeg een leeg vak achter.
       const geladen = await Promise.all(nieuw.map(laadt))
       if (gestopt) return
+      // Tijdens het laden kan beweging zijn uitgezet of de rij uit beeld zijn.
+      if (!mag()) return plan(PAUZE, wissel)
       if (geladen.includes(false)) {
         // Wat niet laadt sluit achteraan, de volgende ronde proberen we verder.
         nieuw.forEach((k, i) => {
