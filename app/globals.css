@@ -55,7 +55,7 @@
 
 @theme {
   /* W-535: extra breekpunt op 900px (tussen md en lg), voor blokken die vanaf
-     daar naast elkaar gaan staan zoals de hero (KlantLogos, ScrollStappen).
+     daar naast elkaar gaan staan zoals de hero (KlantLogos).
      Als echt breekpunt staat het in de goede volgorde tussen sm, md en lg;
      een losse min-[900px] kwam in de CSS voor sm: en verloor daarvan. */
   --breakpoint-tussen: 56.25rem;
@@ -686,10 +686,8 @@ section {
 .su-lw[data-knoop] { cursor: pointer; }
 .su-ademen { animation: sn-halo 3.2s ease-in-out infinite; }
 .su-brein[data-aan="1"] .su-ademen { animation-duration: 1.2s; }
-/* Ook gebruikt in ScrollStappen. */
-.su-puls { animation: sn-puls 1.6s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) {
-  .su-ademen, .su-puls { animation: none; }
+  .su-ademen { animation: none; }
 }
 .su-geheugen .su-stip { fill: #3D8EFF; fill-opacity: .85; pointer-events: none; }
 .su-geheugen .su-stip[data-aan="1"] { fill: #FFFFFF; }
@@ -703,21 +701,6 @@ section {
 }
 .su-kaart { transition: opacity .2s ease; will-change: transform; }
 .su-knoop[data-knoop] { cursor: pointer; }
-
-/* W-535: logo-band, twee rijen die langzaam voorbij schuiven. */
-.lb-rij { mask-image: linear-gradient(90deg, transparent 0, #000 6%, #000 94%, transparent 100%); -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 6%, #000 94%, transparent 100%); }
-.lb-spoor { animation: lb-schuif 46s linear infinite; }
-.lb-terug { animation-direction: reverse; animation-duration: 52s; }
-.lb-band:hover .lb-spoor, .lb-band:active .lb-spoor { animation-play-state: paused; }
-/* Een kopie plus een tussenruimte (12px) verder: een derde van het spoor plus
-   een derde van de tussenruimte. Drie kopieen, zie RethinkHome.tsx. */
-@keyframes lb-schuif { from { transform: translateX(0); } to { transform: translateX(calc(-100% / 3 - 4px)); } }
-@media (prefers-reduced-motion: reduce) {
-  .lb-spoor { animation: none; flex-wrap: wrap; width: auto; }
-  .lb-spoor > ul + ul { display: none; }
-  .lb-spoor > ul { flex-wrap: wrap; }
-  .lb-rij { mask-image: none; -webkit-mask-image: none; padding: 0 24px; }
-}
 
 /* W-535: op een telefoon worden lange lijsten een rij kaarten om doorheen te
    vegen, met de volgende half in beeld (Koen, 11 okt: "erg veel ruimte").
@@ -746,20 +729,11 @@ section {
 @media (prefers-reduced-motion: reduce) { .vc-stip { animation: none; } }
 .vc-cursor { animation: vc-cursor 1s steps(1) infinite; }
 @keyframes vc-cursor { 50% { opacity: 0; } }
-/* W-535: de sectie van de vraagdemo knipt het watermerk af zonder zelf een
-   scrollvlak te worden (overflow: hidden doet dat wel), zodat het paneel kan
-   vaststaan. Oudere browsers zonder clip houden hidden; VraagChat zet dan
-   niets vast. */
-.vc-klem { overflow: hidden; }
-@supports (overflow: clip) { .vc-klem { overflow: clip; } }
-
 /* W-535: de knop Beweging uit in de hero zet data-beweging="uit" op html en
    zet alles stil wat vanzelf blijft bewegen (WCAG 2.2.2). Het brein leest
    hetzelfde attribuut in zijn animatielus. */
-[data-beweging="uit"] .lb-spoor,
 [data-beweging="uit"] .nw-zweef,
-[data-beweging="uit"] .su-ademen,
-[data-beweging="uit"] .su-puls { animation-play-state: paused; }
+[data-beweging="uit"] .su-ademen { animation-play-state: paused; }
 
 /* Tabel in een Journal-stuk: leesbaar op mobiel, scrolt zijwaarts als hij te breed is. */
 .journal-body table {

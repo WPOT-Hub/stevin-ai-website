@@ -77,6 +77,9 @@ interface Props {
   /** Strook links (px) waar geen wisselend herinneringslabel begint, omdat
    * daar de tekst van de hero over het beeld ligt. */
   vrijLinks?: number
+  /** Alleen beeld bij een verhaal ernaast (de route op de homepage): geen
+   * kaartje bij de gekozen bron, en er schuift niets vanzelf in beeld. */
+  zonderKaart?: boolean
 }
 
 // Een wisselend herinneringslabel staat zo lang in beeld (ms), en na het
@@ -501,6 +504,7 @@ export default function StevinUniversum({
   onKiesHerinnering,
   vrijBoven = 0,
   vrijLinks = 0,
+  zonderKaart = false,
 }: Props) {
   const { knopen, lijnen, ketenVan } = useMemo(bouwKnopen, [])
   const wrapRef = useRef<HTMLDivElement>(null)
@@ -667,10 +671,10 @@ export default function StevinUniversum({
     const i = knopen.findIndex((k) => k.soort === 'hub' && k.hub === focus)
     if (i < 0 || gekozenRef.current === i) return
     setGekozen(i)
-    if (!afgeweken.current) return
+    if (zonderKaart || !afgeweken.current) return
     const id = window.setTimeout(() => kaartRef.current?.scrollIntoView({ block: 'nearest' }), 80)
     return () => window.clearTimeout(id)
-  }, [focus, knopen])
+  }, [focus, knopen, zonderKaart])
 
   // Kiest de ouder iets anders (een knop), dan gaat een open kaartje dat daar
   // niet bij hoort dicht. Anders lichten er twee nodes op en zeggen kaartje en
@@ -1689,7 +1693,7 @@ export default function StevinUniversum({
   }, [])
 
   const kaartInhoud = (() => {
-    if (gekozen == null) return null
+    if (zonderKaart || gekozen == null) return null
     const n = knopen[gekozen]
     if (n.soort === 'geheugen' && n.herinnering != null) {
       const h = HERINNERINGEN[n.herinnering]

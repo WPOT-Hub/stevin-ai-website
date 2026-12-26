@@ -68,6 +68,38 @@ const COPY = {
   en: { label: 'Companies we work for' },
 } as const
 
+function Logo({ src, naam, h, o }: Klant) {
+  return (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src={src}
+      alt={naam}
+      loading="lazy"
+      decoding="async"
+      style={{ height: `${h}px`, width: 'auto', maxWidth: '170px', objectFit: 'contain', filter: 'grayscale(1)', opacity: o, mixBlendMode: 'multiply' }}
+    />
+  )
+}
+
+// Vijf logo's op de homepage in plaats van elf (W-1076, Koen 26 dec 2026: "Ik
+// wil ook vooral rust"). De volledige strook staat op de andere pagina's.
+const VIJF = ['Hans Schepers Stoffering', 'Sterker Witgoed', 'Tonissteiner', 'Ecomy Energie', 'Aqua Hersteldienst']
+
+export function KlantRij() {
+  return (
+    <ul className="m-0 flex list-none flex-wrap items-center justify-center gap-x-10 gap-y-8 p-0 lg:justify-between">
+      {VIJF.map((naam) => KLANTEN.find((k) => k.naam === naam)).map(
+        (k) =>
+          k && (
+            <li key={k.src}>
+              <Logo {...k} />
+            </li>
+          ),
+      )}
+    </ul>
+  )
+}
+
 export default function KlantLogos({ locale }: { locale: string }) {
   const c = COPY[locale === 'en' ? 'en' : 'nl']
 
@@ -92,23 +124,7 @@ export default function KlantLogos({ locale }: { locale: string }) {
             alleen op de tweede). Daarom vanaf tablet overal 5 en 6. */}
         <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-6 sm:gap-x-6 sm:gap-y-8 lg:gap-x-14">
           {KLANTEN.map((k, i) => [
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
-              key={k.src}
-              src={k.src}
-              alt={k.naam}
-              loading="lazy"
-              decoding="async"
-              style={{
-                height: `${k.h}px`,
-                width: 'auto',
-                maxWidth: '170px',
-                objectFit: 'contain',
-                filter: 'grayscale(1)',
-                opacity: k.o,
-                mixBlendMode: 'multiply',
-              }}
-            />,
+            <Logo key={k.src} {...k} />,
             (i === 1 || i === 6 || i === 8) && <span key={`breuk-${i}`} aria-hidden="true" className="h-0 basis-full md:hidden" />,
             i === 4 && <span key="breuk-4" aria-hidden="true" className="h-0 basis-full" />,
           ])}
