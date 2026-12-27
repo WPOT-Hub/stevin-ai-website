@@ -757,7 +757,7 @@ section {
 .journal-body tbody th { font-weight: 600; }
 
 /* USP-balk (W-962): op mobiel een punt tegelijk, vanaf lg alle vier vast. */
-@keyframes usp-wissel { 0% { opacity: 0; } 4% { opacity: 1; } 22% { opacity: 1; } 26% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes usp-wissel { 0% { opacity: 0; } 4% { opacity: 1; } 21% { opacity: 1; } 25% { opacity: 0; } 100% { opacity: 0; } }
 @media (max-width: 1023px) {
   .usp-punt { opacity: 0; animation: usp-wissel 14s linear infinite; animation-delay: calc(var(--usp-i) * 3.5s); }
 }

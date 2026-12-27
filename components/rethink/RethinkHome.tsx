@@ -207,16 +207,16 @@ export default function RethinkHome() {
       <section id="kennismaken" className="scroll-mt-24 bg-primary px-6 py-28 text-white sm:py-44">
         <div className="mx-auto max-w-[1152px]">
           <h2 className="m-0 max-w-[12ch] kop text-white" style={{ fontSize: 'clamp(min(40px, 10.8vw), 7vw, 104px)' }}>
-            Waar raakt hij bij jou kwijt?
+            Waar loop jij opdrachten mis?
           </h2>
           <p className="m-0 mt-8 max-w-[520px] text-[19px] leading-[1.55] text-white/80">
-            In een half uur lopen we de route samen na. Past het niet, dan zeggen we dat ook.
+            We nemen er een half uur de tijd voor en kijken samen waar het beter kan. Kunnen we niets voor je doen, dan zeggen we dat eerlijk.
           </p>
           <div className="mt-8">
             <Kennismaken cta="kennismaking" />
           </div>
           <p className="m-0 mt-12 text-[16px] leading-[1.6] text-white/70">
-            Liever langskomen? We zijn een{' '}
+            Liever langskomen? Dat kan bij ons{' '}
             <Link
               href="/marketingbureau-breda"
               data-cta="home_breda"
