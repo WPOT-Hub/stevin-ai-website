@@ -86,7 +86,7 @@ function OokBouwen() {
         </h2>
         <div className={`grid max-w-[560px] gap-6 ${tekst}`}>
           <p className="m-0">
-            Zit je &rsquo;s avonds nog offertes te typen of bonnetjes uit te zoeken? We bouwen een agent die dat werk voor je klaarzet. Jij
+            Zit je &rsquo;s avonds nog planningen te maken of bonnetjes uit te zoeken? We bouwen een agent die dat werk voor je klaarzet. Jij
             kijkt het na en beslist.
           </p>
           <p className="m-0">
