@@ -4,6 +4,11 @@
     "wat-kost-google-ads-uitbesteden",
     "wat-is-marketing-intelligence"
   ],
+  "ai-buiten-marketing-gebruiken": [
+    "gemiste-aanvragen-nakijken",
+    "wie-is-eigenaar-van-je-domeinnaam",
+    "je-klantgegevens-staan-op-meer-plekken-dan-je-denkt"
+  ],
   "ai-tool-werkt-echt-holdout-bureau": [
     "chatgpt-wordt-advertentieplatform",
     "mmm-attributie-incrementality-welke-meet-wat",
@@ -17,7 +22,7 @@
   "autonome-agents-90-dagen": [
     "ai-tool-werkt-echt-holdout-bureau",
     "last-click-is-een-gewoonte",
-    "wie-is-eigenaar-van-je-domeinnaam"
+    "ai-buiten-marketing-gebruiken"
   ],
   "beste-transcriptietool-2026": [
     "google-ads-conversies-meten",
@@ -41,48 +46,53 @@
   ],
   "chatgpt-wordt-advertentieplatform": [
     "zichtbaar-in-ai-antwoorden-aeo-geo",
-    "wat-kost-google-ads-uitbesteden",
-    "google-shopping-verwijderd-uit-europa"
+    "wat-kost-een-gewonnen-opdracht",
+    "wat-kost-google-ads-uitbesteden"
   ],
   "crm-koppelen-aan-je-website": [
     "leadformulier-dat-echte-aanvragen-oplevert",
     "wat-is-first-party-data",
-    "wat-is-marketing-intelligence"
+    "wat-kost-een-gewonnen-opdracht"
   ],
   "derde-php-lek-controleer-je-website": [
     "wordpress-in-2026-voorbij-of-veiliger",
-    "bitcoin-quantumcomputers-beveiliging",
-    "wie-is-eigenaar-van-je-advertentiedata"
+    "server-side-meten-wanneer-nodig",
+    "bitcoin-quantumcomputers-beveiliging"
+  ],
+  "gemiste-aanvragen-nakijken": [
+    "ai-buiten-marketing-gebruiken",
+    "meta-product-browsing-standaard-aan-28-oktober",
+    "wie-is-eigenaar-van-je-domeinnaam"
   ],
   "google-ads-conversies-meten": [
+    "wat-kost-een-gewonnen-opdracht",
     "wat-kost-google-ads-uitbesteden",
-    "wat-is-first-party-data",
     "beste-transcriptietool-2026"
   ],
   "google-ads-introduceert-ingebouwd-lead-management-dashboard": [
     "google-ads-kanaalprioriteit-display-search-partners",
-    "bureau-geen-toegang-advertentieaccount",
-    "wat-kost-google-ads-uitbesteden"
+    "wat-kost-een-gewonnen-opdracht",
+    "bureau-geen-toegang-advertentieaccount"
   ],
   "google-ads-kanaalprioriteit-display-search-partners": [
     "google-ads-introduceert-ingebouwd-lead-management-dashboard",
-    "google-ads-conversies-meten",
-    "google-shopping-verwijderd-uit-europa"
+    "wat-kost-een-gewonnen-opdracht",
+    "google-ads-conversies-meten"
   ],
   "google-bedrijfsprofiel-minder-vertoningen-europa": [
     "google-shopping-verwijderd-uit-europa",
-    "chatgpt-wordt-advertentieplatform",
-    "wat-is-marketing-intelligence"
+    "wat-kost-een-gewonnen-opdracht",
+    "chatgpt-wordt-advertentieplatform"
   ],
   "google-shopping-verwijderd-uit-europa": [
     "wat-is-feed-management",
     "zoektrends-2026-energie-groeit",
-    "google-ads-kanaalprioriteit-display-search-partners"
+    "google-bedrijfsprofiel-minder-vertoningen-europa"
   ],
   "je-klantgegevens-staan-op-meer-plekken-dan-je-denkt": [
+    "ai-buiten-marketing-gebruiken",
     "wat-is-first-party-data",
-    "wie-is-eigenaar-van-je-domeinnaam",
-    "crm-koppelen-aan-je-website"
+    "wie-is-eigenaar-van-je-domeinnaam"
   ],
   "last-click-is-een-gewoonte": [
     "mmm-is-een-hypothese",
@@ -92,7 +102,7 @@
   "leadformulier-dat-echte-aanvragen-oplevert": [
     "crm-koppelen-aan-je-website",
     "google-ads-conversies-meten",
-    "google-bedrijfsprofiel-minder-vertoningen-europa"
+    "gemiste-aanvragen-nakijken"
   ],
   "lecun-miljard-tegen-het-taalmodel": [
     "wie-is-eigenaar-van-je-advertentiedata",
@@ -102,12 +112,12 @@
   "meta-invoert-onzichtbare-watermerken-voor-ai-content": [
     "meta-product-browsing-standaard-aan-28-oktober",
     "bureau-geen-toegang-advertentieaccount",
-    "google-ads-introduceert-ingebouwd-lead-management-dashboard"
+    "gemiste-aanvragen-nakijken"
   ],
   "meta-product-browsing-standaard-aan-28-oktober": [
     "meta-invoert-onzichtbare-watermerken-voor-ai-content",
-    "wat-kost-google-ads-uitbesteden",
-    "wie-is-eigenaar-van-je-advertentiedata"
+    "gemiste-aanvragen-nakijken",
+    "wat-kost-google-ads-uitbesteden"
   ],
   "mmm-attributie-incrementality-welke-meet-wat": [
     "mmm-is-een-hypothese",
@@ -117,6 +127,11 @@
   "mmm-is-een-hypothese": [
     "mmm-attributie-incrementality-welke-meet-wat",
     "last-click-is-een-gewoonte",
+    "wat-kost-een-gewonnen-opdracht"
+  ],
+  "server-side-meten-wanneer-nodig": [
+    "wat-kost-google-ads-uitbesteden",
+    "wie-is-eigenaar-van-je-advertentiedata",
     "google-ads-conversies-meten"
   ],
   "wat-is-feed-management": [
@@ -126,18 +141,23 @@
   ],
   "wat-is-first-party-data": [
     "wat-is-marketing-intelligence",
-    "google-ads-conversies-meten",
-    "zoektrends-2026-energie-groeit"
+    "wat-kost-een-gewonnen-opdracht",
+    "google-ads-conversies-meten"
   ],
   "wat-is-marketing-intelligence": [
     "wat-is-first-party-data",
     "google-ads-conversies-meten",
-    "wat-kost-google-ads-uitbesteden"
+    "wat-kost-een-gewonnen-opdracht"
+  ],
+  "wat-kost-een-gewonnen-opdracht": [
+    "wat-kost-google-ads-uitbesteden",
+    "google-ads-conversies-meten",
+    "google-ads-kanaalprioriteit-display-search-partners"
   ],
   "wat-kost-google-ads-uitbesteden": [
+    "wat-kost-een-gewonnen-opdracht",
     "bureau-geen-toegang-advertentieaccount",
-    "google-ads-conversies-meten",
-    "zoektrends-2026-energie-groeit"
+    "google-ads-conversies-meten"
   ],
   "wie-is-eigenaar-van-je-advertentiedata": [
     "wie-is-eigenaar-van-je-domeinnaam",
@@ -146,8 +166,8 @@
   ],
   "wie-is-eigenaar-van-je-domeinnaam": [
     "wie-is-eigenaar-van-je-advertentiedata",
-    "bureau-geen-toegang-advertentieaccount",
-    "je-klantgegevens-staan-op-meer-plekken-dan-je-denkt"
+    "ai-buiten-marketing-gebruiken",
+    "bureau-geen-toegang-advertentieaccount"
   ],
   "wordpress-in-2026-voorbij-of-veiliger": [
     "chatgpt-wordt-advertentieplatform",
@@ -160,8 +180,8 @@
     "zoektrends-2026-energie-groeit"
   ],
   "zoektrends-2026-energie-groeit": [
-    "wat-kost-google-ads-uitbesteden",
     "google-shopping-verwijderd-uit-europa",
+    "wat-kost-google-ads-uitbesteden",
     "wat-is-first-party-data"
   ]
 }

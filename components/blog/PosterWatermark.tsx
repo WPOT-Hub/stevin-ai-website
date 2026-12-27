@@ -145,6 +145,14 @@ const KETTING_PAD =
 const DRIEHOEK =
   `M${APEX.x.toFixed(1)} ${APEX.y} L${BL.x.toFixed(1)} ${BL.y} L${BR.x.toFixed(1)} ${BR.y} Z`
 
+/** Alle bollen in een pad in plaats van 14 losse cirkels. De Journal-index toont
+ *  de figuur op elke kaart, en losse elementen maakten die pagina te zwaar voor
+ *  de grens in scripts/check-snelheid.ts (W-049). */
+const BOLLEN_PAD = BOLLEN.map(
+  (b) =>
+    `M${(b.x - STRAAL_BOL).toFixed(1)} ${b.y.toFixed(1)}a${STRAAL_BOL} ${STRAAL_BOL} 0 1 0 ${2 * STRAAL_BOL} 0a${STRAAL_BOL} ${STRAAL_BOL} 0 1 0 ${-2 * STRAAL_BOL} 0`,
+).join('')
+
 /** De figuur zelf, los van de poster. Dezelfde geometrie op elke plek waar we
  *  hem tonen, zodat de telling maar op een plaats wordt bijgehouden. */
 export function Clootcrans({
@@ -158,9 +166,7 @@ export function Clootcrans({
     <g fill="none" stroke={kleur} strokeWidth={strook} strokeLinejoin="round">
       <path d={DRIEHOEK} />
       <path d={KETTING_PAD} strokeWidth={strook * 0.7} />
-      {BOLLEN.map((b, i) => (
-        <circle key={i} cx={b.x.toFixed(2)} cy={b.y.toFixed(2)} r={STRAAL_BOL} />
-      ))}
+      <path d={BOLLEN_PAD} />
     </g>
   )
 }

@@ -122,18 +122,10 @@ export default function BlogIndex() {
                 >
                   <Link
                     href={`/blog/${d.slug}`}
-                    className="block no-underline text-inherit group"
-                    style={{ padding: '20px 0' }}
+                    className="block no-underline text-inherit group py-5"
                   >
                     <div
-                      className="flex items-center gap-3 mb-2"
-                      style={{
-                        fontFamily: 'JetBrains Mono, monospace',
-                        fontSize: '10px',
-                        letterSpacing: '0.10em',
-                        textTransform: 'uppercase',
-                        color: 'var(--muted)',
-                      }}
+                      className="journal-kaart-label flex items-center gap-3 mb-2"
                     >
                       <span style={{ color: 'var(--accent)' }}>{d.posterTag}</span>
                       <span style={{ opacity: 0.4 }}>·</span>
@@ -142,13 +134,7 @@ export default function BlogIndex() {
                       <span>{d.readMinutes} MIN</span>
                     </div>
                     <h4
-                      className="font-display font-semibold text-[var(--navy)] m-0 group-hover:text-[var(--accent)] transition-colors"
-                      style={{
-                        fontSize: '18px',
-                        lineHeight: '1.3',
-                        letterSpacing: '-0.015em',
-                        textWrap: 'balance' as const,
-                      }}
+                      className="journal-kaart-kop journal-kaart-kop-kort font-display font-semibold text-[var(--navy)] m-0 group-hover:text-[var(--accent)] transition-colors"
                     >
                       {d.title}
                     </h4>
@@ -218,8 +204,7 @@ export default function BlogIndex() {
                   className="block no-underline text-inherit group"
                 >
                   <div
-                    className="overflow-hidden mb-[18px]"
-                    style={{ aspectRatio: '16 / 10', borderRadius: '10px' }}
+                    className="overflow-hidden mb-[18px] aspect-[16/10] rounded-[10px]"
                   >
                     <FeaturedPoster
                       tag={a.posterTag}
@@ -228,25 +213,12 @@ export default function BlogIndex() {
                     />
                   </div>
                   <div
-                    className="mb-2.5"
-                    style={{
-                      fontFamily: 'JetBrains Mono, monospace',
-                      fontSize: '10px',
-                      letterSpacing: '0.10em',
-                      textTransform: 'uppercase',
-                      color: 'var(--muted)',
-                    }}
+                    className="journal-kaart-label mb-2.5"
                   >
                     EDITIE {a.edition} · {a.readMinutes} MIN · {dateNL(a.publishedAt)}
                   </div>
                   <h4
-                    className="font-display font-bold text-[var(--navy)] m-0 group-hover:text-[var(--accent)] transition-colors"
-                    style={{
-                      fontSize: '20px',
-                      lineHeight: '1.25',
-                      letterSpacing: '-0.015em',
-                      textWrap: 'balance' as const,
-                    }}
+                    className="journal-kaart-kop font-display font-bold text-[var(--navy)] m-0 group-hover:text-[var(--accent)] transition-colors"
                   >
                     {a.title}
                   </h4>
@@ -281,41 +253,15 @@ function FeaturedPoster({
   const border = style === 'surface' ? '1px solid var(--border)' : 'none'
   return (
     <div
-      className="w-full h-full flex flex-col justify-between"
-      style={{
-        background: bgStyle,
-        color: txtColor,
-        border,
-        padding: 'clamp(22px, 4vw, 36px)',
-        position: 'relative',
-        overflow: 'hidden',
-      }}
+      className="journal-poster w-full h-full flex flex-col justify-between relative overflow-hidden"
+      style={{ background: bgStyle, color: txtColor, border }}
     >
       <PosterWatermark style={style} />
-      <span
-        style={{
-          fontFamily: 'JetBrains Mono, monospace',
-          fontSize: '10px',
-          letterSpacing: '0.12em',
-          textTransform: 'uppercase',
-          background: tagBg,
-          color: tagColor,
-          padding: '6px 10px',
-          borderRadius: '4px',
-          alignSelf: 'flex-start',
-          position: 'relative',
-        }}
-      >
+      <span className="journal-poster-tag relative self-start" style={{ background: tagBg, color: tagColor }}>
         {tag}
       </span>
       <span
-        className="font-display font-extrabold"
-        style={{
-          fontSize: 'clamp(24px, 3vw, 36px)',
-          lineHeight: '1.05',
-          letterSpacing: '-0.025em',
-          maxWidth: '14ch',
-        }}
+        className="journal-poster-kop font-display font-extrabold"
       >
         {topic}
       </span>
