@@ -376,7 +376,23 @@ export default async function ArticlePage({
           {article.format === 'editorial' && article.slug === 'zoektrends-2026-energie-groeit' && (
             <ArticleZoektrendsEnergieBody />
           )}
+          {article.format === 'editorial' && article.slug === 'wat-kost-een-gewonnen-opdracht' && (
+            <ArticleGewonnenOpdrachtBody />
+          )}
+          {article.format === 'editorial' && article.slug === 'gemiste-aanvragen-nakijken' && (
+            <ArticleGemisteAanvragenBody />
+          )}
+          {article.format === 'editorial' && article.slug === 'server-side-meten-wanneer-nodig' && (
+            <ArticleServerSideBody />
+          )}
+          {article.format === 'editorial' && article.slug === 'ai-buiten-marketing-gebruiken' && (
+            <ArticleAiBuitenMarketingBody />
+          )}
           {article.format === 'editorial' &&
+            article.slug !== 'wat-kost-een-gewonnen-opdracht' &&
+            article.slug !== 'gemiste-aanvragen-nakijken' &&
+            article.slug !== 'server-side-meten-wanneer-nodig' &&
+            article.slug !== 'ai-buiten-marketing-gebruiken' &&
             article.slug !== 'wat-kost-google-ads-uitbesteden' &&
             article.slug !== 'zoektrends-2026-energie-groeit' &&
             article.slug !== 'wat-is-marketing-intelligence' &&
@@ -9485,7 +9501,7 @@ function ArticleAttributiePillarBody() {
       </p>
 
       <p>
-        Multi-touch attributie is snel en gedetailleerd, en daarom zo verleidelijk. Je ziet per campagne, per advertentie, per zoekwoord een bijdrage. Het probleem is dat die details een precisie suggereren die er niet is. MTA ziet alleen contactmomenten die te volgen zijn, en sinds de afbraak van third-party cookies, iOS-restricties en consent-weigering ziet het een steeds kleiner en steeds schever deel van de werkelijkheid. Het ziet ook alleen de paden van mensen die converteerden, dus het mist per definitie alles wat er bovenin de trechter gebeurde bij mensen die later, via een ander pad, terugkwamen. En het allergrootste bezwaar: correlatie in een pad is geen causaliteit. Dat iemand een advertentie zag voordat hij kocht, betekent niet dat de advertentie de aankoop veroorzaakte.
+        Multi-touch attributie is snel en gedetailleerd, en daarom zo verleidelijk. Je ziet per campagne, per advertentie, per zoekwoord een bijdrage. Het probleem is dat die details een precisie suggereren die er niet is. MTA ziet alleen contactmomenten die te volgen zijn, en door browsers die cookies blokkeren, iOS-restricties en consent-weigering ziet het een steeds kleiner en steeds schever deel van de werkelijkheid. Het ziet ook alleen de paden van mensen die converteerden, dus het mist per definitie alles wat er bovenin de trechter gebeurde bij mensen die later, via een ander pad, terugkwamen. En het allergrootste bezwaar: correlatie in een pad is geen causaliteit. Dat iemand een advertentie zag voordat hij kocht, betekent niet dat de advertentie de aankoop veroorzaakte.
       </p>
 
       <Callout
@@ -10717,7 +10733,8 @@ function ArticleFirstPartyDataBody() {
       <H2 num="02">Waarom het verhaal over cookies te klein is</H2>
 
       <p>
-        Third-party cookies verdwijnen al jaren, met uitstel na uitstel. Daardoor is first-party data in de markt een project geworden dat je kunt uitstellen tot het zover is.
+        Jarenlang was het einde van third-party cookies in Chrome het argument om met first-party data te beginnen. Dat einde komt er niet. Google liet in{' '}
+        <Ext href="https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies">oktober 2025</Ext> weten dat gebruikers in Chrome er zelf over blijven kiezen. Wie op die datum wachtte, heeft geen reden meer om te wachten.
       </p>
 
       <p>
@@ -11659,6 +11676,11 @@ function ArticleChatGPTAdsBody() {
       </p>
 
       <p>
+        Het bieden verandert rond de jaarwisseling. Volgens{' '}
+        <Ext href="https://www.searchenginejournal.com/chatgpt-ads-is-replacing-max-bid-max-cpc-with-cost-targets/596491/">Search Engine Journal</Ext> (gelezen op 27 december 2026) verdwijnt het maximale bod per klik voor bestaande campagnes in de week van 4 januari 2027. Je geeft dan een streefbedrag per klik of per conversie op. Dat is een gemiddelde: een losse klik kan duurder uitvallen. Stond er bij jou een maximum ingesteld, kijk dan in januari na wat ervoor in de plaats kwam.
+      </p>
+
+      <p>
         Voor de klikprijs zijn er alleen ervaringen van adverteerders.{' '}
         <Ext href="https://www.searchenginejournal.com/6-months-into-chatgpt-ads-advertisers-still-dont-know-what-good-looks-like/587583/">Search Engine Journal</Ext> zette ze op 8 september op een rij: in Engelstalige markten meestal 4 tot 10 dollar per klik, met uitschieters boven de 20, en wie per duizend vertoningen kocht, betaalde meer dan 60 dollar. OpenAI zegt zelf nog geen benchmarks te hebben. Omnicom, partnerbureau van OpenAI, noemde in{' '}
         <Ext href="https://www.emerce.nl/nieuws/chatgpt-ads-start-nederland">Emerce</Ext> (21 augustus) 2 tot 3 euro per klik.
@@ -11762,6 +11784,451 @@ function ArticleChatGPTAdsBody() {
           },
         ]}
       />
+
+      <EndRule />
+    </>
+  )
+}
+
+/* W-049: vier uitlegstukken voor ondernemers in 2027. Bronnen gelezen op 27 december 2026. */
+function ArticleGewonnenOpdrachtBody() {
+  return (
+    <>
+      <p className="lead-para">
+        Deel wat je in een maand aan advertenties en beheer uitgaf door het aantal opdrachten dat uit die maand kwam. Dat bedrag zegt meer over je campagne dan de kosten per conversie in Google Ads. Je hebt er een lijst met aanvragen voor nodig, en iemand die bijhoudt hoe ze aflopen.
+      </p>
+
+      <H2 num="01">Waarom zegt een conversie weinig over een opdracht?</H2>
+
+      <p>
+        <b>Google telt wat er op je website gebeurt. Of iemand daarna een offerte kreeg, tekende of afhaakte, weet Google pas als jij het doorgeeft.</b>
+      </p>
+
+      <p>
+        Stel, je hebt een installatiebedrijf. In Google Ads staan deze maand 60 conversies. Daar zitten aanvragen voor een warmtepomp bij, maar ook iemand die een onderdeel zoekt, een sollicitant en twee mensen buiten je werkgebied. Voor Google zijn dat 60 gelijke resultaten. Voor jou niet.
+      </p>
+
+      <p>
+        Klopt de telling zelf al niet, begin dan bij{' '}
+        <Link href="/blog/google-ads-conversies-meten">vier fouten in je conversiemeting</Link>. Dit stuk gaat over de stap erna.
+      </p>
+
+      <H2 num="02">Hoe reken je uit wat een opdracht kost?</H2>
+
+      <p>
+        <b>Je hebt per campagne vier getallen nodig: de kosten, de aanvragen, de offertes en de gewonnen opdrachten. Deel de kosten door de opdrachten.</b>
+      </p>
+
+      <p>
+        Hieronder een voorbeeld met verzonnen getallen. Campagne A en campagne B kosten allebei 1.000 euro.
+      </p>
+
+      <table>
+        <thead>
+          <tr><th>Bedragen in euro</th><th>A</th><th>B</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>Advertentiekosten</th><td>1.000</td><td>1.000</td></tr>
+          <tr><th>Aanvragen</th><td>40</td><td>20</td></tr>
+          <tr><th>Offertes</th><td>10</td><td>12</td></tr>
+          <tr><th>Gewonnen opdrachten</th><td>2</td><td>5</td></tr>
+          <tr><th>Kosten per aanvraag</th><td>25</td><td>50</td></tr>
+          <tr><th>Kosten per opdracht</th><td>500</td><td>200</td></tr>
+        </tbody>
+      </table>
+
+      <p>
+        Kijk je alleen naar aanvragen, dan lijkt A twee keer zo goed. Kijk je naar opdrachten, dan wint B. Wie op aanvragen stuurt, haalt geld weg bij de campagne die het werk binnenbrengt.
+      </p>
+
+      <p>
+        Tel ook het beheer mee. Betaal je in dit voorbeeld 500 euro aan een bureau, dan kostten de zeven opdrachten samen 2.500 euro. Dat is ongeveer 357 euro per opdracht. Leg dat bedrag naast wat je gemiddeld aan een opdracht overhoudt. Dan weet je of adverteren je iets oplevert.
+      </p>
+
+      <H2 num="03">Bij welke maand hoort een opdracht?</H2>
+
+      <p>
+        <b>Bij de maand waarin de aanvraag binnenkwam. Niet bij de maand waarin de klant tekende.</b>
+      </p>
+
+      <p>
+        Komt een aanvraag in januari binnen en tekent de klant in maart, dan hoort die opdracht bij de kosten van januari. Zet je hem bij maart, dan lijkt januari slecht en maart goed, terwijl er in maart misschien niets is veranderd.
+      </p>
+
+      <p>
+        Een maand is pas af als de meeste offertes zijn beantwoord. Duurt dat bij jou zes weken, kijk dan in maart terug op januari. En pas op met kleine aantallen. Twee of vijf opdrachten kan toeval zijn. Neem een kwartaal voordat je een campagne stopt.
+      </p>
+
+      <H2 num="04">Wat moet je per aanvraag bijhouden?</H2>
+
+      <p>
+        <b>Vijf dingen: de datum, waar de aanvraag vandaan kwam, of hij bij je past, of er een offerte uitging, en hoe het afliep.</b>
+      </p>
+
+      <p>
+        Een spreadsheet is genoeg om te beginnen. Gebruik voor de afloop drie vaste keuzes: gewonnen, verloren of loopt nog. Laat bij verloren ook een reden invullen, zoals prijs, te laat of verkeerd gebied. Na een kwartaal zie je dan of je advertenties de verkeerde mensen aantrekken, of dat je offertes blijven liggen.
+      </p>
+
+      <p>
+        Vergeet de telefoon niet. Wie belt, vult geen formulier in. Vraag bij elk nieuw gesprek hoe iemand bij je kwam en zet het in dezelfde lijst. Hoe je de herkomst van een formulier vanzelf laat meekomen, lees je in{' '}
+        <Link href="/blog/crm-koppelen-aan-je-website">je website koppelen aan je CRM</Link>.
+      </p>
+
+      <H2 num="05">Kun je Google laten leren van gewonnen opdrachten?</H2>
+
+      <p>
+        <b>Ja. Je kunt de afloop van een aanvraag terugsturen naar Google Ads. Google kan de biedingen daarna richten op aanvragen die op je opdrachten lijken.</b>
+      </p>
+
+      <p>
+        Google koppelt de opdracht aan de klik met een klik-ID, of met het e-mailadres of telefoonnummer uit de aanvraag. Voor nieuwe koppelingen verwijst Google naar{' '}
+        <Ext href="https://support.google.com/google-ads/answer/2998031?hl=en">Data Manager</Ext>. Regel vooraf dat bezoekers weten wat je met hun gegevens doet en vraag toestemming waar dat moet.
+      </p>
+
+      <p>
+        Let op de termijn. Google bewaart de klik-ID{' '}
+        <Ext href="https://support.google.com/google-ads/answer/13321563?hl=en">90 dagen</Ext>. Duurt het bij jou langer tot een klant tekent, stuur dan ook een eerdere stap terug, zoals een verstuurde offerte.
+      </p>
+
+      <p>
+        Kijk je in Google Analytics, dan kan het beeld sinds 7 december 2026 anders zijn. Analytics zet ingelezen resultaten die het niet aan een bezoek kan koppelen in{' '}
+        <Ext href="https://support.google.com/analytics/answer/9164320?hl=en">een eigen groep, &quot;unassigned imported&quot;</Ext>. Zie je die groep verschijnen, dan is er niet ineens een nieuw kanaal bijgekomen.
+      </p>
+
+      <H2 num="06">Stevins perspectief</H2>
+
+      <p>
+        De termijn van 90 dagen en de nieuwe groep in Analytics komen uit de hulppagina&apos;s van Google. De bedragen in de tabel zijn verzonnen, om het rekenen te laten zien. Wat een opdracht in jouw vak mag kosten, staat er niet in. Dat hangt af van wat jij eraan overhoudt.
+      </p>
+
+      <p>
+        Pak vandaag de aanvragen van oktober erbij. Zet achter elke aanvraag of het een opdracht werd en reken het bedrag per opdracht uit. Lukt dat niet omdat je de afloop nergens terugvindt, dan weet je wat je als eerste moet regelen.
+      </p>
+
+      <p>
+        Wij kijken na of elke aanvraag, elk telefoontje en elke verkoop wordt geteld, en zetten de accounts op jouw naam. Wil je dit samen voor jouw bedrijf uitrekenen?{' '}
+        <Link href="/kennismaking">Plan een kennismaking</Link>.
+      </p>
+
+      <EndRule />
+    </>
+  )
+}
+
+function ArticleGemisteAanvragenBody() {
+  return (
+    <>
+      <p className="lead-para">
+        Neem een gewone werkweek en leg alle aanvragen naast de reacties die eruit gingen. Kijk ook in je spammap en in de lijst met gemiste oproepen. Na een uur weet je hoeveel mensen niets van je hoorden, en dat is vaak goedkoper op te lossen dan meer adverteren.
+      </p>
+
+      <H2 num="01">Waar blijven aanvragen liggen?</H2>
+
+      <p>
+        <b>Meestal op de plekken waar niemand eigenaar van is: de spammap, de voicemail, een gedeelde mailbox en WhatsApp op de telefoon van een collega.</b>
+      </p>
+
+      <p>
+        Je staat bij een klant op het dak en je telefoon gaat. Je belt later terug, denk je. &rsquo;s Avonds zie je drie gemiste oproepen zonder naam. De volgende ochtend begint om zeven uur.
+      </p>
+
+      <p>
+        Bij een klant van ons lazen we alles door wat in ruim drie maanden als spam was weggezet. Dat waren 605 inzendingen. Twee daarvan waren echte aanvragen, met een foto erbij. Twee lijkt weinig, tot je bedenkt dat beide mensen op antwoord zaten te wachten.
+      </p>
+
+      <H2 num="02">Hoe controleer je een week aan aanvragen?</H2>
+
+      <p>
+        <b>Kies een week van minstens twee weken geleden. Dan heeft iedereen de kans gehad om te reageren, en kun je zien wat er echt gebeurde.</b>
+      </p>
+
+      <ol>
+        <li>Zet alle formulieren en mails met een vraag onder elkaar, ook die uit de spammap.</li>
+        <li>Voeg de gemiste oproepen toe. Je telefoonaanbieder of je toestel heeft een lijst met nummers en tijden.</li>
+        <li>Voeg berichten uit WhatsApp, Facebook en Instagram toe.</li>
+        <li>Schrijf achter elke regel wanneer de aanvraag binnenkwam en wanneer iemand voor het eerst persoonlijk reageerde. Een automatische bevestiging telt niet.</li>
+        <li>Zet erachter hoe het afliep: afspraak, offerte, opdracht of niets.</li>
+      </ol>
+
+      <p>
+        Tel daarna drie dingen: hoeveel mensen geen reactie kregen, hoeveel mensen langer dan een werkdag wachtten, en hoeveel offertes na versturen nooit zijn nagebeld.
+      </p>
+
+      <H2 num="03">Hoe snel moet je reageren op een aanvraag?</H2>
+
+      <p>
+        <b>Zo snel als je kunt, en liefst binnen een uur. Daar is onderzoek naar gedaan, al is het oud en Amerikaans.</b>
+      </p>
+
+      <p>
+        Onderzoekers stuurden een testaanvraag naar 2.241 Amerikaanse bedrijven. Van die bedrijven reageerde 37 procent binnen een uur en 23 procent helemaal niet. In een tweede onderzoek keken ze naar 1,25 miljoen aanvragen bij 42 bedrijven. Wie binnen een uur contact zocht, had bijna zeven keer zo vaak een inhoudelijk gesprek als wie een uur langer wachtte. Dat stond in 2011 in{' '}
+        <Ext href="https://hbr.org/2011/03/the-short-life-of-online-sales-leads">Harvard Business Review</Ext>.
+      </p>
+
+      <p>
+        Neem die zeven niet over als belofte. Bedrijven die snel bellen, doen misschien meer dingen goed. En een spoedklus bij een lekkage is iets anders dan een keuken waar iemand een half jaar over nadenkt. De richting is wel bruikbaar: wie wacht, spreekt minder mensen.
+      </p>
+
+      <H2 num="04">Wat doe je als je niet kunt opnemen?</H2>
+
+      <p>
+        <b>Zorg dat iemand meteen hoort wanneer je terugbelt, en houd je daaraan.</b>
+      </p>
+
+      <p>
+        Een bericht als &quot;We zijn aan het werk en bellen je vandaag tussen vier en vijf terug&quot; is genoeg. Dat kan met een voicemail, een appje of een automatische mail. De belofte moet kloppen. Een bevestiging waar niets op volgt, maakt het erger.
+      </p>
+
+      <p>
+        Wijs per dag een persoon aan die de lijst leegmaakt. Niet het team, maar een naam. Is die persoon vrij, dan staat er een andere naam. Dit kost geen software en je kunt er morgen mee beginnen.
+      </p>
+
+      <H2 num="05">Wanneer heb je er software voor nodig?</H2>
+
+      <p>
+        <b>Als je na een maand met een vaste persoon nog steeds aanvragen mist. Of als aanvragen op zoveel plekken binnenkomen dat het verzamelen zelf te veel tijd kost.</b>
+      </p>
+
+      <p>
+        Software kan formulieren, oproepen en berichten in een lijst zetten, een eerste reactie sturen en waarschuwen als iets te lang openstaat. Software beslist niet of een klus bij je past. Hoe wij dat inrichten, lees je bij{' '}
+        <Link href="/leadopvolging">leadopvolging</Link>. Krijg je vooral aanvragen die niet passen, kijk dan eerst naar{' '}
+        <Link href="/blog/leadformulier-dat-echte-aanvragen-oplevert">je formulier</Link>.
+      </p>
+
+      <H2 num="06">Stevins perspectief</H2>
+
+      <p>
+        Het onderzoek laat zien dat snelle bedrijven vaker een gesprek hebben. Het bewijst niet dat snelheid de enige oorzaak is, en het gaat niet over Nederland. De twee gemiste aanvragen zijn van een enkele klant. Bij jou kunnen het er nul zijn, of tien.
+      </p>
+
+      <p>
+        Doe de controle van een week voordat je je advertentiebudget verhoogt. Mis je aanvragen, dan betaal je bij een hoger budget ook voor meer mensen die niets van je horen.
+      </p>
+
+      <p>
+        Wij kijken na of elke aanvraag en elk telefoontje wordt geteld, en helpen met de opvolging als je dat wilt. Loop je vast bij de controle?{' '}
+        <Link href="/kennismaking">Plan een kennismaking</Link>, dan nemen we jouw week samen door.
+      </p>
+
+      <EndRule />
+    </>
+  )
+}
+
+function ArticleServerSideBody() {
+  return (
+    <>
+      <p className="lead-para">
+        Server-side meten is nuttig als je veel online verkoopt of zelf wilt bepalen welke gegevens naar Google en Meta gaan. Voor een bedrijf met een paar aanvragen per week is het zelden de eerste stap. Toestemming van je bezoeker blijf je in beide gevallen nodig hebben.
+      </p>
+
+      <H2 num="01">Wat is server-side meten?</H2>
+
+      <p>
+        <b>Bij gewone meting stuurt de browser van je bezoeker gegevens rechtstreeks naar Google of Meta. Bij server-side meten gaan ze eerst naar een server die jij beheert. Die stuurt door wat jij hebt ingesteld.</b>
+      </p>
+
+      <p>
+        Iemand bestelt een wasmachine in je webshop. De browser meldt de bestelling aan jouw server. Daar kun je gegevens weghalen, aanvullen of tegenhouden. Pas daarna gaat er iets naar Google Analytics of Google Ads.
+      </p>
+
+      <p>
+        Google noemt zelf{' '}
+        <Ext href="https://developers.google.com/tag-platform/learn/sst-fundamentals/3-why-and-when-sst">drie redenen</Ext> om het te doen: meer controle over privacy, een snellere website en betere gegevens.
+      </p>
+
+      <H2 num="02">Heb je dan geen cookietoestemming meer nodig?</H2>
+
+      <p>
+        <b>Jawel. Een andere route voor de gegevens verandert niets aan de vraag of je ze mag verzamelen.</b>
+      </p>
+
+      <p>
+        De Europese privacytoezichthouders schrijven in hun{' '}
+        <Ext href="https://edpb.europa.eu/system/files/2025-02/edpb_guidelines_202302_technical_scope_art_53_eprivacydirective_v2_nl.pdf">richtsnoeren</Ext> dat de regels ook gelden voor pixels en voor codes die een browser op verzoek terugstuurt. Voor cookies die privacygevoelige informatie verzamelen, moet je volgens de{' '}
+        <Ext href="https://ondernemersplein.overheid.nl/gebruik-van-cookies-op-uw-website">Nederlandse overheid</Ext> altijd toestemming vragen.
+      </p>
+
+      <p>
+        Gebruik je Google Tag Manager, dan geeft de Google-tag op je site de keuze van je bezoeker{' '}
+        <Ext href="https://developers.google.com/tag-platform/tag-manager/server-side/consent-mode">door aan de server</Ext>. De tags van Google passen daar hun gegevens op aan. Voor tags van andere partijen moet je dat zelf nakijken.
+      </p>
+
+      <H2 num="03">Moet het omdat cookies verdwijnen?</H2>
+
+      <p>
+        <b>Nee, dat argument klopt niet meer voor Chrome. Google liet in oktober 2025 weten dat third-party cookies in Chrome blijven en dat gebruikers er zelf over blijven kiezen. Dat zijn cookies die een ander bedrijf dan de website zelf plaatst.</b>
+      </p>
+
+      <p>
+        Dat staat in de{' '}
+        <Ext href="https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies">aankondiging van Google</Ext>. Krijg je een offerte voor server-side meten met het einde van cookies als reden, vraag dan om een andere reden.
+      </p>
+
+      <H2 num="04">Voor wie is het de moeite waard?</H2>
+
+      <p>
+        <b>Voor webshops en bedrijven die een flink deel van hun omzet uit advertenties halen, en die nu al zien dat er bestellingen ontbreken in hun meting.</b>
+      </p>
+
+      <p>
+        Vergelijk eerst een maand bestellingen uit je winkel met de aankopen in Google Analytics. Is het verschil klein, dan los je met een server weinig op. Is het groot, zoek dan eerst de oorzaak. Een tag die op de verkeerde pagina staat, gaat ook via een server fout.
+      </p>
+
+      <p>
+        Krijg je tien aanvragen per maand, besteed je tijd dan aan{' '}
+        <Link href="/blog/google-ads-conversies-meten">een goede conversiemeting</Link> en aan het bijhouden van opdrachten. Dat is ons oordeel, Google geeft hier geen grens voor.
+      </p>
+
+      <H2 num="05">Wat kost server-side meten?</H2>
+
+      <p>
+        <b>Je betaalt elke maand voor de server, en daarnaast voor inrichten en bijhouden. Google schat een server bij Google Cloud op ongeveer 45 dollar per maand en raadt er minstens twee aan.</b>
+      </p>
+
+      <p>
+        Die bedragen staan in de{' '}
+        <Ext href="https://developers.google.com/tag-platform/tag-manager/server-side/cloud-run-setup-guide">handleiding voor Cloud Run</Ext>, gelezen op 27 december 2026. Reken met twee servers op zo&apos;n 90 dollar per maand, ruim 1.000 dollar per jaar. Er zijn ook aanbieders die de server voor je draaien. Vraag dan welk aantal bezoeken in de prijs zit en wat er gebeurt als je eroverheen gaat.
+      </p>
+
+      <H2 num="06">Op wiens naam staat het?</H2>
+
+      <p>
+        <b>Op jouw naam. Dat geldt voor de server, het account bij de aanbieder, de container in Tag Manager en het webadres waarop de server draait.</b>
+      </p>
+
+      <p>
+        Bij server-side meten komt er een onderdeel bij dat een ander kan beheren. Stap je over naar een ander bureau en staat de server op naam van het oude, dan kan je meting stoppen op de dag dat zij hem uitzetten. Vraag vooraf wie de rekening krijgt, wie kan inloggen en hoe je het overneemt. Over je advertentieaccounts lees je hetzelfde in{' '}
+        <Link href="/blog/wie-is-eigenaar-van-je-advertentiedata">wie is eigenaar van je advertentiedata</Link>.
+      </p>
+
+      <H2 num="07">Hoe weet je of het werkt?</H2>
+
+      <p>
+        <b>Vergelijk elke week het aantal bestellingen in je winkel met het aantal dat aankomt. Dat de server aanstaat, bewijst niets.</b>
+      </p>
+
+      <p>
+        In oktober keken we de meting van een webshop na. De aankopen die via de server binnenkwamen, stonden als aparte telling in Google Ads. Van 17 augustus tot en met 14 oktober 2026 telde die er een. De gewone telling in dezelfde winkel kwam op 25 tot 41 aankopen per week. Het webadres van de server had geen geldig beveiligingscertificaat, waardoor browsers er waarschijnlijk niet bij konden. De winkel verkocht gewoon door, en in de winkel was er niets van te zien.
+      </p>
+
+      <H2 num="08">Stevins perspectief</H2>
+
+      <p>
+        De uitleg, de kosten en de werking van toestemming komen van Google en van de toezichthouders. Dat server-side meten meer omzet oplevert, bewijzen die bronnen niet. Het voorbeeld van de webshop is er een. Het laat zien wat er stuk kan gaan, niet hoe vaak dat gebeurt.
+      </p>
+
+      <p>
+        Heb je al een server voor je meting, zoek dan vandaag twee dingen op: op wiens naam hij staat en hoeveel aankopen of aanvragen er vorige week via die server aankwamen. Heb je er geen, vergelijk dan eerst je winkel met Google Analytics.
+      </p>
+
+      <p>
+        Wij kijken na of elke aanvraag en elke verkoop wordt geteld, en we zetten de meting op jouw naam. Twijfel je of jij dit nodig hebt?{' '}
+        <Link href="/kennismaking">Plan een kennismaking</Link>. Nee is ook een antwoord.
+      </p>
+
+      <EndRule />
+    </>
+  )
+}
+
+function ArticleAiBuitenMarketingBody() {
+  return (
+    <>
+      <p className="lead-para">
+        Wij gebruiken AI ook voor werk dat niets met marketing te maken heeft: gesprekken uitschrijven, inkoopfacturen lezen en afspraken terugvinden. AI bereidt het werk voor. Zodra iets niet past, stopt het systeem en kijkt iemand van ons ernaar.
+      </p>
+
+      <H2 num="01">Welk werk laten we door AI voorbereiden?</H2>
+
+      <p>
+        <b>Werk waarbij iemand moet lezen of luisteren en de uitkomst ergens moet invullen. Dat komt elke dag terug en je kunt het resultaat nakijken.</b>
+      </p>
+
+      <p>
+        <b>Gesprekken.</b> Na een gesprek met een klant wil je weten wat er is afgesproken. Een opname wordt bij ons vanzelf uitgeschreven. AI haalt daar de bezwaren en de volgende stap uit. Je hoeft niet meer terug te luisteren om te weten wat iemand vroeg. Neem je zelf gesprekken op, vertel dat dan aan je gesprekspartner.
+      </p>
+
+      <p>
+        <b>Inkoopfacturen.</b> Facturen van leveranciers komen per mail binnen. AI leest het bedrag, de datum en de btw. Het systeem zoekt de betaling erbij en zet de factuur klaar in de boekhouding.
+      </p>
+
+      <p>
+        <b>Klantafspraken.</b> Wat we met een klant afspreken, staat op een vaste plek. Vraagt een klant in maart wat we in november hebben besloten, dan zoekt AI het daar op en hoeven wij niet te raden.
+      </p>
+
+      <H2 num="02">Wat doet gewone software beter dan AI?</H2>
+
+      <p>
+        <b>Alles waar een vaste regel voor bestaat. Rekenen, vergelijken en controleren op een vast tijdstip laat je niet aan AI over.</b>
+      </p>
+
+      <p>
+        Of een klant heeft betaald, is een vergelijking tussen een factuur en een betaling. Daar hoeft geen AI over na te denken. Zo&apos;n controle draait bij ons elke ochtend. Hetzelfde geldt voor de vraag of er nog oude accounts zijn met rechten die ze niet meer nodig hebben. Dat controleren we elke nacht met vaste regels.
+      </p>
+
+      <p>
+        Dit scheelt fouten. Een regel geeft bij dezelfde invoer steeds dezelfde uitkomst. AI kan een bedrag verkeerd lezen of iets opschrijven wat er niet stond. Gebruik AI voor taal en regels voor getallen.
+      </p>
+
+      <H2 num="03">Wat gebeurt er als het systeem twijfelt?</H2>
+
+      <p>
+        <b>Dan boekt het niets en krijgen wij een melding met wat er niet past.</b>
+      </p>
+
+      <p>
+        Een voorbeeld dat nu bij ons openstaat. Er kwam een betaalbewijs in dollars binnen van een leverancier van software. Het systeem vond geen betaling met dat bedrag op de bank. Het had kunnen gokken op een betaling die erop leek. In plaats daarvan bleef het betaalbewijs liggen, met de melding dat iemand het zelf moet boeken.
+      </p>
+
+      <p>
+        Zo&apos;n melding kost ons tijd. Een verkeerde boeking kost meer, want die vind je pas terug bij de btw-aangifte.
+      </p>
+
+      <H2 num="04">Wat blijft werk voor een mens?</H2>
+
+      <p>
+        <b>Beslissen over geld dat afwijkt van de afspraak, een klant iets toezeggen, en alles wat je niet kunt terugdraaien.</b>
+      </p>
+
+      <p>
+        AI kan een antwoord aan een ontevreden klant voorbereiden. Of je korting geeft, bepaal jij. AI kan een offerte klaarzetten. Of je die klus wilt, bepaal jij. Leg dat vast voordat je een systeem toegang geeft tot je mail of je bank, en geef het niet meer rechten dan het voor die ene taak nodig heeft. Waar je op let, staat in{' '}
+        <Link href="/blog/je-klantgegevens-staan-op-meer-plekken-dan-je-denkt">je klantgegevens staan op meer plekken dan je denkt</Link>.
+      </p>
+
+      <H2 num="05">Hoe begin je in je eigen bedrijf?</H2>
+
+      <p>
+        <b>Kies een taak die elke week terugkomt, die je kunt nakijken en waarbij een fout te herstellen is.</b>
+      </p>
+
+      <ol>
+        <li>Schrijf een week lang op welk werk je &rsquo;s avonds nog doet, zoals bonnen uitzoeken, offertes typen of notities uitwerken.</li>
+        <li>Kies er een, en schrijf op hoe je hem nu doet en hoe lang dat duurt.</li>
+        <li>Laat AI de taak een maand voorbereiden. Kijk elk resultaat na en tel de fouten.</li>
+        <li>Reken daarna uit of het nakijken en herstellen minder tijd kost dan het zelf doen.</li>
+        <li>Laat pas iets zonder controle doorgaan als je weet welke fouten het maakt.</li>
+      </ol>
+
+      <p>
+        Schrijf echt op hoe lang je er nu over doet. Zonder die tijd kun je later niet zeggen of het iets opleverde. Is de taak een vaste berekening, dan heb je misschien geen AI nodig. Een koppeling tussen twee programma&apos;s is dan goedkoper en voorspelbaarder.
+      </p>
+
+      <H2 num="06">Stevins perspectief</H2>
+
+      <p>
+        Dit is hoe wij werken, geen onderzoek. We noemen geen aantal gewonnen uren, want dat hebben we niet gemeten. Of het jou tijd scheelt, hangt af van hoe vaak de taak terugkomt en hoeveel je moet herstellen.
+      </p>
+
+      <p>
+        Kies deze week een taak en meet hoe lang je er nu over doet. Vraag een aanbieder daarna wat er gebeurt als het systeem twijfelt. Krijg je daar geen duidelijk antwoord op, geef het dan geen toegang tot je boekhouding of je klanten.
+      </p>
+
+      <p>
+        Wij bouwen dit ook voor klanten, op maat. Wat dat inhoudt, staat op{' '}
+        <Link href="/platform">de pagina over ons platform</Link>. Wil je een taak voorleggen?{' '}
+        <Link href="/kennismaking">Plan een kennismaking</Link>.
+      </p>
 
       <EndRule />
     </>
