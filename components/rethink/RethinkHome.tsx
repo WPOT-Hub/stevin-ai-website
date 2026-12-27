@@ -30,7 +30,7 @@ const HALTES: Halte[] = [
   {
     bron: 'website',
     kop: 'Hij laat zijn nummer achter.',
-    tekst: 'Je site vraagt alleen wat je nodig hebt. We meten elke aanvraag: formulier, telefoon en mail.',
+    tekst: 'Je site vraagt alleen wat je echt nodig hebt. En we meten elke aanvraag, of die nu via het formulier, de telefoon of de mail komt.',
   },
   {
     bron: 'telefonie',
@@ -39,19 +39,19 @@ const HALTES: Halte[] = [
   },
   {
     bron: 'crm',
-    kop: 'Jij ziet hem meteen.',
-    tekst: 'Naam, nummer en vraag staan direct op je telefoon. Zo werkt het nu bij Marcel van Ecomy Energie.',
+    kop: 'Jij weet het meteen.',
+    tekst: 'Naam, nummer en vraag staan direct op je telefoon. Bij Marcel van Ecomy Energie werkt het al zo.',
     knop: { href: '/case-studies/ecomy-energie', label: 'Lees de case', cta: 'route_case_ecomy' },
   },
   {
     bron: 'offertes',
     kop: 'Je offerte blijft niet liggen.',
-    tekst: 'Een agent houdt bij welke offerte openstaat. Een week later belt of mailt er iemand na.',
+    tekst: 'Een agent houdt bij welke offertes nog openstaan. Hoor je na een week niets, dan gaat er een belletje of een mailtje achteraan.',
   },
   {
     bron: 'verkoop',
     kop: 'Hij wordt klant.',
-    tekst: 'En jij weet welke advertentie hem bracht. Bij Hans kwamen er zo bijna drie keer zoveel aanvragen binnen.',
+    tekst: 'En jij weet via welke advertentie hij binnenkwam. Zo kreeg Hans bijna drie keer zoveel aanvragen.',
     knop: { href: '/case-studies/hans-schepers', label: 'Lees de case', cta: 'route_case_hans' },
   },
   {
@@ -60,12 +60,12 @@ const HALTES: Halte[] = [
     bron: 'klantgegevens',
     kop: 'Hij komt terug.\nEn neemt\niemand mee.',
     tekst:
-      'Wie tevreden is, koopt nog eens en vertelt het aan zijn buurman. Je agent vraagt om een review en laat iets horen als het tijd is voor onderhoud.',
+      'Wie tevreden is, komt terug en vertelt het door. Je agent vraagt om een review en geeft een seintje als het tijd is voor onderhoud.',
   },
   {
     bron: 'brein',
     kop: 'Het brein onthoudt het.',
-    tekst: 'Welke advertentie werkte, wat je afsprak en waarom. Bij de volgende aanvraag beginnen we niet opnieuw.',
+    tekst: 'Welke advertentie werkte, wat je afsprak en waarom. Zo hoeven we bij de volgende aanvraag niet opnieuw te beginnen.',
   },
 ]
 
@@ -73,7 +73,7 @@ const HALTES: Halte[] = [
 // verlagen is natuurlijk ook een optie".
 const BUDGET = [
   'We kijken eerst of je meer werk aankunt.',
-  'We rekenen uit of meer budget loont. Soms is minder slimmer.',
+  'We rekenen uit of meer budget loont. Soms kun je beter minder uitgeven.',
   'Pas als jij ja zegt, passen we je budget aan.',
   'Na een week laten we zien wat het opleverde.',
 ]
@@ -81,7 +81,7 @@ const BUDGET = [
 // Bedragen zoals op /tarieven (W-1059, Koen 25 dec 2026).
 const PRIJZEN = [
   { kop: 'Tot en met de aanvraag', wat: 'Marketing en sales', prijs: '€1.499', breed: 'w-1/2' },
-  { kop: 'De hele route', wat: 'Ook opvolging, telefoon en automatisering', prijs: '€2.499', breed: 'w-full' },
+  { kop: 'Van klik tot vaste klant', wat: 'Ook opvolging, telefoon en automatisering', prijs: '€2.499', breed: 'w-full' },
 ]
 
 const link = 'font-semibold text-accent underline underline-offset-4'
@@ -103,7 +103,7 @@ export default function RethinkHome() {
           <>
             <p className="m-0 mb-4 koplabel text-accent">AI-marketingbureau voor het mkb</p>
             <h1 className="m-0 kop text-white" style={{ fontSize: 'clamp(min(38px, 10.4vw), 5.2vw, 78px)' }}>
-              Volg één aanvraag door je bedrijf.
+              Van eerste klik tot vaste klant.
             </h1>
             <p className="m-0 mb-5 mt-5 max-w-[440px] text-[18px] leading-[1.5] text-white/80 tablet:max-w-[560px] zij:text-[19px]">
               Stevin.AI is een agentic agency. We halen klanten voor je binnen en bouwen agents die het werk eromheen doen. Van het eerste
@@ -145,9 +145,9 @@ export default function RethinkHome() {
                 Stevin koppel je ook aan ChatGPT of Claude.
               </Link>
             )}{' '}
-            Gevonden worden in Google en in ChatGPT.{' '}
+            Je wilt gevonden worden in Google, maar ook in ChatGPT.{' '}
             <Link href="/geo-optimalisatie" className={link}>
-              We meten elke week of AI-assistenten jou noemen als iemand naar jouw vak vraagt.
+              We meten elke week of AI-assistenten jou noemen als iemand een bedrijf als het jouwe zoekt.
             </Link>
           </p>
         </div>
@@ -171,7 +171,7 @@ export default function RethinkHome() {
       <section className="bg-white px-6 pt-28 sm:pt-40" aria-labelledby="prijs">
         <div className="mx-auto max-w-[1152px]">
           <h2 id="prijs" className="m-0 max-w-[12ch] kop text-primary" style={GROOT}>
-            Hoe ver rijden we mee?
+            Wat kost het?
           </h2>
           <div className="mt-14">
             {PRIJZEN.map((p) => (
