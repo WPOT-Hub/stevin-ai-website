@@ -1,0 +1,24 @@
+{
+  "nagelopen": "2026-12-27T11:17:02.852Z",
+  "paginas": {
+    "components/rethink/RethinkHome.tsx": "10a83dd52706208a",
+    "components/rethink/RethinkPlatform.tsx": "a9465f8f0bb8bef7",
+    "components/rethink/RethinkTarieven.tsx": "da881f8612f4d77f",
+    "components/rethink/RethinkGeo.tsx": "9b455f71aa314ab4",
+    "components/rethink/RethinkLeadopvolging.tsx": "43a53b00ceb42983",
+    "components/rethink/RethinkGoogleAds.tsx": "052faafd6f4fa13b",
+    "components/rethink/RethinkSocial.tsx": "e082e07935824a04",
+    "components/rethink/RethinkMarketingIntelligence.tsx": "5074112fdc08ee01",
+    "components/rethink/RethinkContact.tsx": "04990981274b1a7e"
+  },
+  "antwoorden": {
+    "Wat kost het?": "Marketing en sales vanaf 1.499 euro per maand, met je campagnes, je website en de meting. Met opvolging, telefoon en automatisering erbij kost het vanaf 2.499 euro per maand, of vanaf 399 euro per maand als je het zelf doet. Alle bedragen zijn exclusief btw.",
+    "Wat krijg ik voor 2499 per maand?": "Vanaf 2.499 euro per maand doen we je campagnes, verbeteren we je website en meten we via je CRM welke aanvraag een opdracht werd. Daarbovenop nemen we de opvolging over, zodat elke aanvraag snel antwoord krijgt, ook 's avonds, en offertes niet blijven liggen. We bouwen ook agents die het terugkerende werk van je team overnemen. Het advertentiebudget zit niet in dit bedrag en betaal je rechtstreeks aan het platform.",
+    "Wat doen jullie precies?": "Stevin.AI is een agentic agency: we halen klanten voor je binnen en bouwen agents die het werk eromheen doen, van het eerste contact tot de opvolging. Dat levert winst op in omzet en in tijd. We doen je marketing over alle kanalen, online en offline, en de meting erachter.",
+    "Bouwen jullie ook agents buiten marketing en sales, bijvoorbeeld voor mijn administratie?": "Ja, dat doen we ook. We bouwen een agent die het werk voor je klaarzet, en jij kijkt het na en beslist. Het is maatwerk: we zoeken eerst samen uit welk werk je de meeste tijd kost, daarna krijg je een voorstel. Wat zou je aan de huidige aanpak het liefst willen veranderen?",
+    "Doen jullie ook iets met bestaande klanten, zoals reviews en herhaalaankopen?": "Ja. We zorgen dat klanten terugkomen en je aanbevelen. Je agent vraagt om een review en geeft een seintje als het tijd is voor onderhoud. Wat er bij jou past, hangt af van wat je verkoopt.",
+    "Zorgen jullie dat ik gevonden word in ChatGPT?": "Ja, daar werken we aan: we meten elke week met dezelfde vragen of ChatGPT en Gemini jouw bedrijf noemen, en maken daarna de pagina's die ontbreken en zorgen dat je Google-profiel, reviews en vermeldingen kloppen. Garanderen dat een AI je noemt kan niemand, maar reken op een kwartaal voor je een betrouwbaar beeld hebt.",
+    "Kan een agent mijn telefoon opnemen als ik er niet ben?": "Ja, dat kan. Een agent neemt aanvragen en telefoontjes op als jij er niet bent, ook 's avonds, en zorgt dat ze snel opgevolgd worden. Wat er bij jouw bedrijf past, bespreken we in de kennismaking.",
+    "Wat is de opzegtermijn?": "Doen wij het voor je, dan liggen de eerste drie maanden vast. Daarna kun je elke maand opzeggen, met een maand opzegtermijn."
+  }
+}
