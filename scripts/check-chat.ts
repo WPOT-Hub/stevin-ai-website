@@ -58,6 +58,8 @@ const VRAGEN: { vraag: string; bevat: string[][] }[] = [
   { vraag: 'Doen jullie ook iets met bestaande klanten, zoals reviews en herhaalaankopen?', bevat: [['ja'], ['review']] },
   { vraag: 'Zorgen jullie dat ik gevonden word in ChatGPT?', bevat: [['ja'], ['meten']] },
   { vraag: 'Kan een agent mijn telefoon opnemen als ik er niet ben?', bevat: [['ja', 'dat kan', 'kan een agent']] },
+  { vraag: 'Wat is het verschil tussen adverteren op Google en op Instagram?', bevat: [['zoek'], ['instagram']] },
+  { vraag: 'Wat is de eerste stap?', bevat: [['kennismaking'], ['half uur']] },
   { vraag: 'Wat is de opzegtermijn?', bevat: [['drie maanden'], ['maand opzegtermijn', 'elke maand', 'per maand']] },
 ]
 const WEET_NIET = /\b(weet ik niet|weten we niet|niet zeker|zoeken we graag voor je uit)\b/i
