@@ -73,7 +73,7 @@ function Pijlers() {
   )
 }
 
-// Tweede deur naast marketing (Koen, 27 dec 2026: "ai native bouwen", "Dat is
+// Tweede deur naast marketing en sales (Koen, 27 dec 2026: "ai native bouwen", "Dat is
 // wel maatwerk"). Het voorbeeld is Stevin zelf: bij klanten is de gewonnen tijd
 // nog niet gemeten, dus hier geen uren en geen klantnaam.
 function OokBouwen() {
@@ -81,7 +81,7 @@ function OokBouwen() {
     <section className="bg-surface px-6" style={{ paddingTop: 104, paddingBottom: 104 }} aria-labelledby="ook-bouwen">
       <div className="mx-auto grid max-w-[1152px] gap-8 lg:grid-cols-2 lg:gap-16">
         <h2 id="ook-bouwen" className="m-0 max-w-[14ch] kop text-primary" style={h2Stijl}>
-          Ook buiten marketing{' '}
+          Ook buiten marketing en sales{' '}
           <span className="kop-rust">bouwen we agents voor je.</span>
         </h2>
         <div className={`grid max-w-[560px] gap-6 ${tekst}`}>
