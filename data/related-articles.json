@@ -4,11 +4,6 @@
     "wat-kost-google-ads-uitbesteden",
     "wat-is-marketing-intelligence"
   ],
-  "ai-buiten-marketing-gebruiken": [
-    "gemiste-aanvragen-nakijken",
-    "wie-is-eigenaar-van-je-domeinnaam",
-    "je-klantgegevens-staan-op-meer-plekken-dan-je-denkt"
-  ],
   "ai-tool-werkt-echt-holdout-bureau": [
     "chatgpt-wordt-advertentieplatform",
     "mmm-attributie-incrementality-welke-meet-wat",
@@ -22,7 +17,7 @@
   "autonome-agents-90-dagen": [
     "ai-tool-werkt-echt-holdout-bureau",
     "last-click-is-een-gewoonte",
-    "ai-buiten-marketing-gebruiken"
+    "wie-is-eigenaar-van-je-domeinnaam"
   ],
   "beste-transcriptietool-2026": [
     "google-ads-conversies-meten",
@@ -56,13 +51,8 @@
   ],
   "derde-php-lek-controleer-je-website": [
     "wordpress-in-2026-voorbij-of-veiliger",
-    "server-side-meten-wanneer-nodig",
-    "bitcoin-quantumcomputers-beveiliging"
-  ],
-  "gemiste-aanvragen-nakijken": [
-    "ai-buiten-marketing-gebruiken",
-    "meta-product-browsing-standaard-aan-28-oktober",
-    "wie-is-eigenaar-van-je-domeinnaam"
+    "bitcoin-quantumcomputers-beveiliging",
+    "wie-is-eigenaar-van-je-advertentiedata"
   ],
   "google-ads-conversies-meten": [
     "wat-kost-een-gewonnen-opdracht",
@@ -87,12 +77,12 @@
   "google-shopping-verwijderd-uit-europa": [
     "wat-is-feed-management",
     "zoektrends-2026-energie-groeit",
-    "google-bedrijfsprofiel-minder-vertoningen-europa"
+    "wat-kost-een-gewonnen-opdracht"
   ],
   "je-klantgegevens-staan-op-meer-plekken-dan-je-denkt": [
-    "ai-buiten-marketing-gebruiken",
     "wat-is-first-party-data",
-    "wie-is-eigenaar-van-je-domeinnaam"
+    "wie-is-eigenaar-van-je-domeinnaam",
+    "crm-koppelen-aan-je-website"
   ],
   "last-click-is-een-gewoonte": [
     "mmm-is-een-hypothese",
@@ -102,7 +92,7 @@
   "leadformulier-dat-echte-aanvragen-oplevert": [
     "crm-koppelen-aan-je-website",
     "google-ads-conversies-meten",
-    "gemiste-aanvragen-nakijken"
+    "google-bedrijfsprofiel-minder-vertoningen-europa"
   ],
   "lecun-miljard-tegen-het-taalmodel": [
     "wie-is-eigenaar-van-je-advertentiedata",
@@ -112,12 +102,12 @@
   "meta-invoert-onzichtbare-watermerken-voor-ai-content": [
     "meta-product-browsing-standaard-aan-28-oktober",
     "bureau-geen-toegang-advertentieaccount",
-    "gemiste-aanvragen-nakijken"
+    "google-ads-introduceert-ingebouwd-lead-management-dashboard"
   ],
   "meta-product-browsing-standaard-aan-28-oktober": [
     "meta-invoert-onzichtbare-watermerken-voor-ai-content",
-    "gemiste-aanvragen-nakijken",
-    "wat-kost-google-ads-uitbesteden"
+    "wat-kost-google-ads-uitbesteden",
+    "wie-is-eigenaar-van-je-advertentiedata"
   ],
   "mmm-attributie-incrementality-welke-meet-wat": [
     "mmm-is-een-hypothese",
@@ -127,11 +117,6 @@
   "mmm-is-een-hypothese": [
     "mmm-attributie-incrementality-welke-meet-wat",
     "last-click-is-een-gewoonte",
-    "wat-kost-een-gewonnen-opdracht"
-  ],
-  "server-side-meten-wanneer-nodig": [
-    "wat-kost-google-ads-uitbesteden",
-    "wie-is-eigenaar-van-je-advertentiedata",
     "google-ads-conversies-meten"
   ],
   "wat-is-feed-management": [
@@ -166,8 +151,8 @@
   ],
   "wie-is-eigenaar-van-je-domeinnaam": [
     "wie-is-eigenaar-van-je-advertentiedata",
-    "ai-buiten-marketing-gebruiken",
-    "bureau-geen-toegang-advertentieaccount"
+    "bureau-geen-toegang-advertentieaccount",
+    "je-klantgegevens-staan-op-meer-plekken-dan-je-denkt"
   ],
   "wordpress-in-2026-voorbij-of-veiliger": [
     "chatgpt-wordt-advertentieplatform",
