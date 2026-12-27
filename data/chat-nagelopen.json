@@ -1,15 +1,16 @@
 {
   "nagelopen": "2026-12-27T11:17:02.852Z",
   "paginas": {
-    "components/rethink/RethinkHome.tsx": "10a83dd52706208a",
-    "components/rethink/RethinkPlatform.tsx": "a9465f8f0bb8bef7",
-    "components/rethink/RethinkTarieven.tsx": "da881f8612f4d77f",
-    "components/rethink/RethinkGeo.tsx": "9b455f71aa314ab4",
+    "components/rethink/RethinkHome.tsx": "b6595f601a792773",
+    "components/rethink/RethinkPlatform.tsx": "0426e183af5ac2cd",
+    "components/rethink/RethinkTarieven.tsx": "24c3a43f191b4c2b",
+    "components/rethink/RethinkGeo.tsx": "fd0d5a049938b047",
     "components/rethink/RethinkLeadopvolging.tsx": "43a53b00ceb42983",
     "components/rethink/RethinkGoogleAds.tsx": "052faafd6f4fa13b",
     "components/rethink/RethinkSocial.tsx": "e082e07935824a04",
     "components/rethink/RethinkMarketingIntelligence.tsx": "5074112fdc08ee01",
-    "components/rethink/RethinkContact.tsx": "04990981274b1a7e"
+    "components/rethink/RethinkContact.tsx": "c72de60682189e3e",
+    "components/rethink/RethinkBlokken.tsx": "6faeb4372dc6b3ae"
   },
   "antwoorden": {
     "Wat kost het?": "Marketing en sales vanaf 1.499 euro per maand, met je campagnes, je website en de meting. Met opvolging, telefoon en automatisering erbij kost het vanaf 2.499 euro per maand, of vanaf 399 euro per maand als je het zelf doet. Alle bedragen zijn exclusief btw.",
