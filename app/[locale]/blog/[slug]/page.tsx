@@ -11823,7 +11823,7 @@ function ArticleGewonnenOpdrachtBody() {
         Hieronder een voorbeeld met verzonnen getallen. Campagne A en campagne B kosten allebei 1.000 euro.
       </p>
 
-      <table>
+      <table className="tabel-smal">
         <thead>
           <tr><th>Bedragen in euro</th><th>A</th><th>B</th></tr>
         </thead>

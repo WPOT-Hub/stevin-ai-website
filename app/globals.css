@@ -753,6 +753,11 @@ section {
   border-bottom: 1px solid color-mix(in srgb, var(--fg) 16%, transparent);
   min-width: 140px;
 }
+/* Tabel met korte getallen: past zonder scrollen op een telefoon (W-049). */
+.journal-body .tabel-smal th,
+.journal-body .tabel-smal td { min-width: 0; }
+.journal-body .tabel-smal td,
+.journal-body .tabel-smal thead th + th { min-width: 72px; }
 .journal-body thead th { font-weight: 600; border-bottom-width: 2px; }
 .journal-body tbody th { font-weight: 600; }
 
