@@ -41,13 +41,13 @@
   ],
   "chatgpt-wordt-advertentieplatform": [
     "zichtbaar-in-ai-antwoorden-aeo-geo",
-    "wat-kost-google-ads-uitbesteden",
-    "google-shopping-verwijderd-uit-europa"
+    "wat-kost-een-gewonnen-opdracht",
+    "wat-kost-google-ads-uitbesteden"
   ],
   "crm-koppelen-aan-je-website": [
     "leadformulier-dat-echte-aanvragen-oplevert",
     "wat-is-first-party-data",
-    "wat-is-marketing-intelligence"
+    "wat-kost-een-gewonnen-opdracht"
   ],
   "derde-php-lek-controleer-je-website": [
     "wordpress-in-2026-voorbij-of-veiliger",
@@ -55,29 +55,29 @@
     "wie-is-eigenaar-van-je-advertentiedata"
   ],
   "google-ads-conversies-meten": [
+    "wat-kost-een-gewonnen-opdracht",
     "wat-kost-google-ads-uitbesteden",
-    "wat-is-first-party-data",
     "beste-transcriptietool-2026"
   ],
   "google-ads-introduceert-ingebouwd-lead-management-dashboard": [
     "google-ads-kanaalprioriteit-display-search-partners",
-    "bureau-geen-toegang-advertentieaccount",
-    "wat-kost-google-ads-uitbesteden"
+    "wat-kost-een-gewonnen-opdracht",
+    "bureau-geen-toegang-advertentieaccount"
   ],
   "google-ads-kanaalprioriteit-display-search-partners": [
     "google-ads-introduceert-ingebouwd-lead-management-dashboard",
-    "google-ads-conversies-meten",
-    "google-shopping-verwijderd-uit-europa"
+    "wat-kost-een-gewonnen-opdracht",
+    "google-ads-conversies-meten"
   ],
   "google-bedrijfsprofiel-minder-vertoningen-europa": [
     "google-shopping-verwijderd-uit-europa",
-    "chatgpt-wordt-advertentieplatform",
-    "wat-is-marketing-intelligence"
+    "wat-kost-een-gewonnen-opdracht",
+    "chatgpt-wordt-advertentieplatform"
   ],
   "google-shopping-verwijderd-uit-europa": [
     "wat-is-feed-management",
     "zoektrends-2026-energie-groeit",
-    "google-ads-kanaalprioriteit-display-search-partners"
+    "wat-kost-een-gewonnen-opdracht"
   ],
   "je-klantgegevens-staan-op-meer-plekken-dan-je-denkt": [
     "wat-is-first-party-data",
@@ -126,18 +126,23 @@
   ],
   "wat-is-first-party-data": [
     "wat-is-marketing-intelligence",
-    "google-ads-conversies-meten",
-    "zoektrends-2026-energie-groeit"
+    "wat-kost-een-gewonnen-opdracht",
+    "google-ads-conversies-meten"
   ],
   "wat-is-marketing-intelligence": [
     "wat-is-first-party-data",
     "google-ads-conversies-meten",
-    "wat-kost-google-ads-uitbesteden"
+    "wat-kost-een-gewonnen-opdracht"
+  ],
+  "wat-kost-een-gewonnen-opdracht": [
+    "wat-kost-google-ads-uitbesteden",
+    "google-ads-conversies-meten",
+    "google-ads-kanaalprioriteit-display-search-partners"
   ],
   "wat-kost-google-ads-uitbesteden": [
+    "wat-kost-een-gewonnen-opdracht",
     "bureau-geen-toegang-advertentieaccount",
-    "google-ads-conversies-meten",
-    "zoektrends-2026-energie-groeit"
+    "google-ads-conversies-meten"
   ],
   "wie-is-eigenaar-van-je-advertentiedata": [
     "wie-is-eigenaar-van-je-domeinnaam",
@@ -160,8 +165,8 @@
     "zoektrends-2026-energie-groeit"
   ],
   "zoektrends-2026-energie-groeit": [
-    "wat-kost-google-ads-uitbesteden",
     "google-shopping-verwijderd-uit-europa",
+    "wat-kost-google-ads-uitbesteden",
     "wat-is-first-party-data"
   ]
 }

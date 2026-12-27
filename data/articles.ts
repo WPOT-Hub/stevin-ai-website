@@ -37,6 +37,20 @@ export interface Article {
 }
 
 const allArticles: Article[] = [
+  {
+    slug: 'wat-kost-een-gewonnen-opdracht',
+    format: 'editorial',
+    edition: '032',
+    category: 'Praktijk',
+    title: 'Wat kost een gewonnen opdracht uit Google Ads?',
+    dek: 'Google telt aanvragen, jij leeft van opdrachten. Reken per campagne uit wat een klant kost, met vier getallen en een voorbeeld om na te doen.',
+    publishedAt: '2026-12-27',
+    readMinutes: 5,
+    author: { name: 'Stevin Journal', role: 'Redactie' },
+    posterStyle: 'solid',
+    posterTag: 'PRAKTIJK',
+    posterTopic: 'Wat kost een gewonnen opdracht?',
+  },
 {
   "slug": "bitcoin-quantumcomputers-beveiliging",
   "format": "dispatch",
@@ -106,6 +120,7 @@ const allArticles: Article[] = [
     dek:
       "Bijna elk stuk hierover begint bij de cookie die verdwijnt. Dat is de verkeerde ingang. Wat first-party data wel is, de drie onderdelen waarmee het werkt, en waar het in de praktijk strandt.",
     publishedAt: '2026-10-06',
+    updatedAt: '2026-12-27',
     readMinutes: 6,
     author: { name: 'Stevin Journal', role: 'Redactie' },
     posterStyle: 'solid',
@@ -184,7 +199,7 @@ const allArticles: Article[] = [
     dek:
       "Sinds eind augustus kun je in Nederland adverteren in ChatGPT. Wat het kost, wat de eerste cijfers zeggen en hoe je het test zonder geld te verspillen.",
     publishedAt: '2026-06-04',
-    updatedAt: '2026-10-12',
+    updatedAt: '2026-12-27',
     readMinutes: 6,
     author: { name: 'Stevin Journal', role: 'Redactie' },
     posterStyle: 'solid',
@@ -6890,6 +6905,7 @@ const allArticles: Article[] = [
     title: 'MMM, multi-touch attributie en incrementality: welke meet wat echt?',
     dek: 'Drie meetmethodes, drie verschillende vragen. Geen van de drie geeft in zijn eentje de waarheid. Wie ze door elkaar haalt, stuurt zijn budget op de verkeerde grafiek. Een nuchtere vergelijking, en waarom triangulatie het enige eerlijke antwoord is.',
     publishedAt: '2026-05-31',
+    updatedAt: '2026-12-27',
     readMinutes: 11,
     author: { name: 'Stevin Journal', role: 'Redactie' },
     posterStyle: 'solid' as const,

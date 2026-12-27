@@ -376,7 +376,11 @@ export default async function ArticlePage({
           {article.format === 'editorial' && article.slug === 'zoektrends-2026-energie-groeit' && (
             <ArticleZoektrendsEnergieBody />
           )}
+          {article.format === 'editorial' && article.slug === 'wat-kost-een-gewonnen-opdracht' && (
+            <ArticleGewonnenOpdrachtBody />
+          )}
           {article.format === 'editorial' &&
+            article.slug !== 'wat-kost-een-gewonnen-opdracht' &&
             article.slug !== 'wat-kost-google-ads-uitbesteden' &&
             article.slug !== 'zoektrends-2026-energie-groeit' &&
             article.slug !== 'wat-is-marketing-intelligence' &&
@@ -9485,7 +9489,7 @@ function ArticleAttributiePillarBody() {
       </p>
 
       <p>
-        Multi-touch attributie is snel en gedetailleerd, en daarom zo verleidelijk. Je ziet per campagne, per advertentie, per zoekwoord een bijdrage. Het probleem is dat die details een precisie suggereren die er niet is. MTA ziet alleen contactmomenten die te volgen zijn, en sinds de afbraak van third-party cookies, iOS-restricties en consent-weigering ziet het een steeds kleiner en steeds schever deel van de werkelijkheid. Het ziet ook alleen de paden van mensen die converteerden, dus het mist per definitie alles wat er bovenin de trechter gebeurde bij mensen die later, via een ander pad, terugkwamen. En het allergrootste bezwaar: correlatie in een pad is geen causaliteit. Dat iemand een advertentie zag voordat hij kocht, betekent niet dat de advertentie de aankoop veroorzaakte.
+        Multi-touch attributie is snel en gedetailleerd, en daarom zo verleidelijk. Je ziet per campagne, per advertentie, per zoekwoord een bijdrage. Het probleem is dat die details een precisie suggereren die er niet is. MTA ziet alleen contactmomenten die te volgen zijn, en door browsers die cookies blokkeren, iOS-restricties en consent-weigering ziet het een steeds kleiner en steeds schever deel van de werkelijkheid. Het ziet ook alleen de paden van mensen die converteerden, dus het mist per definitie alles wat er bovenin de trechter gebeurde bij mensen die later, via een ander pad, terugkwamen. En het allergrootste bezwaar: correlatie in een pad is geen causaliteit. Dat iemand een advertentie zag voordat hij kocht, betekent niet dat de advertentie de aankoop veroorzaakte.
       </p>
 
       <Callout
@@ -10717,7 +10721,8 @@ function ArticleFirstPartyDataBody() {
       <H2 num="02">Waarom het verhaal over cookies te klein is</H2>
 
       <p>
-        Third-party cookies verdwijnen al jaren, met uitstel na uitstel. Daardoor is first-party data in de markt een project geworden dat je kunt uitstellen tot het zover is.
+        Jarenlang was het einde van third-party cookies in Chrome het argument om met first-party data te beginnen. Dat einde komt er niet. Google liet in{' '}
+        <Ext href="https://privacysandbox.google.com/blog/update-on-plans-for-privacy-sandbox-technologies">oktober 2025</Ext> weten dat gebruikers in Chrome er zelf over blijven kiezen. Wie op die datum wachtte, heeft geen reden meer om te wachten.
       </p>
 
       <p>
@@ -11659,6 +11664,11 @@ function ArticleChatGPTAdsBody() {
       </p>
 
       <p>
+        Het bieden verandert rond de jaarwisseling. Volgens{' '}
+        <Ext href="https://www.searchenginejournal.com/chatgpt-ads-is-replacing-max-bid-max-cpc-with-cost-targets/596491/">Search Engine Journal</Ext> (gelezen op 27 december 2026) verdwijnt het maximale bod per klik voor bestaande campagnes in de week van 4 januari 2027. Je geeft dan een streefbedrag per klik of per conversie op. Dat is een gemiddelde: een losse klik kan duurder uitvallen. Stond er bij jou een maximum ingesteld, kijk dan in januari na wat ervoor in de plaats kwam.
+      </p>
+
+      <p>
         Voor de klikprijs zijn er alleen ervaringen van adverteerders.{' '}
         <Ext href="https://www.searchenginejournal.com/6-months-into-chatgpt-ads-advertisers-still-dont-know-what-good-looks-like/587583/">Search Engine Journal</Ext> zette ze op 8 september op een rij: in Engelstalige markten meestal 4 tot 10 dollar per klik, met uitschieters boven de 20, en wie per duizend vertoningen kocht, betaalde meer dan 60 dollar. OpenAI zegt zelf nog geen benchmarks te hebben. Omnicom, partnerbureau van OpenAI, noemde in{' '}
         <Ext href="https://www.emerce.nl/nieuws/chatgpt-ads-start-nederland">Emerce</Ext> (21 augustus) 2 tot 3 euro per klik.
@@ -11762,6 +11772,131 @@ function ArticleChatGPTAdsBody() {
           },
         ]}
       />
+
+      <EndRule />
+    </>
+  )
+}
+
+/* W-049: vier uitlegstukken voor ondernemers in 2027. Bronnen gelezen op 27 december 2026. */
+function ArticleGewonnenOpdrachtBody() {
+  return (
+    <>
+      <p className="lead-para">
+        Deel wat je in een maand aan advertenties en beheer uitgaf door het aantal opdrachten dat uit die maand kwam. Dat bedrag zegt meer over je campagne dan de kosten per conversie in Google Ads. Je hebt er een lijst met aanvragen voor nodig, en iemand die bijhoudt hoe ze aflopen.
+      </p>
+
+      <H2 num="01">Waarom zegt een conversie weinig over een opdracht?</H2>
+
+      <p>
+        <b>Google telt wat er op je website gebeurt. Of iemand daarna een offerte kreeg, tekende of afhaakte, weet Google pas als jij het doorgeeft.</b>
+      </p>
+
+      <p>
+        Stel, je hebt een installatiebedrijf. In Google Ads staan deze maand 60 conversies. Daar zitten aanvragen voor een warmtepomp bij, maar ook iemand die een onderdeel zoekt, een sollicitant en twee mensen buiten je werkgebied. Voor Google zijn dat 60 gelijke resultaten. Voor jou niet.
+      </p>
+
+      <p>
+        Klopt de telling zelf al niet, begin dan bij{' '}
+        <Link href="/blog/google-ads-conversies-meten">vier fouten in je conversiemeting</Link>. Dit stuk gaat over de stap erna.
+      </p>
+
+      <H2 num="02">Hoe reken je uit wat een opdracht kost?</H2>
+
+      <p>
+        <b>Je hebt per campagne vier getallen nodig: de kosten, de aanvragen, de offertes en de gewonnen opdrachten. Deel de kosten door de opdrachten.</b>
+      </p>
+
+      <p>
+        Hieronder een voorbeeld met verzonnen getallen. Campagne A en campagne B kosten allebei 1.000 euro.
+      </p>
+
+      <table className="tabel-smal">
+        <thead>
+          <tr><th>Bedragen in euro</th><th>A</th><th>B</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>Advertentiekosten</th><td>1.000</td><td>1.000</td></tr>
+          <tr><th>Aanvragen</th><td>40</td><td>20</td></tr>
+          <tr><th>Offertes</th><td>10</td><td>12</td></tr>
+          <tr><th>Gewonnen opdrachten</th><td>2</td><td>5</td></tr>
+          <tr><th>Kosten per aanvraag</th><td>25</td><td>50</td></tr>
+          <tr><th>Kosten per opdracht</th><td>500</td><td>200</td></tr>
+        </tbody>
+      </table>
+
+      <p>
+        Kijk je alleen naar aanvragen, dan lijkt A twee keer zo goed. Kijk je naar opdrachten, dan wint B. Wie op aanvragen stuurt, haalt geld weg bij de campagne die het werk binnenbrengt.
+      </p>
+
+      <p>
+        Tel ook het beheer mee. Betaal je in dit voorbeeld 500 euro aan een bureau, dan kostten de zeven opdrachten samen 2.500 euro. Dat is ongeveer 357 euro per opdracht. Leg dat bedrag naast wat je gemiddeld aan een opdracht overhoudt. Dan weet je of adverteren je iets oplevert.
+      </p>
+
+      <H2 num="03">Bij welke maand hoort een opdracht?</H2>
+
+      <p>
+        <b>Bij de maand waarin de aanvraag binnenkwam. Niet bij de maand waarin de klant tekende.</b>
+      </p>
+
+      <p>
+        Komt een aanvraag in januari binnen en tekent de klant in maart, dan hoort die opdracht bij de kosten van januari. Zet je hem bij maart, dan lijkt januari slecht en maart goed, terwijl er in maart misschien niets is veranderd.
+      </p>
+
+      <p>
+        Een maand is pas af als de meeste offertes zijn beantwoord. Duurt dat bij jou zes weken, kijk dan in maart terug op januari. En pas op met kleine aantallen. Twee of vijf opdrachten kan toeval zijn. Neem een kwartaal voordat je een campagne stopt.
+      </p>
+
+      <H2 num="04">Wat moet je per aanvraag bijhouden?</H2>
+
+      <p>
+        <b>Vijf dingen: de datum, waar de aanvraag vandaan kwam, of hij bij je past, of er een offerte uitging, en hoe het afliep.</b>
+      </p>
+
+      <p>
+        Een spreadsheet is genoeg om te beginnen. Gebruik voor de afloop drie vaste keuzes: gewonnen, verloren of loopt nog. Laat bij verloren ook een reden invullen, zoals prijs, te laat of verkeerd gebied. Na een kwartaal zie je dan of je advertenties de verkeerde mensen aantrekken, of dat je offertes blijven liggen.
+      </p>
+
+      <p>
+        Vergeet de telefoon niet. Wie belt, vult geen formulier in. Vraag bij elk nieuw gesprek hoe iemand bij je kwam en zet het in dezelfde lijst. Hoe je de herkomst van een formulier vanzelf laat meekomen, lees je in{' '}
+        <Link href="/blog/crm-koppelen-aan-je-website">je website koppelen aan je CRM</Link>.
+      </p>
+
+      <H2 num="05">Kun je Google laten leren van gewonnen opdrachten?</H2>
+
+      <p>
+        <b>Ja. Je kunt de afloop van een aanvraag terugsturen naar Google Ads. Google kan de biedingen daarna richten op aanvragen die op je opdrachten lijken.</b>
+      </p>
+
+      <p>
+        Google koppelt de opdracht aan de klik met een klik-ID, of met het e-mailadres of telefoonnummer uit de aanvraag. Voor nieuwe koppelingen verwijst Google naar{' '}
+        <Ext href="https://support.google.com/google-ads/answer/2998031?hl=en">Data Manager</Ext>. Regel vooraf dat bezoekers weten wat je met hun gegevens doet en vraag toestemming waar dat moet.
+      </p>
+
+      <p>
+        Let op de termijn. Google bewaart de klik-ID{' '}
+        <Ext href="https://support.google.com/google-ads/answer/13321563?hl=en">90 dagen</Ext>. Duurt het bij jou langer tot een klant tekent, stuur dan ook een eerdere stap terug, zoals een verstuurde offerte.
+      </p>
+
+      <p>
+        Kijk je in Google Analytics, dan kan het beeld sinds 7 december 2026 anders zijn. Analytics zet ingelezen resultaten die het niet aan een bezoek kan koppelen in{' '}
+        <Ext href="https://support.google.com/analytics/answer/9164320?hl=en">een eigen groep, &quot;unassigned imported&quot;</Ext>. Zie je die groep verschijnen, dan is er niet ineens een nieuw kanaal bijgekomen.
+      </p>
+
+      <H2 num="06">Stevins perspectief</H2>
+
+      <p>
+        De termijn van 90 dagen en de nieuwe groep in Analytics komen uit de hulppagina&apos;s van Google. De bedragen in de tabel zijn verzonnen, om het rekenen te laten zien. Wat een opdracht in jouw vak mag kosten, staat er niet in. Dat hangt af van wat jij eraan overhoudt.
+      </p>
+
+      <p>
+        Pak vandaag de aanvragen van oktober erbij. Zet achter elke aanvraag of het een opdracht werd en reken het bedrag per opdracht uit. Lukt dat niet omdat je de afloop nergens terugvindt, dan weet je wat je als eerste moet regelen.
+      </p>
+
+      <p>
+        Wij kijken na of elke aanvraag, elk telefoontje en elke verkoop wordt geteld, en zetten de accounts op jouw naam. Wil je dit samen voor jouw bedrijf uitrekenen?{' '}
+        <Link href="/kennismaking">Plan een kennismaking</Link>.
+      </p>
 
       <EndRule />
     </>
