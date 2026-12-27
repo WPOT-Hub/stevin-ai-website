@@ -43,6 +43,25 @@ const STAPPEN = [
   },
 ]
 
+// Google naast Meta (W-535, opdracht van Koen via Dot, 27 dec 2026). Een bedacht
+// voorbeeld, geen klantcase. "Meestal bij Google" volgt de kennislaag: bij een
+// klein budget en bestaande zoekvraag eerst die zoekvraag bedienen
+// (docs/knowledge/ADVISOR_KNOWLEDGE.md in Stevin-Hub).
+const GOOGLE_META = [
+  {
+    t: 'Op Google zoekt iemand al',
+    d: "Een stel wil een nieuwe badkamer en typt 'badkamer laten plaatsen' in. Ze zien je advertentie en vragen een offerte aan. Zoekt er bij jou in de buurt bijna niemand, dan helpt meer budget voor die advertentie weinig.",
+  },
+  {
+    t: 'Op Instagram zien ze wat jij maakt',
+    d: 'De buren zitten op de bank en zien foto\'s van een badkamer die jij net hebt opgeleverd. Ze waren niet aan het zoeken, maar nu praten ze erover. Misschien vragen ze meteen een offerte aan. Misschien pas over een halfjaar.',
+  },
+  {
+    t: 'Samen kunnen ze elkaar helpen',
+    d: 'Wie je werk op Instagram zag, kan je later op Google opzoeken. Zoeken er genoeg mensen naar jouw vak, dan beginnen we meestal bij Google. Meta komt erbij als je meer mensen wilt bereiken dan er nu zoeken.',
+  },
+]
+
 const VRAGEN = [
   {
     v: 'Wat kost het om Google Ads uit te besteden?',
@@ -104,15 +123,39 @@ export default function RethinkGoogleAds() {
         <Punten items={STAPPEN} donker kolommen={3} />
       </DonkerBlok>
 
+      <section id="google-of-meta" className="scroll-mt-24 bg-[#F3F7FF] px-6" style={{ paddingTop: 104, paddingBottom: 104 }}>
+        <div className="mx-auto max-w-[1152px]">
+          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
+            Google of Meta?{' '}
+            <span className="kop-rust">Ze doen niet hetzelfde.</span>
+          </h2>
+          <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
+            Met een advertentie in de zoekresultaten van Google bereik je vooral mensen die al iets zoeken. Op Facebook en
+            Instagram, allebei van Meta, bereik je ook mensen die er nog niet mee bezig waren. Stel, je verkoopt en plaatst
+            badkamers.
+          </p>
+          <Punten items={GOOGLE_META} kolommen={3} />
+        </div>
+      </section>
+
       <section className="px-6" style={{ paddingTop: 104, paddingBottom: 104 }}>
         <div className="mx-auto max-w-[1152px]">
           <h2 className="m-0 max-w-[18ch] kop text-primary" style={h2Stijl}>
             Het gaat ons om opdrachten,{' '}
             <span className="kop-rust">niet om klikken.</span>
           </h2>
-          <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
-            We meten tot omzet: van klik naar aanvraag, telefoontje, offerte, opdracht en omzet.
-          </p>
+          <div className={`mt-6 flex max-w-[680px] flex-col gap-5 ${tekst}`}>
+            <p className="m-0">
+              Iemand ziet &apos;s avonds je advertentie op Instagram, klikt de volgende ochtend op je advertentie in Google en vraagt
+              een offerte aan. Google en Meta kunnen die aanvraag dan allebei meetellen. Tel je hun rapporten bij elkaar op, dan kom
+              je op twee aanvragen. Je kreeg er maar een.
+            </p>
+            <p className="m-0">
+              We gebruiken die rapporten om je advertenties bij te sturen. Of het werkt, kijken we na in je eigen cijfers: bij een
+              vakbedrijf de opdrachten, bij een webwinkel de betaalde bestellingen. Weten we ook wat inkoop, verzending en retouren je
+              kosten, dan rekenen we uit wat je eraan overhoudt.
+            </p>
+          </div>
         </div>
       </section>
 

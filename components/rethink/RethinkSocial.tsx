@@ -137,6 +137,7 @@ export default function RethinkSocial() {
           { label: 'Klantcases', href: '/case-studies', d: 'Wat we voor klanten deden, met de cijfers erbij.' },
           { label: 'Wie is eigenaar van je advertentiedata?', href: '/blog/wie-is-eigenaar-van-je-advertentiedata', d: 'Zo kijk je zelf na wie je advertenties betaalt.' },
           { label: 'Google Ads uitbesteden', href: '/google-ads-uitbesteden', d: 'Hetzelfde werk, voor je zoekadvertenties.' },
+          { label: 'Google of Meta?', href: '/google-ads-uitbesteden#google-of-meta', d: 'Wat het verschil is, met een badkamerzaak als voorbeeld.' },
         ]}
       />
 
