@@ -46,7 +46,7 @@ const HALTES: Halte[] = [
   {
     bron: 'offertes',
     kop: 'Je offerte blijft niet liggen.',
-    tekst: 'Een agent houdt bij welke offertes nog openstaan. Hoor je na een week niets, dan gaat er een belletje of een mailtje achteraan.',
+    tekst: 'Een agent houdt bij welke offertes nog openstaan. Hoor je na een week niets, dan belt of mailt je agent de klant.',
   },
   {
     bron: 'verkoop',
@@ -60,7 +60,7 @@ const HALTES: Halte[] = [
     bron: 'klantgegevens',
     kop: 'Hij komt terug.\nEn neemt\niemand mee.',
     tekst:
-      'Wie tevreden is, komt terug en vertelt het door. Je agent vraagt om een review en geeft een seintje als het tijd is voor onderhoud.',
+      'Wie tevreden is, komt terug en vertelt het door. Je agent vraagt om een review en laat je klant weten wanneer er weer onderhoud nodig is.',
   },
   {
     bron: 'brein',
@@ -106,8 +106,8 @@ export default function RethinkHome() {
               Van eerste klik tot vaste klant.
             </h1>
             <p className="m-0 mb-5 mt-5 max-w-[440px] text-[18px] leading-[1.5] text-white/80 tablet:max-w-[560px] zij:text-[19px]">
-              Stevin.AI is een agentic agency. We halen klanten voor je binnen en bouwen agents die het werk eromheen doen. Van het eerste
-              contact tot de opvolging.
+              Stevin.AI is een agentic agency. We halen klanten voor je binnen. Onze agents nemen de telefoon op,
+              plannen afspraken in en volgen je offertes op.
             </p>
             <Kennismaken cta="hero_kennismaking" />
           </>

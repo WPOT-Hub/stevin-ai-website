@@ -88,9 +88,10 @@ export default function Footer() {
               {/* De korte belofte uit D-086 (verkoopsynthese 11 okt). "Op jouw
                   naam." eraf op 14 okt (Koen: "je legt het er zo dik op"): de
                   footer zette het op elke pagina. Het staat waar het uitgelegd
-                  wordt, op /platform en /google-ads-uitbesteden. */}
+                  wordt, op /platform en /google-ads-uitbesteden. Zin vervangen op 28
+                  dec (W-367): de oude beloofde iets wat niemand kan nagaan. */}
               <p className="mt-4 max-w-[320px] text-balance text-[14px] leading-relaxed text-slate-400">
-                Stevin.AI zorgt dat je marketing blijft werken.
+                Wij houden je marketing in de gaten, ook als jij aan het werk bent.
               </p>
               <p className="m-0 mt-4 text-[14px] text-slate-300">
                 <a href={TELEFOON.tel} data-cta="footer_bellen" className="transition-colors hover:text-white">
