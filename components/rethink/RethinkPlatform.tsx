@@ -15,7 +15,10 @@ import { DonkerBlok, Garantie, Kennismaken, PaginaKop, Punten, h2Stijl, tekst } 
 
 
 
-const KETEN = ['Klikken', 'Aanvragen', 'Telefoontjes', 'Offertes', 'Opdrachten', 'Omzet']
+// Omzet is waar we op sturen en blijft het enige blauwe vakje. Referenties komt
+// erna, zonder nadruk (Koen, 27 dec 2026).
+const KETEN = ['Klikken', 'Aanvragen', 'Telefoontjes', 'Offertes', 'Opdrachten', 'Omzet', 'Referenties']
+const NADRUK = 'Omzet'
 
 const LADDER = [
   { t: 'Op jouw naam', d: 'Je accounts staan op naam van je eigen bedrijf.' },
@@ -92,12 +95,12 @@ export default function RethinkPlatform() {
             Het gaat ons om opdrachten,{' '}
             <span className="kop-rust">niet om klikken.</span>
           </h2>
-          <ol className="m-0 mt-10 flex list-none flex-wrap items-center gap-x-2 gap-y-3 p-0" aria-label="Wat we meten">
+          <ol className="m-0 mt-10 flex list-none flex-wrap items-center gap-x-2 gap-y-3 p-0" aria-label="Van klik tot referentie">
             {KETEN.map((k, i) => (
               <li key={k} className="flex items-center gap-2">
                 <span
                   className={`rounded-full border px-4 py-2 font-display text-[15px] font-bold ${
-                    i === KETEN.length - 1 ? 'border-accent bg-accent text-white' : 'border-border bg-surface text-primary'
+                    k === NADRUK ? 'border-accent bg-accent text-white' : 'border-border bg-surface text-primary'
                   }`}
                 >
                   {k}
