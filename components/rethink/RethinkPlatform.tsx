@@ -1,5 +1,5 @@
 import { ChevronRight } from 'lucide-react'
-import { DonkerBlok, Garantie, Kennismaken, PaginaKop, Punten, h2Stijl, tekst } from './RethinkBlokken'
+import { DonkerBlok, Garantie, Kennismaken, Knop, PaginaKop, Punten, h2Stijl, tekst } from './RethinkBlokken'
 
 // De nieuwe /platform, "Zo werkt Stevin" (W-535), in de stijl van de homepage.
 // Tekst uit de oude pagina (W-042, getoetst aan draaiende code) en de lagen
@@ -73,6 +73,38 @@ function Pijlers() {
   )
 }
 
+// Tweede deur naast marketing (Koen, 27 dec 2026: "ai native bouwen", "Dat is
+// wel maatwerk"). Het voorbeeld is Stevin zelf: bij klanten is de gewonnen tijd
+// nog niet gemeten, dus hier geen uren en geen klantnaam.
+function OokBouwen() {
+  return (
+    <section className="bg-surface px-6" style={{ paddingTop: 104, paddingBottom: 104 }} aria-labelledby="ook-bouwen">
+      <div className="mx-auto grid max-w-[1152px] gap-8 lg:grid-cols-2 lg:gap-16">
+        <h2 id="ook-bouwen" className="m-0 max-w-[14ch] kop text-primary" style={h2Stijl}>
+          Ook buiten marketing{' '}
+          <span className="kop-rust">bouwen we agents voor je.</span>
+        </h2>
+        <div className={`grid max-w-[560px] gap-6 ${tekst}`}>
+          <p className="m-0">
+            Zit je &rsquo;s avonds nog offertes te typen of bonnetjes uit te zoeken? We bouwen een agent die dat werk voor je klaarzet. Jij
+            kijkt het na en beslist.
+          </p>
+          <p className="m-0">
+            Zo werken we zelf ook. Onze agents bewaken campagnes, zetten facturen klaar en houden bij wat we met klanten afspreken. Zo
+            weten we wat werkt, en wat je beter zelf blijft doen.
+          </p>
+          <p className="m-0">
+            Het is maatwerk. We zoeken eerst samen uit welk werk je de meeste tijd kost. Daarna krijg je een voorstel met een prijs.
+          </p>
+          <div className="pt-2">
+            <Knop cta="platform_ook_bouwen" />
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}
+
 export default function RethinkPlatform() {
   return (
     <main className="bg-white">
@@ -116,6 +148,8 @@ export default function RethinkPlatform() {
       </section>
 
       <Pijlers />
+
+      <OokBouwen />
 
       <DonkerBlok seed={41} label="De volgorde">
         <h2 className="m-0 max-w-[20ch] kop text-white" style={h2Stijl}>
