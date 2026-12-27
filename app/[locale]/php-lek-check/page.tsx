@@ -7,9 +7,8 @@ import PhpCheck from '@/components/PhpCheck'
 import NodeWatermerk from '@/components/rethink/NodeWatermerk'
 import { Punten, Vragen, h2Stijl, tekst, type Vraag } from '@/components/rethink/RethinkBlokken'
 
-// W-663 (26 okt 2026, D-110): het aanbod onderaan is de Black Friday-actie
-// (tot en met 30 november, vijf plekken); voorwaarden op /black-friday. Na
-// 30 november gaat de actie hier en op /black-friday weg (CRM-taak 1 dec).
+// W-663 (28 dec 2026): de Black Friday-actie (D-110) liep af op 30 november en
+// is hier weg. /black-friday verwijst door naar /tarieven (data/redirects.json).
 // W-652 (23 okt 2026): PHP-lekcheck. Indexeerbaar op Koens vraag ("Bouw en
 // SEO erop"). SERP van 23 okt voor "php lek check website" en "php lek
 // controleren" is gemengd (nieuws, uitleg, tools), zie
@@ -77,7 +76,7 @@ const VRAGEN: Vraag[] = [
   // antagonist, php update strato).
   {
     v: 'Kan ik mijn huidige site laten ombouwen?',
-    a: 'Meestal wel. We kijken eerst wat je site doet. Een gewone bedrijfssite bouwen we opnieuw op zonder PHP, met je huidige teksten en beelden. Heb je een webshop, een inlog of een boekingssysteem, dan zeggen we vooraf eerlijk wat er zonder PHP wel en niet kan. Tot en met 30 november geldt onze Black Friday-actie: teken je voor een jaar met Stevin.AI, dan bouwen we je nieuwe site gratis, met een jaar hosting erbij. Vijf plekken; de voorwaarden staan op stevin.ai/black-friday.',
+    a: 'Meestal wel. We kijken eerst wat je site doet. Een gewone bedrijfssite bouwen we opnieuw op zonder PHP, met je huidige teksten en beelden. Heb je een webshop, een inlog of een boekingssysteem, dan zeggen we vooraf eerlijk wat er zonder PHP wel en niet kan.',
   },
   {
     v: 'Hoe stap ik over van PHP?',
@@ -244,29 +243,26 @@ export default async function PhpLekCheckPage({ params }: Props) {
       {/* Aanbod */}
       <section id="aanbod" className="scroll-mt-24 px-6" style={{ paddingTop: 104, paddingBottom: 104 }}>
         <div className="mx-auto max-w-[900px]">
-          <p className={label}>Black Friday 2026, tot en met 30 november</p>
           <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
-            Een nieuwe website zonder PHP, gratis.
+            Een nieuwe website zonder PHP.
           </h2>
           <div className={`mt-8 flex flex-col gap-5 ${tekst}`}>
             <p className="m-0">
-              Wij bouwen websites die geen PHP nodig hebben: snel, bijgewerkt en met meting erin, zodat je per advertentie ziet wat die
-              oplevert, van klik tot klant.
+              Wij bouwen websites die geen PHP nodig hebben: snel, bijgewerkt en met meting erin. Zo zie je per advertentie
+              wat die oplevert, van klik tot klant.
             </p>
             <p className="m-0">
-              Teken tot en met 30 november voor een jaar met Stevin.AI, dan bouwen we je nieuwe website gratis, met een jaar
-              hosting erbij. Vijf plekken, op volgorde van tekenen. Laat je gegevens achter, dan bellen we je.
+              Laat je gegevens achter, dan bellen we je. Je hoort de prijs voordat je iets tekent. Je domein blijft van jou.
             </p>
           </div>
           <div className="mt-10">
             {/* W-671: een keuze in plaats van een open vraag, zodat Koen een aanvraag
                 kan kwalificeren ("zo kan ik niet kwalificeren met een opmerking"). */}
             <ContactForm
-              subject="PHP-lekcheck: gratis website zonder PHP"
+              subject="PHP-lekcheck: website zonder PHP"
               keuzeLabel="Waar ben je naar op zoek?"
               bedrijfEnTelefoonVerplicht
               keuzes={[
-                'Ik wil graag meer info over de actie',
                 'Ik wil mijn huidige site laten ombouwen',
                 'Ik wil een nieuwe site',
                 'Ik wil meer klanten uit mijn advertenties',
@@ -277,13 +273,6 @@ export default async function PhpLekCheckPage({ params }: Props) {
               messagePlaceholder="Bijvoorbeeld het adres van je huidige site, of wat je zoekt."
             />
           </div>
-          <p className="m-0 mt-6 text-sm text-muted">
-            Aan de actie zitten voorwaarden. Die staan op{' '}
-            <Link href="/black-friday" className="underline" data-cta="php_lek_check_black_friday_voorwaarden">
-              de Black Friday-pagina
-            </Link>
-            , en we lopen ze samen door. Je domein blijft van jou.
-          </p>
         </div>
       </section>
 
