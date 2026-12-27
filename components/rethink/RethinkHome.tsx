@@ -23,7 +23,7 @@ const HALTES: Halte[] = [
   {
     bron: 'google_ads',
     // Koens eigen kop, 26 dec 2026 11:15.
-    kop: 'Vindt hij jou,\nof je concurrent?',
+    kop: 'Vindt je klant jou,\nof je concurrent?',
     tekst:
       'Je klant pakt zijn telefoon. Hij zoekt in Google, of hij vraagt het aan ChatGPT. Wij zorgen dat hij jou vindt, voor het werk dat jij het liefst doet.',
   },
