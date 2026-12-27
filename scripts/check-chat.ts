@@ -41,6 +41,8 @@ const PAGINAS = [
   'RethinkSocial',
   'RethinkMarketingIntelligence',
   'RethinkContact',
+  // Gedeelde blokken, zoals de garantie met de opzegtermijn.
+  'RethinkBlokken',
 ].map((n) => `components/rethink/${n}.tsx`)
 
 /**
@@ -60,7 +62,10 @@ const VRAGEN: { vraag: string; bevat: string[][] }[] = [
 ]
 const WEET_NIET = /\b(weet ik niet|weten we niet|niet zeker|zoeken we graag voor je uit)\b/i
 
-/** Alle tekst van minstens drie woorden die op de pagina kan staan, in volgorde. */
+/**
+ * Alle tekst die een bezoeker kan lezen, in volgorde. Een losse string telt mee vanaf drie woorden (korter is
+ * meestal een sleutel of een kleur) of als er een bedrag in staat, zoals 'vanaf €1.499'.
+ */
 function tekstVan(pad: string): string {
   const bron = ts.createSourceFile(pad, fs.readFileSync(pad, 'utf8'), ts.ScriptTarget.Latest, true, ts.ScriptKind.TSX)
   const uit: string[] = []
@@ -69,7 +74,7 @@ function tekstVan(pad: string): string {
     if (ts.isJsxAttribute(n) && ['className', 'style'].includes(n.name.getText(bron))) return
     if (ts.isJsxText(n) || ts.isStringLiteralLike(n) || ts.isTemplateHead(n) || ts.isTemplateMiddleOrTemplateTail(n)) {
       const t = n.text.replace(/\s+/g, ' ').trim()
-      if (t.split(' ').length >= 3) uit.push(t)
+      if (t && (ts.isJsxText(n) || t.split(' ').length >= 3 || t.includes('€'))) uit.push(t)
     }
     ts.forEachChild(n, loop)
   }
