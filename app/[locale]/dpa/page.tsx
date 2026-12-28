@@ -28,7 +28,7 @@ export default async function DPAPage({ params }: Props) {
   const { locale } = await params
   setRequestLocale(locale)
   const isEn = locale === 'en'
-  const lastUpdated = isEn ? '29 September 2026' : '29 september 2026'
+  const lastUpdated = isEn ? '28 December 2026' : '28 december 2026'
 
   return (
     <main className="bg-surface text-primary">
@@ -106,23 +106,35 @@ function DpaDutch() {
 
       <h2>5. Subverwerkers</h2>
       <p>
-        De Klant geeft Stevin algemene toestemming om subverwerkers in te schakelen.
-        Stevin schakelt subverwerkers in voor de volgende categorieen:
-      </p>
-      <ul>
-        <li>database (EU, Frankfurt) en hosting;</li>
-        <li>transactionele e-mail;</li>
-        <li>notificaties;</li>
-        <li>AI-leveranciers via betaalde API's, zonder training op klantdata;</li>
-        <li>gebruiksanalyse in het klantportaal, alleen na toestemming.</li>
-      </ul>
-      <p>
-        De actuele lijst met namen staat als Bijlage 1 in het Stevin-account van de Klant
-        (Desk en klantportaal) en wordt op verzoek toegestuurd.
+        De Klant geeft Stevin algemene schriftelijke toestemming om subverwerkers in te
+        schakelen en te vervangen. Een subverwerker is een bedrijf dat voor Stevin
+        persoonsgegevens van de Klant verwerkt.
       </p>
       <p>
-        Wijzigingen in deze lijst worden minimaal 30 dagen vooraf aangekondigd via e-mail.
-        De Klant kan binnen die termijn schriftelijk bezwaar maken.
+        Bijlage 1 staat in het Stevin-account van de Klant. Daarin staat per subverwerker
+        de naam, de contactgegevens, het werk, de plaats van verwerking en hoe de gegevens
+        beschermd zijn. Stevin stuurt de bijlage ook op verzoek.
+      </p>
+      <p>
+        Komt er een subverwerker bij of vervangt Stevin er een, dan meldt Stevin dat
+        minstens 14 dagen vooraf, per e-mail of met een melding in het Stevin-account. De
+        Klant kan binnen die termijn bezwaar maken om een reden die met de bescherming van
+        persoonsgegevens te maken heeft. Zonder bezwaar mag Stevin de subverwerker
+        inschakelen.
+      </p>
+      <p>
+        Bij bezwaar zoeken partijen samen een oplossing. Tot die tijd zet Stevin de
+        subverwerker niet in voor de Klant. Is er na 30 dagen geen oplossing, dan mag de
+        Klant het onderdeel opzeggen waarvoor de subverwerker nodig is.
+      </p>
+      <p>
+        Stevin kiest binnen deze overeenkomst zelf welke software, tools en AI-modellen het
+        gebruikt. Komt er geen subverwerker bij, dan hoeft Stevin dat niet te melden.
+      </p>
+      <p>
+        Stevin legt elke subverwerker dezelfde verplichtingen voor gegevensbescherming op en
+        blijft tegenover de Klant volledig aansprakelijk voor de nakoming daarvan.
+        Subverwerkers mogen de persoonsgegevens niet gebruiken om AI-modellen te trainen.
       </p>
 
       <h2>6. Internationale doorgifte</h2>
@@ -219,19 +231,36 @@ function DpaEnglish() {
       </ul>
 
       <h2>5. Sub-processors</h2>
-      <p>Customer grants Stevin general authorisation to engage sub-processors. Stevin engages sub-processors in the following categories:</p>
-      <ul>
-        <li>database (EU, Frankfurt) and hosting;</li>
-        <li>transactional email;</li>
-        <li>notifications;</li>
-        <li>AI providers through paid APIs, without training on Customer data;</li>
-        <li>usage analytics in the client portal, only with consent.</li>
-      </ul>
       <p>
-        The current list of names is available as Annex 1 in Customer&apos;s Stevin account
-        (Desk and client portal) and is sent on request.
+        Customer grants Stevin general written authorisation to engage and replace
+        sub-processors. A sub-processor is a company that processes Customer&apos;s personal
+        data on behalf of Stevin.
       </p>
-      <p>Changes to this list are announced at least 30 days in advance by email. Customer may object in writing within that period.</p>
+      <p>
+        Annex 1 is available in Customer&apos;s Stevin account. For each sub-processor it states
+        the name, contact details, the work, the place of processing and how the data is
+        protected. Stevin also sends the annex on request.
+      </p>
+      <p>
+        If Stevin adds or replaces a sub-processor, it gives notice at least 14 days in
+        advance, by email or through a notification in the Stevin account. Customer may object
+        within that period for a reason related to the protection of personal data. Without an
+        objection, Stevin may engage the sub-processor.
+      </p>
+      <p>
+        If Customer objects, the parties look for a solution together. Until then, Stevin does
+        not use the sub-processor for Customer. If there is no solution after 30 days,
+        Customer may terminate the part of the service that requires the sub-processor.
+      </p>
+      <p>
+        Within this agreement, Stevin decides which software, tools and AI models it uses. If
+        no sub-processor is added, Stevin does not have to give notice.
+      </p>
+      <p>
+        Stevin imposes the same data protection obligations on each sub-processor and remains
+        fully liable to Customer for their performance. Sub-processors may not use the personal
+        data to train AI models.
+      </p>
 
       <h2>6. International transfers</h2>
       <p>
