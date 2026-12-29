@@ -2,13 +2,13 @@
 
 import { useState, useEffect, useRef } from 'react'
 import { getStoredConsent, storeConsent, updateGoogleConsent, hasAnalyticsConsent, type ConsentChoice } from '@/lib/consent'
+import { ChevronDown, ChevronRight } from 'lucide-react'
 import Logo from '@/components/Logo'
 import { pushDataLayerEvent } from '@/lib/datalayer'
 
 function Toggle({ label, checked, onChange }: { label: string; checked: boolean; onChange: (v: boolean) => void }) {
   return (
     <label className="inline-flex items-center gap-2 cursor-pointer flex-shrink-0">
-      <span aria-hidden="true" className="w-6 text-right text-xs font-semibold text-primary">{checked ? 'Aan' : 'Uit'}</span>
       <input
         type="checkbox"
         role="switch"
@@ -17,8 +17,80 @@ function Toggle({ label, checked, onChange }: { label: string; checked: boolean;
         onChange={(e) => onChange(e.target.checked)}
         className="sr-only peer"
       />
-      <div className="relative w-10 h-[22px] bg-slate-500 rounded-full peer peer-focus-visible:ring-2 peer-focus-visible:ring-accent peer-focus-visible:ring-offset-2 peer-checked:bg-accent transition-colors after:content-[''] after:absolute after:top-[3px] after:left-[3px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:after:translate-x-[18px]" />
+      <div className="relative w-12 h-[26px] bg-slate-500 rounded-full peer peer-focus-visible:ring-2 peer-focus-visible:ring-accent peer-focus-visible:ring-offset-2 peer-checked:bg-primary transition-colors after:content-[''] after:absolute after:top-[3px] after:left-[3px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:after:translate-x-[22px]" />
     </label>
+  )
+}
+
+type Tab = 'toestemming' | 'details' | 'over'
+const TABS: { id: Tab; label: string }[] = [
+  { id: 'toestemming', label: 'Toestemming' },
+  { id: 'details', label: 'Details' },
+  { id: 'over', label: 'Over' },
+]
+
+// Gelijk aan de cookietabel op /privacy (gemeten 13 nov 2026). Wijzigt die
+// tabel, wijzig dan deze lijst mee: het getal achter de kop telt de namen.
+const SOORTEN = {
+  noodzakelijk: {
+    label: 'Noodzakelijk',
+    tekst: 'Nodig om de website te laten werken. Deze staan altijd aan.',
+    cookies: [
+      ['NEXT_LOCALE', 'stevin.ai', 'onthoudt je taalkeuze'],
+      ['stevin_consent', 'stevin.ai', 'onthoudt je cookiekeuze'],
+    ],
+  },
+  statistieken: {
+    label: 'Statistieken',
+    tekst: 'Laten ons zien hoe bezoekers de website gebruiken, met Google Analytics en Microsoft Clarity.',
+    cookies: [
+      ['_ga', 'Google Analytics', 'herkent een terugkerende browser'],
+      ['_ga_WGB40XGYLF', 'Google Analytics', 'herkent een terugkerende browser'],
+      ['FPID', 'Google Analytics', 'herkent een terugkerende browser'],
+      ['FPLC', 'Google Analytics', 'koppelt bezoeken binnen een dag'],
+      ['_clck', 'Microsoft Clarity', 'herkent een terugkerende browser'],
+      ['_clsk', 'Microsoft Clarity', 'bundelt paginabezoeken tot een sessie'],
+      ['MUID', 'Microsoft', 'herkent een browser bij Microsoft'],
+      ['MR', 'Microsoft, bing.com', 'ververst de Microsoft-ID'],
+      ['SRM_B', 'Microsoft, bing.com', 'herkent de Microsoft-ID'],
+      ['MR', 'Microsoft, clarity.ms', 'ververst de Microsoft-ID'],
+      ['SM', 'Microsoft, clarity.ms', 'sessie van de Microsoft-ID'],
+      ['ANONCHK', 'Microsoft, clarity.ms', 'controle van de Microsoft-ID'],
+    ],
+  },
+  marketing: {
+    label: 'Marketing',
+    tekst: 'Meten welke advertenties op Google, Facebook en Instagram aanvragen opleveren.',
+    cookies: [['_fbp', 'Meta', 'herkent een browser voor het meten van advertenties']],
+  },
+}
+
+function Soort({ soort, children }: { soort: (typeof SOORTEN)[keyof typeof SOORTEN]; children: React.ReactNode }) {
+  const [open, setOpen] = useState(false)
+  return (
+    <div className="border-b border-border py-4 last:border-b-0">
+      <div className="flex items-center justify-between gap-4">
+        <button type="button" aria-expanded={open} onClick={() => setOpen(!open)} className="flex min-h-[26px] items-center gap-3 text-left text-base font-bold text-primary">
+          <ChevronDown aria-hidden="true" className={`h-4 w-4 flex-shrink-0 transition-transform ${open ? 'rotate-180' : ''}`} />
+          {soort.label}
+          <span className="rounded-full bg-slate-200 px-2 py-0.5 text-xs font-semibold">
+            {soort.cookies.length}
+            <span className="sr-only"> cookies</span>
+          </span>
+        </button>
+        {children}
+      </div>
+      <p className="mt-2 pl-7 text-sm leading-relaxed text-muted">{soort.tekst}</p>
+      {open && (
+        <ul className="mt-3 space-y-1.5 pl-7 text-xs leading-relaxed text-muted">
+          {soort.cookies.map(([naam, van, doel]) => (
+            <li key={naam + van}>
+              <span className="font-semibold text-primary">{naam}</span> ({van}): {doel}
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
   )
 }
 
@@ -46,7 +118,9 @@ export default function ConsentBanner() {
   const [showPreferences, setShowPreferences] = useState(false)
   const [analyticsChecked, setAnalyticsChecked] = useState(false)
   const [marketingChecked, setMarketingChecked] = useState(false)
+  const [tab, setTab] = useState<Tab>('details')
   const bannerRef = useRef<HTMLDivElement>(null)
+  const vensterRef = useRef<HTMLDialogElement>(null)
 
   useEffect(() => {
     const stored = getStoredConsent()
@@ -80,6 +154,19 @@ export default function ConsentBanner() {
       html.style.scrollPaddingBottom = ''
     }
   }, [visible])
+
+  // showModal houdt de focus in het venster en laat Escape terug naar de balk gaan.
+  useEffect(() => {
+    const venster = vensterRef.current
+    if (!visible || !venster) return
+    if (showPreferences && !venster.open) venster.showModal()
+    if (!showPreferences && venster.open) venster.close()
+  }, [showPreferences, visible])
+
+  function openVenster() {
+    setTab('details')
+    setShowPreferences(true)
+  }
 
   function handleChoice(choice: ConsentChoice) {
     if (!choice) return
@@ -129,106 +216,140 @@ export default function ConsentBanner() {
 
   if (!visible) return null
 
-  // W-1110 (29 dec 2026, Koen: "Gaan we gewoon nabouwen"): brede witte balk
-  // tegen de onderrand met het logo links en de knoppen gestapeld rechts. Koens
-  // keuze (29 dec 2026, twee keer): "Alles toestaan / Aanpassen" als enige knoppen.
-  // Weigeren staat als link in de tekst op dezelfde laag, in een klik. Codex keurde
-  // dat af (PR 410): de Autoriteit Persoonsgegevens vraagt een gelijke weigerknop.
+  // W-1110 en W-1111 (29 dec 2026, Koen: "Exact deze", met twee schermbeelden):
+  // een balk met "Alles toestaan" en "Aanpassen", daarachter een venster met drie
+  // tabbladen. Twee bewuste verschillen met het voorbeeld: de schuifjes staan
+  // vooraf uit, want een vooraf aangezet vakje is geen toestemming (HvJ EU,
+  // Planet49, C-673/17), en "Weigeren" staat als link op de eerste laag.
+  const tekst = 'Met jouw toestemming gebruiken we cookies en delen we persoonsgegevens met Google, Microsoft en Meta om bezoek en advertentieresultaten te meten. Aanvragen en contactklikken melden we ook zonder toestemming aan Meta.'
+  const link = 'font-bold text-primary underline-offset-2 hover:underline'
   return (
-    <div ref={bannerRef} className="fixed bottom-0 left-0 right-0 z-[60]">
-      <div className="max-h-[100dvh] overflow-y-auto rounded-t-2xl bg-white shadow-[0_-8px_40px_rgba(10,22,40,0.25)]">
-        {!showPreferences ? (
-          /* Main banner */
-          <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 pb-4 pt-3.5 md:flex-row md:items-center md:gap-8 md:px-8 lg:gap-10 lg:py-7">
+    <>
+      <div ref={bannerRef} className={`fixed bottom-0 left-0 right-0 z-[60] ${showPreferences ? 'invisible' : ''}`}>
+        <div className="max-h-[100dvh] overflow-y-auto rounded-t-2xl bg-white shadow-[0_-8px_40px_rgba(10,22,40,0.25)]">
+          <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 pb-4 pt-3.5 md:flex-row md:items-center md:gap-8 md:px-8 lg:gap-12 lg:py-6">
             <Logo variant="primary" width={150} height={24} className="hidden w-[150px] flex-shrink-0 lg:block" />
             <div className="min-w-0 flex-1">
-              <h3 className="mb-0.5 text-sm font-bold text-primary md:mb-1 md:text-base">
-                Deze website gebruikt cookies
+              <h3 className="mb-0.5 text-sm font-bold text-primary md:mb-1.5 md:text-base">
+                Deze website maakt gebruik van cookies
               </h3>
-              <p className="text-xs leading-snug text-muted md:text-sm md:leading-relaxed">
-                Met jouw toestemming gebruiken we cookies en delen we persoonsgegevens met Google, Microsoft en Meta om bezoek en advertentieresultaten te meten. Aanvragen en contactklikken melden we ook zonder toestemming aan Meta.{' '}
-                <button type="button" onClick={() => handleChoice('necessary')} className="font-medium text-primary underline underline-offset-2">
+              <p className="text-xs leading-snug text-muted md:text-sm md:leading-relaxed">{tekst}</p>
+              <div className="mt-2 flex gap-6 text-xs md:mt-3 md:text-sm">
+                <button type="button" onClick={openVenster} className={`inline-flex items-center gap-1 ${link}`}>
+                  Details tonen
+                  <ChevronRight aria-hidden="true" className="h-4 w-4" />
+                </button>
+                <button type="button" onClick={() => handleChoice('necessary')} className={link}>
                   Weigeren
-                </button>{' '}
-                <a href="https://stevin.ai/privacy" className="font-medium text-primary underline underline-offset-2">
-                  Privacyverklaring
-                </a>
-              </p>
+                </button>
+              </div>
             </div>
-            <div className="grid grid-cols-2 gap-2 md:w-72 md:flex-shrink-0 lg:w-64 lg:grid-cols-1 lg:gap-2.5">
+            <div className="grid grid-cols-2 gap-2 md:w-72 md:flex-shrink-0 lg:w-60 lg:grid-cols-1 lg:gap-2.5">
               <button
+                type="button"
                 onClick={() => handleChoice('all')}
-                className="w-full rounded-lg border-2 border-accent bg-accent px-2 py-2.5 text-[15px] font-bold lg:px-6 lg:py-3 lg:text-base text-primary transition-opacity hover:opacity-90"
+                className="w-full rounded-md border-2 border-accent bg-accent px-2 py-2.5 text-[15px] font-bold text-primary transition-opacity hover:opacity-90 lg:text-base"
               >
                 Alles toestaan
               </button>
               <button
-                onClick={() => setShowPreferences(true)}
-                className="w-full rounded-lg border-2 border-primary bg-white px-2 py-2.5 text-[15px] lg:px-6 lg:py-3 lg:text-base font-bold text-primary transition-colors hover:border-primary"
+                type="button"
+                onClick={openVenster}
+                className="inline-flex w-full items-center justify-center gap-2 rounded-md border-2 border-primary bg-white px-2 py-2.5 text-[15px] font-bold text-primary transition-colors hover:bg-surface lg:text-base"
               >
                 Aanpassen
+                <ChevronRight aria-hidden="true" className="h-4 w-4" />
               </button>
             </div>
           </div>
-        ) : (
-          /* Preferences panel */
-          <div className="mx-auto max-w-2xl p-5 sm:p-8">
-            <h3 className="text-base font-bold text-primary mb-4">
-              Cookie-instellingen
-            </h3>
-            <div className="space-y-2 sm:space-y-3 mb-4 sm:mb-6">
-              {/* Noodzakelijk, altijd aan */}
-              <div className="flex items-start justify-between gap-4 p-3 sm:p-4 rounded-xl bg-surface">
-                <div>
-                  <p className="text-sm font-semibold text-primary">Noodzakelijk</p>
-                  <p className="text-xs text-muted mt-0.5">Vereist voor de werking van de website.</p>
-                </div>
-                <span className="text-xs font-medium text-muted bg-white px-2.5 py-1 rounded-full border border-border flex-shrink-0">Altijd aan</span>
-              </div>
+        </div>
+      </div>
 
-              {/* Statistieken: analytics_storage */}
-              <div className="flex items-start justify-between gap-4 p-3 sm:p-4 rounded-xl bg-surface">
-                <div>
-                  <p className="text-sm font-semibold text-primary">Statistieken</p>
-                  <p className="text-xs text-muted mt-0.5">Helpt ons begrijpen hoe bezoekers de site gebruiken (Google Analytics, Microsoft Clarity).</p>
-                </div>
-                <Toggle label="Statistieken" checked={analyticsChecked} onChange={setAnalyticsChecked} />
-              </div>
-
-              {/* Marketing: ad_storage, ad_user_data, ad_personalization */}
-              <div className="flex items-start justify-between gap-4 p-3 sm:p-4 rounded-xl bg-surface">
-                <div>
-                  <p className="text-sm font-semibold text-primary">Marketing</p>
-                  <p className="text-xs text-muted mt-0.5">Campagne- en conversiemeting (Google Ads, Meta). Nodig om leadkwaliteit en campagne-effectiviteit te meten.</p>
-                </div>
-                <Toggle label="Marketing" checked={marketingChecked} onChange={setMarketingChecked} />
-              </div>
-            </div>
-
-            <div className="flex flex-col gap-2.5 sm:flex-row">
+      <dialog
+        ref={vensterRef}
+        aria-label="Cookie-instellingen"
+        onClose={() => setShowPreferences(false)}
+        className="m-auto h-[min(580px,calc(100dvh-24px))] w-[min(735px,calc(100vw-24px))] max-w-none overflow-hidden rounded-xl bg-white p-0 text-primary shadow-2xl backdrop:bg-black/50"
+      >
+        <div className="flex h-full flex-col">
+          <div className="flex items-center border-b border-border px-5 py-3 sm:py-5 [@media(max-height:480px)]:hidden">
+            <Logo variant="primary" width={130} height={21} className="w-[130px]" />
+          </div>
+          <div role="tablist" aria-label="Cookie-instellingen" className="grid flex-shrink-0 grid-cols-3 border-b border-border">
+            {TABS.map(({ id, label }, i) => (
               <button
-                onClick={handleSavePreferences}
-                className="w-full rounded-lg border-2 border-primary bg-white px-6 py-3 text-base font-bold text-primary transition-colors hover:bg-surface"
+                key={id}
+                id={`cookie-tab-${id}`}
+                type="button"
+                role="tab"
+                aria-selected={tab === id}
+                aria-controls="cookie-paneel"
+                tabIndex={tab === id ? 0 : -1}
+                autoFocus={id === 'details'}
+                onClick={() => setTab(id)}
+                onKeyDown={(e) => {
+                  const stap = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? 2 : 0
+                  if (!stap) return
+                  const volgende = TABS[(i + stap) % 3].id
+                  setTab(volgende)
+                  document.getElementById(`cookie-tab-${volgende}`)?.focus()
+                }}
+                className={`-mb-px border-b-[3px] px-1 py-3 text-sm font-bold focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-accent ${tab === id ? 'border-primary text-primary' : 'border-transparent text-muted hover:text-primary'}`}
               >
-                Selectie toestaan
+                {label}
               </button>
-              <button
-                onClick={() => handleChoice('all')}
-                className="w-full rounded-lg border-2 border-accent bg-accent px-6 py-3 text-base font-bold text-primary transition-opacity hover:opacity-90"
-              >
-                Alles toestaan
-              </button>
-            </div>
+            ))}
+          </div>
+          <div id="cookie-paneel" role="tabpanel" aria-labelledby={`cookie-tab-${tab}`} className="min-h-0 flex-1 overflow-y-auto px-5">
+            {tab === 'toestemming' && (
+              <div className="py-5">
+                <h3 className="mb-2 text-base font-bold">Deze website maakt gebruik van cookies</h3>
+                <p className="text-sm leading-relaxed text-muted">{tekst}</p>
+              </div>
+            )}
+            {tab === 'details' && (
+              <>
+                <Soort soort={SOORTEN.noodzakelijk}>
+                  <span className="flex-shrink-0 text-xs font-semibold text-muted">Altijd aan</span>
+                </Soort>
+                <Soort soort={SOORTEN.statistieken}>
+                  <Toggle label="Statistieken" checked={analyticsChecked} onChange={setAnalyticsChecked} />
+                </Soort>
+                <Soort soort={SOORTEN.marketing}>
+                  <Toggle label="Marketing" checked={marketingChecked} onChange={setMarketingChecked} />
+                </Soort>
+              </>
+            )}
+            {tab === 'over' && (
+              <div className="space-y-3 py-5 text-sm leading-relaxed text-muted">
+                <p>Cookies zijn kleine tekstbestanden die een website in je browser bewaart. Noodzakelijke cookies mogen we altijd plaatsen. Voor de andere vragen we je toestemming.</p>
+                <p>Je kunt je keuze altijd wijzigen of intrekken via Cookies onderaan de website.</p>
+                <p>
+                  Wie we zijn, hoe je ons bereikt en wat we met je gegevens doen, lees je in onze{' '}
+                  <a href="https://stevin.ai/privacy" className="font-medium text-primary underline underline-offset-2">privacyverklaring</a>.
+                </p>
+              </div>
+            )}
+          </div>
+          <div className="grid flex-shrink-0 grid-cols-2 gap-2 border-t border-border p-3 sm:flex sm:justify-end sm:px-5">
             <button
-              onClick={() => setShowPreferences(false)}
-              className="mt-3 w-full py-1 text-center text-sm font-medium text-muted underline underline-offset-2 hover:text-primary"
+              type="button"
+              onClick={handleSavePreferences}
+              className="rounded-md border-2 border-primary bg-white px-2 py-2.5 text-[15px] font-bold text-primary transition-colors hover:bg-surface sm:w-56 sm:text-base"
             >
-              Terug
+              Selectie toestaan
+            </button>
+            <button
+              type="button"
+              onClick={() => handleChoice('all')}
+              className="rounded-md border-2 border-accent bg-accent px-2 py-2.5 text-[15px] font-bold text-primary transition-opacity hover:opacity-90 sm:w-56 sm:text-base"
+            >
+              Alles toestaan
             </button>
           </div>
-        )}
-      </div>
-    </div>
+        </div>
+      </dialog>
+    </>
   )
 }
 
