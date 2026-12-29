@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useLocale } from 'next-intl'
+import { usePathname } from '@/i18n/navigation'
 import { MessageCircle, Phone, Send, Star, X } from 'lucide-react'
 import { pushDataLayerEvent } from '@/lib/datalayer'
 import { generateEventId, getLeadContext, pushConversionEvent } from '@/lib/tracking'
@@ -134,6 +135,18 @@ export default function Vraagbot() {
   const [whatsapp, setWhatsapp] = useState<string>(TELEFOON.whatsapp)
   const [formulier, setFormulier] = useState(false)
   // Rood bolletje met 1 op de knop tot iemand de chat een keer heeft geopend, net als een gemist bericht.
+  // Staat er een formulier in beeld (data-chat-wijkt), dan wijken de knop en het wolkje:
+  // ze lagen anders over de velden en de verzendknop. Voorbij het formulier zijn ze terug.
+  const [wijkt, setWijkt] = useState(false)
+  const pad = usePathname()
+  useEffect(() => {
+    setWijkt(false)
+    const el = document.querySelector('[data-chat-wijkt]')
+    if (!el) return
+    const kijker = new IntersectionObserver(([e]) => setWijkt(e.isIntersecting))
+    kijker.observe(el)
+    return () => kijker.disconnect()
+  }, [pad])
   const [ongelezen, setOngelezen] = useState(false)
   const [score, setScore] = useState<string | null>(null)
   useEffect(() => {
@@ -294,7 +307,7 @@ export default function Vraagbot() {
 
   return (
     <>
-      {!open && (
+      {!open && !wijkt && (
         <button
           type="button"
           onClick={openen}
@@ -311,7 +324,7 @@ export default function Vraagbot() {
         </button>
       )}
       {/* Op tablet en groter vervangt dit wolkje de knop: een kaart met begroeting, startknoppen en onderaan de knop zelf (Koen 9 dec: niet uit twee delen). */}
-      {!open && wolk && (
+      {!open && wolk && !wijkt && (
         <div className="vraagbot-wolk fixed bottom-24 right-4 z-50 hidden w-[340px] overflow-visible rounded-[14px] border border-[#d6dde8] bg-white text-[#1f2933] shadow-[0_12px_40px_rgba(15,23,42,0.25)] sm:block lg:bottom-6 lg:right-6">
           {ongelezen && (
             <span aria-label={t.nieuw} className="absolute -right-2 -top-2 flex h-6 w-6 items-center justify-center rounded-full bg-[#d23f57] text-[13px] font-bold text-white ring-2 ring-white">1</span>

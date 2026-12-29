@@ -259,7 +259,7 @@ export function Kennismaken({
  */
 export function Garantie() {
   return (
-    <section className="px-6" style={{ paddingTop: 80, paddingBottom: 32 }}>
+    <section id="garantie" className="scroll-mt-24 px-6" style={{ paddingTop: 80, paddingBottom: 32 }}>
       <div className="mx-auto flex max-w-[1152px] rounded-[20px] bg-[#F3F7FF] px-8 py-10 sm:px-12">
         <div>
         <p className="m-0 koplabel text-accent">Starten zonder zorgen</p>
