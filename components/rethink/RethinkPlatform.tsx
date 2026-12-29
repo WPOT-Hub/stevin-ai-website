@@ -86,8 +86,8 @@ function OokBouwen() {
         </h2>
         <div className={`grid max-w-[560px] gap-6 ${tekst}`}>
           <p className="m-0">
-            Zit je &rsquo;s avonds nog planningen te maken of bonnetjes uit te zoeken? We bouwen een agent die dat werk voor je klaarzet. Jij
-            kijkt het na en beslist.
+            Zit je &rsquo;s avonds nog planningen te maken of bonnetjes uit te zoeken? Je hoeft niet te weten wat AI voor je kan doen.
+            Vertel ons welk werk je avonden kost, dan bouwen we een agent die het voor je klaarzet. Jij kijkt het na en beslist.
           </p>
           <p className="m-0">
             Zo werken we zelf ook. Onze agents bewaken campagnes, zetten facturen klaar en houden bij wat we met klanten afspreken. Zo
@@ -142,7 +142,7 @@ export default function RethinkPlatform() {
             ))}
           </ol>
           <div className={`mt-10 max-w-[680px] space-y-5 ${tekst}`}>
-            <p className="m-0">We meten door tot omzet.</p>
+            <p className="m-0">Jij laat weten welke aanvraag een opdracht werd. Zo zien we samen wat een campagne je oplevert.</p>
           </div>
         </div>
       </section>
@@ -178,7 +178,7 @@ export default function RethinkPlatform() {
             items={[
               { t: 'Eigen ontwikkelteam, versterkt met AI', d: 'Wat we inzetten bouwen we zelf, en AI doet het werk dat zich herhaalt. Zo blijft er tijd over voor wat jouw bedrijf nodig heeft.' },
               { t: 'Geen gemiste aanvraag, ook buiten kantooruren', d: 'Formulier, telefoon en chat komen samen. Ook als niemand kan opnemen, is er iemand die de vraag aanneemt.' },
-              { t: 'Gestuurd op opdrachten, niet op klikken', d: 'We volgen elke aanvraag tot offerte, opdracht en omzet, en sturen daarop bij.' },
+              { t: 'Gestuurd op opdrachten, niet op klikken', d: 'Jij laat weten welke aanvraag een opdracht werd, en daar sturen we op bij.' },
             ]}
           />
         </div>
