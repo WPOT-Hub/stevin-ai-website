@@ -142,7 +142,7 @@ export default function RethinkPlatform() {
             ))}
           </ol>
           <div className={`mt-10 max-w-[680px] space-y-5 ${tekst}`}>
-            <p className="m-0">Jij laat weten welke aanvraag een opdracht werd. Zo zien we samen wat een campagne je oplevert.</p>
+            <p className="m-0">We vragen na welke aanvraag een opdracht werd. Zo zie je wat een campagne je oplevert.</p>
           </div>
         </div>
       </section>
@@ -178,7 +178,7 @@ export default function RethinkPlatform() {
             items={[
               { t: 'Eigen ontwikkelteam, versterkt met AI', d: 'Wat we inzetten bouwen we zelf, en AI doet het werk dat zich herhaalt. Zo blijft er tijd over voor wat jouw bedrijf nodig heeft.' },
               { t: 'Geen gemiste aanvraag, ook buiten kantooruren', d: 'Formulier, telefoon en chat komen samen. Ook als niemand kan opnemen, is er iemand die de vraag aanneemt.' },
-              { t: 'Gestuurd op opdrachten, niet op klikken', d: 'Jij laat weten welke aanvraag een opdracht werd, en daar sturen we op bij.' },
+              { t: 'Gestuurd op opdrachten, niet op klikken', d: 'We vragen na welke aanvraag een opdracht werd, en sturen daarop bij.' },
             ]}
           />
         </div>
