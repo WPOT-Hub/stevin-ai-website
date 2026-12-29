@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       locale,
       title: 'Marketingbureau Breda: van klik tot opdracht',
       description:
-        'Marketingbureau in Breda dat meedenkt over de hele weg: gevonden worden, aanvragen opvolgen en meten wat een opdracht werd.',
+        'Marketingbureau in Breda dat meedenkt over de hele weg: gevonden worden, aanvragen opvolgen en zien welke campagnes je werk opleveren.',
       translated: false,
     }),
     robots: { index: false, follow: false },

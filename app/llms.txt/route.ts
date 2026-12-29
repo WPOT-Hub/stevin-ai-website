@@ -37,7 +37,7 @@ export async function GET() {
     // Zelfde verhaal als de homepage (W-1058, 25 dec). De alinea over wat Stevin uitleest is eruit: voor een
     // deel van die systemen is er geen klant, en "de accounts terug op naam"
     // botst met hoe Meta werkt (wie betaalt, is eigenaar).
-    '> Stevin.AI is een agentic agency voor het mkb. We halen klanten binnen en bouwen agents die het werk eromheen doen, van het eerste contact tot de opvolging. Jij ziet welke aanvraag een opdracht werd, en we verdienen niets aan je advertentiebudget.',
+    '> Stevin.AI is een agentic agency voor het mkb. We halen klanten binnen en bouwen agents die de telefoon opnemen, afspraken inplannen en je offertes opvolgen. Je ziet welke campagnes je werk opleveren, en we verdienen niets aan je advertentiebudget.',
     '',
     'Stevin.AI is een marketingbureau uit Breda. Doelgroep: eigenaren en commercieel verantwoordelijken bij mkb-bedrijven in Nederland en Belgie.',
     '',

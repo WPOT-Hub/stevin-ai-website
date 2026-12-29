@@ -122,8 +122,7 @@ export default function RethinkSocial() {
             <span className="kop-rust">niet om klikken.</span>
           </h2>
           <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
-            We meten tot omzet: van klik naar aanvraag, telefoontje, offerte, opdracht en omzet. We vertellen Meta welke aanvraag
-            een opdracht werd.
+            We kijken welke campagnes je werk opleveren. Daar gaat je budget naartoe.
           </p>
         </div>
       </section>

@@ -190,7 +190,7 @@ const COPY = {
 // (docs/zoekintentie/stevin.ai.md in de Hub); de description begint met de kop.
 const TITEL_NL = 'Stevin.AI · AI-marketingbureau voor het mkb'
 const BESCHRIJVING_NL =
-  'Dubbel winst, in omzet en in tijd. Stevin.AI is een AI-marketingbureau voor het mkb. We halen klanten binnen en bouwen agents die het werk eromheen doen.'
+  'Dubbel winst, in omzet en in tijd. Stevin.AI is een AI-marketingbureau voor het mkb. We halen klanten binnen en bouwen agents die de telefoon opnemen.'
 
 // Preview-deploys (Vercel preview env) mogen nooit geindexeerd worden,
 // productie wel.

@@ -22,7 +22,7 @@ const NADRUK = 'Omzet'
 
 const LADDER = [
   { t: 'Op jouw naam', d: 'Je accounts staan op naam van je eigen bedrijf.' },
-  { t: 'Meting', d: 'Je telt aanvragen, geen klikken.' },
+  { t: 'Meting', d: 'We tellen aanvragen, geen klikken.' },
   { t: 'Een bron', d: 'Je kijkt naar één cijfer, niet naar vier dashboards die elkaar tegenspreken.' },
   { t: 'Geheugen', d: 'Het Stevin-brein begint op dag 1. Wat vorig jaar werkte, weten we volgend jaar nog.' },
   { t: 'Automatiseren', d: 'Wat elke week hetzelfde gaat, gaat voortaan vanzelf.' },
@@ -35,10 +35,10 @@ const LADDER = [
 // en vaknieuws, Performance: bewaking). Brand en Retention krijgen er pas een als
 // het live is.
 const PIJLERS = [
-  { n: 'Brand', s: 'gekend worden', d: 'Ze kennen je al voordat ze je nodig hebben. Je meet bereik.', bg: 'bg-primary text-white', w: 'sm:w-full' },
-  { n: 'Engagement', s: 'warm houden', d: 'Je blijft in beeld tot ze willen kopen. Je meet wie terugkomt.', a: 'Volgen aanvragen op en schrijven vaknieuws.', bg: 'bg-accent text-white', w: 'sm:w-[86%]' },
-  { n: 'Performance', s: 'gevonden en gekozen', d: 'Als ze zoeken, vinden en kiezen ze jou. Je meet aanvragen en omzet.', a: 'Bewaken campagnes en budget, dag en nacht.', bg: 'border-2 border-border bg-white text-primary', w: 'sm:w-[72%]' },
-  { n: 'Retention', s: 'terugkomen', d: 'Ze komen terug, en nemen anderen mee. Je meet herhaalaankopen.', bg: 'bg-primary text-white', w: 'sm:w-[92%]', staart: true },
+  { n: 'Brand', s: 'gekend worden', d: 'Ze kennen je al voordat ze je nodig hebben. We meten bereik.', bg: 'bg-primary text-white', w: 'sm:w-full' },
+  { n: 'Engagement', s: 'warm houden', d: 'Je blijft in beeld tot ze willen kopen. We meten wie terugkomt.', a: 'Volgen aanvragen op en schrijven vaknieuws.', bg: 'bg-accent text-white', w: 'sm:w-[86%]' },
+  { n: 'Performance', s: 'gevonden en gekozen', d: 'Als ze zoeken, vinden en kiezen ze jou. We meten aanvragen en omzet.', a: 'Bewaken campagnes en budget, dag en nacht.', bg: 'border-2 border-border bg-white text-primary', w: 'sm:w-[72%]' },
+  { n: 'Retention', s: 'terugkomen', d: 'Ze komen terug, en nemen anderen mee. We meten herhaalaankopen.', bg: 'bg-primary text-white', w: 'sm:w-[92%]', staart: true },
   { n: 'Stevin-brein', s: 'automation, agents en kennis', d: 'Onder alle vier. Het verbindt je data, en agents doen het werk dat uren kost.', bg: 'bg-[#E2EEFF] text-primary', w: 'sm:w-full' },
 ]
 
@@ -116,7 +116,7 @@ export default function RethinkPlatform() {
         lede={
           <p className="m-0">
             Vier weken doorbetalen op een campagne die al drie weken stukloopt. Dat is wat te laat kijken kost. Stevin ziet het dezelfde
-            dag, zegt erbij waarom het uitmaakt, en legt vast wat je ermee deed.
+            dag, zegt erbij waarom het uitmaakt, en legt vast wat we eraan deden.
           </p>
         }
       />
@@ -177,7 +177,7 @@ export default function RethinkPlatform() {
             kolommen={3}
             items={[
               { t: 'Eigen ontwikkelteam, versterkt met AI', d: 'Wat we inzetten bouwen we zelf, en AI doet het werk dat zich herhaalt. Zo blijft er tijd over voor wat jouw bedrijf nodig heeft.' },
-              { t: 'Geen gemiste aanvraag, ook buiten kantooruren', d: 'Formulier, telefoon en chat komen samen. Ook als niemand kan opnemen, is er iemand die de vraag aanneemt.' },
+              { t: 'Geen gemiste aanvraag, ook buiten kantooruren', d: 'Formulier, telefoon en chat komen samen. Kan niemand opnemen, dan neemt je agent de telefoon op.' },
               { t: 'Gestuurd op opdrachten, niet op klikken', d: 'Levert een campagne je geen werk op, dan passen we hem aan of stoppen we ermee.' },
             ]}
           />

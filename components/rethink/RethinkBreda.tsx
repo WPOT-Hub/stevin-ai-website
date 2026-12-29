@@ -75,7 +75,7 @@ const FLOW = [
   },
   {
     t: 'De opdracht',
-    d: 'Werd het een klant, en voor hoeveel? Dat koppelen we terug aan Google en Meta, zodat ze zoeken naar mensen die kopen in plaats van mensen die klikken.',
+    d: 'We kijken welke campagnes je klanten opleveren. Google en Meta sturen we daarop bij: op mensen die kopen, niet op mensen die klikken.',
   },
   {
     t: 'De cijfers',
@@ -90,7 +90,7 @@ const FLOW = [
 const VOORBEELDEN = [
   {
     t: 'Een meubelstoffeerder',
-    d: 'De site stond live, maar Google Analytics telde nul bezoeken en het formulier meldde geen enkele aanvraag. Na het herstel komt elke aanvraag binnen, met erbij uit welke advertentie hij kwam. We rekenen nu met wat een opdracht waard is, niet met het aantal kliks.',
+    d: 'Zijn advertenties stuurden bij op een meting die telefoon en mail niet meer meetelde. Dat hebben we hersteld. We sturen nu op aanvragen, niet op klikken.',
   },
   {
     t: 'Een webwinkel in witgoed',

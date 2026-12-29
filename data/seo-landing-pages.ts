@@ -100,7 +100,7 @@ export const seoLandingPages: SeoLandingPageContent[] = [
     nietDoen: {
       h2: "Twee dingen die wij niet doen.",
       items: [
-        { t: "Wij zijn geen dashboard erbij", d: "Je hebt er al twee. Je krijgt een melding als iets afwijkt, met de reden en de bron erbij, zodat je het kunt nakijken." },
+        { t: "Wij zijn geen dashboard erbij", d: "Je hebt er al twee. Je krijgt een melding als iets afwijkt, met de reden en de bron erbij." },
         { t: "Wij veranderen niets in je accounts", d: "Er loopt geen opdracht van ons systeem naar Google of Meta. Het signaleert en zet een voorstel klaar. Een mens voert uit, of legt uit waarom niet." },
       ],
     },

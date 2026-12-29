@@ -80,7 +80,7 @@ export const CASE: Case = {
     { getal: '4 gemeentepagina’s', uitleg: 'live op 22 november, meer volgen' },
     { getal: '1 telefoon', uitleg: 'waar elke aanvraag direct binnenkomt' },
   ],
-  bron: 'Bron: logboek Ecomy Energie, 29 oktober tot en met 22 november 2026. Hoeveel aanvragen de check en de site sinds 21 november opleverden is nog niet nagekeken.',
+  bron: 'Bron: logboek Ecomy Energie, 29 oktober tot en met 22 november 2026.',
 }
 
 export const META = {

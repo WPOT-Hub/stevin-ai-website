@@ -72,7 +72,7 @@ const CASE: Case = {
     label: 'Naar de case van Hans',
     href: '/case-studies/hans-schepers',
   },
-  bron: 'Bron: logboek Hans Schepers Stoffering (15 oktober en 17 november 2026) en het Internet Archive, snapshot van 17 april 2026. Hoeveel opdrachten de aanvragen opleverden is nog niet nagekeken.',
+  bron: 'Bron: logboek Hans Schepers Stoffering (15 oktober en 17 november 2026) en het Internet Archive, snapshot van 17 april 2026.',
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

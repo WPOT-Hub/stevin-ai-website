@@ -22,8 +22,8 @@ const PIJN = [
     d: 'Ads, analytics, CRM en formulieren spreken elkaar niet. Niemand ziet het hele plaatje, dus wordt er beslist op halve informatie.',
   },
   {
-    t: 'Tracking-gaten blijven onzichtbaar',
-    d: 'Kapotte events en ontbrekende consent vallen pas op als de cijfers al niet meer kloppen. Dan stuur je campagnes op ruis.',
+    t: 'Fouten in de meting blijven onzichtbaar',
+    d: 'Een kapotte meting valt pas op als de cijfers al niet meer kloppen. Je advertenties sturen dan bij op verkeerde cijfers.',
   },
 ]
 
@@ -36,9 +36,9 @@ const STAPPEN = [
 
 const WAAR = [
   'Budgetverschuivingen zien voordat het maandrapport ze laat zien',
-  'Dalende conversies herleiden naar campagne, pagina of meting',
+  'Zien waarom er minder aanvragen zijn: de campagne, de pagina of de meting',
   'Meerdere merken of vestigingen volgen zonder tien dashboards open',
-  'Elke aanvraag volgen tot offerte, opdracht en omzet',
+  'Zien welke campagnes je werk opleveren',
 ]
 
 const VRAGEN = [
@@ -123,8 +123,7 @@ export default function RethinkMarketingIntelligence({ kop, accent }: { kop: str
             ))}
           </ul>
           <p className={`m-0 mt-10 max-w-[680px] ${tekst}`}>
-            Geen dashboard erbij, want je hebt er al twee. Je krijgt een melding als iets afwijkt, met de reden en de bron erbij, zodat je het
-            kunt nakijken.
+            Geen dashboard erbij, want je hebt er al twee. Je krijgt een melding als iets afwijkt, met de reden en de bron erbij.
           </p>
         </div>
       </section>

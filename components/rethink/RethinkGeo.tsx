@@ -162,7 +162,7 @@ export default function RethinkGeo() {
           antwoord Ecomy. Daar zit het volgende werk.
         </p>
         <p className="m-0 mt-6 max-w-[680px] text-[14px] leading-[1.55] text-white/55">
-          Twee metingen zijn te weinig om een trend te noemen. Gelezen op {GEO_GELEZEN}. Elke vraag twee keer per assistent, met zoeken aan.
+          Gelezen op {GEO_GELEZEN}. Elke vraag twee keer per assistent, met zoeken aan.
           Perplexity zit niet in deze meting. Lees ook <Link href="/case-studies/ecomy-energie" className="underline underline-offset-4">de hele case van Ecomy</Link>.
         </p>
       </DonkerBlok>

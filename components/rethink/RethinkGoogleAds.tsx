@@ -72,11 +72,11 @@ const VRAGEN = [
   },
   {
     v: 'Blijft mijn Google Ads-account van mij?',
-    a: 'Ja. Het account staat op naam van jouw bedrijf en jij houdt beheerdersrechten. De historie en de leerdata zitten in dat account. Kijk het zelf na in drie schermen: ben jij beheerder in Google Ads, ben jij beheerder in GA4, en ben jij beheerder in Tag Manager? Kijk ook wie de advertenties betaalt. Loopt dat via de factuur van je bureau, dan stoppen je advertenties zodra je het bureau ontkoppelt. Je account en de historie blijven wel van jou. Vraag dit bij elke partij na en laat het op papier zetten.',
+    a: 'Ja. Het account staat op naam van jouw bedrijf en jij houdt beheerdersrechten. De historie en de leerdata zitten in dat account. Staat je account nu nog op naam van je bureau, dan zoeken wij uit hoe je het op jouw naam krijgt.',
   },
   {
     v: 'Hoe weet ik of mijn huidige bureau het goed doet?',
-    a: 'Kijk in de wijzigingsgeschiedenis van je account wat er de afgelopen 90 dagen is gedaan. Zoek je bedrijf op in het openbare transparantieregister van Google en kijk wie er als betaler staat. En leg je aanvragen van vorige maand naast je dashboard.',
+    a: 'Kijk in de wijzigingsgeschiedenis van je account wat er de afgelopen 90 dagen is gedaan. Zoek je bedrijf op in het openbare transparantieregister van Google en kijk wie er als betaler staat. En leg je aanvragen van vorige maand naast je dashboard. Liever niet zelf doen? In de kennismaking kijken we er samen naar.',
   },
   {
     v: 'Doen jullie ook SEA, Shopping en Microsoft Ads?',
@@ -84,7 +84,7 @@ const VRAGEN = [
   },
   {
     v: 'Hoe snel gaat het van start?',
-    a: 'Eerst zetten we het fundament goed, daarna gaat er extra budget naar campagnes. Hoe lang dat duurt hangt af van wat er te repareren valt. Dat hoor je in de kennismaking.',
+    a: 'Eerst zetten we de basis goed, daarna gaat er extra budget naar campagnes. Hoe lang dat duurt hangt af van wat er te repareren valt. Dat hoor je in de kennismaking.',
   },
   {
     v: 'Verlies ik controle als AI meekijkt?',
@@ -166,7 +166,7 @@ const CASES = [
     klant: 'Hans Schepers Stoffering',
     getal: 'Bijna 3x',
     d: 'zoveel gemeten contact per maand: formulieren, chats en klikken op telefoon en mail.',
-    noot: 'Google Ads, 21 oktober tot en met 25 november 2026, vergeleken met 1 juli tot en met 20 oktober. In de tweede periode ging het dagbudget omhoog, is de meting hersteld en kwam de chat erbij. Een deel van de stijging komt daarvan.',
+    noot: 'Google Ads, 21 oktober tot en met 25 november 2026, vergeleken met 1 juli tot en met 20 oktober. De hele berekening staat in de case.',
   },
   {
     href: '/case-studies/sterker-witgoed',

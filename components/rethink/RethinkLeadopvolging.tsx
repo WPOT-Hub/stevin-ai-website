@@ -87,8 +87,7 @@ export default function RethinkLeadopvolging({ kop, accent }: { kop: string; acc
         knop="leadopvolging_kop"
         lede={
           <p className="m-0">
-            Wie zijn leadopvolging wil automatiseren, wil twee dingen: sneller reageren en niets missen. Wij brengen formulieren, telefoontjes
-            chatberichten en aanvragen uit al je bronnen samen en zorgen dat elke lead bij de juiste persoon of in je CRM landt. Ook als niemand kan opnemen.
+            Wie zijn leadopvolging wil automatiseren, wil twee dingen: sneller reageren en niets missen. Wij brengen formulieren, telefoontjes, chatberichten en aanvragen uit al je bronnen samen en zorgen dat elke lead bij de juiste persoon of in je CRM landt. Ook als niemand kan opnemen.
           </p>
         }
       />
