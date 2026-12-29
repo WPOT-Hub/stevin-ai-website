@@ -211,7 +211,7 @@ const SERVERVELD: Record<string, Veldnaam> = {
 // lezen (geen verbinding, een 403 zonder CORS-kop).
 type Uitkomst =
   | { soort: 'ingepland' }
-  | { soort: 'binnen'; melding: string }
+  | { soort: 'binnen'; melding: string; verwerkt: boolean }
   | { soort: 'vergeven'; melding: string }
   | { soort: 'veld'; veld: string; melding: string }
   | { soort: 'fout'; melding: string }
@@ -241,7 +241,10 @@ async function stuur(url: string, body: Record<string, unknown>): Promise<Uitkom
   if (tweeHonderd && a.ok === true && a.ingepland === true) return { soort: 'ingepland' }
   // /boek zegt ok en bewaard; het endpoint van "Laat je gegevens achter"
   // (/api/demo-request) alleen ok, en bewaart bij een 2xx altijd.
-  if (tweeHonderd && a.ok !== false && a.bewaard !== false) return { soort: 'binnen', melding }
+  if (tweeHonderd && a.ok !== false && a.bewaard !== false) {
+    // Geweigerde spam krijgt van demo-request ook een 200, maar zonder `duplicate`. /boek zegt bewaard.
+    return { soort: 'binnen', melding, verwerkt: a.bewaard === true || 'duplicate' in a }
+  }
   if (status === 409) return { soort: 'vergeven', melding }
   const veld = tekst(a.veld)
   if (status === 400 && veld) {
@@ -605,11 +608,14 @@ export default function KennismakingVenster({
           // door. lead_soort onderscheidt een aangevraagd moment (ook als het
           // niet in de agenda kwam) van alleen gegevens; een echte boeking is
           // meeting_booked hierboven.
-          void pushConversionEvent(
-            'generate_lead',
-            { email },
-            { event_id: eventId, form: 'kennismaking_venster', source: padZonderTaal(), lead_soort: moment ? 'moment_aangevraagd' : 'gegevens' },
-          )
+          // Alleen een aanvraag die echt verwerkt is telt als conversie.
+          if (uit.verwerkt) {
+            void pushConversionEvent(
+              'generate_lead',
+              { email },
+              { event_id: eventId, form: 'kennismaking_venster', source: padZonderTaal(), lead_soort: moment ? 'moment_aangevraagd' : 'gegevens' },
+            )
+          }
           setMetTelefoon(Boolean(telefoon))
           setKlaarMelding(gelukt === 'nietVast' ? uit.melding : '')
           setKlaar(gelukt)
