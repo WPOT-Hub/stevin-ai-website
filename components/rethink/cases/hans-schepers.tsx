@@ -28,7 +28,7 @@ export const CASE: Case = {
         Bijna drie keer zoveel aanvragen per maand.
       </p>
       <figcaption className="mt-5 max-w-[620px] text-[16px] leading-[1.55] text-[#5B6B85]">
-        In dezelfde periode ging het advertentiebudget omhoog en is de meting hersteld. Een deel van de stijging komt daarvan.
+        De telefoon ging bijna niet meer. Zijn advertenties stuurden zichzelf bij op een kapotte meting. Die hebben we eerst hersteld.
       </figcaption>
     </figure>
   ),
