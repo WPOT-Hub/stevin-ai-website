@@ -145,7 +145,7 @@ export default function ConsentBanner() {
                 Deze website gebruikt cookies
               </h3>
               <p className="text-[13px] leading-snug text-muted sm:text-sm sm:leading-relaxed">
-                Met jouw toestemming verwerken we persoonsgegevens om bezoek en advertentieresultaten te meten. Hiervoor delen we gegevens met Google, Microsoft en Meta.{' '}
+                Met jouw toestemming gebruiken we cookies en delen we persoonsgegevens met Google, Microsoft en Meta om bezoek en advertentieresultaten te meten. Aanvragen en contactklikken melden we ook zonder toestemming aan Meta.{' '}
                 <button type="button" onClick={() => setShowPreferences(true)} className="font-medium text-primary underline underline-offset-2">
                   Zelf instellen
                 </button>{' '}
