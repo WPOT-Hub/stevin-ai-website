@@ -5,16 +5,19 @@ import { getStoredConsent, storeConsent, updateGoogleConsent, hasAnalyticsConsen
 import Logo from '@/components/Logo'
 import { pushDataLayerEvent } from '@/lib/datalayer'
 
-function Toggle({ checked, onChange }: { checked: boolean; onChange: (v: boolean) => void }) {
+function Toggle({ label, checked, onChange }: { label: string; checked: boolean; onChange: (v: boolean) => void }) {
   return (
-    <label className="relative inline-flex items-center cursor-pointer flex-shrink-0">
+    <label className="inline-flex items-center gap-2 cursor-pointer flex-shrink-0">
+      <span aria-hidden="true" className="w-6 text-right text-xs font-semibold text-primary">{checked ? 'Aan' : 'Uit'}</span>
       <input
         type="checkbox"
+        role="switch"
+        aria-label={label}
         checked={checked}
         onChange={(e) => onChange(e.target.checked)}
         className="sr-only peer"
       />
-      <div className="w-10 h-[22px] bg-border rounded-full peer peer-checked:bg-accent transition-colors after:content-[''] after:absolute after:top-[3px] after:left-[3px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:after:translate-x-[18px]" />
+      <div className="relative w-10 h-[22px] bg-slate-500 rounded-full peer peer-focus-visible:ring-2 peer-focus-visible:ring-accent peer-focus-visible:ring-offset-2 peer-checked:bg-accent transition-colors after:content-[''] after:absolute after:top-[3px] after:left-[3px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:after:translate-x-[18px]" />
     </label>
   )
 }
@@ -128,8 +131,8 @@ export default function ConsentBanner() {
 
   // W-1110 (29 dec 2026, Koen: "Gaan we gewoon nabouwen"): brede witte balk
   // tegen de onderrand met het logo links en de knoppen gestapeld rechts. Weigeren
-  // staat op dezelfde laag, even groot als accepteren (vuistregel 2 van de
-  // Autoriteit Persoonsgegevens). Haal die knop niet weg.
+  // staat op dezelfde laag, met dezelfde maat en kleur als accepteren (vuistregel
+  // 2 van de Autoriteit Persoonsgegevens, Codex op PR 410). Houd ze gelijk.
   return (
     <div ref={bannerRef} className="fixed bottom-0 left-0 right-0 z-[60]">
       <div className="max-h-[100dvh] overflow-y-auto rounded-t-2xl bg-white shadow-[0_-8px_40px_rgba(10,22,40,0.25)]">
@@ -142,24 +145,27 @@ export default function ConsentBanner() {
                 Deze website gebruikt cookies
               </h3>
               <p className="text-[13px] leading-snug text-muted sm:text-sm sm:leading-relaxed">
-                Daarmee zien we wat bezoekers op de site doen en welke advertenties werken. Jij kiest wat je toestaat.{' '}
+                Met jouw toestemming verwerken we persoonsgegevens om bezoek en advertentieresultaten te meten. Hiervoor delen we gegevens met Google, Microsoft en Meta.{' '}
                 <button type="button" onClick={() => setShowPreferences(true)} className="font-medium text-primary underline underline-offset-2">
                   Zelf instellen
-                </button>
+                </button>{' '}
+                <a href="https://stevin.ai/privacy" className="font-medium text-primary underline underline-offset-2">
+                  Privacyverklaring
+                </a>
               </p>
             </div>
             <div className="flex flex-col gap-2.5 md:w-64 md:flex-shrink-0">
               <button
                 onClick={() => handleChoice('all')}
-                className="w-full rounded-lg border-2 border-accent bg-accent px-6 py-3 text-base font-bold text-white transition-opacity hover:opacity-90"
+                className="w-full rounded-lg border-2 border-primary bg-primary px-6 py-3 text-base font-bold text-white transition-opacity hover:opacity-90"
               >
                 Alles toestaan
               </button>
               <button
                 onClick={() => handleChoice('necessary')}
-                className="w-full rounded-lg border-2 border-border bg-white px-6 py-3 text-base font-medium text-primary transition-colors hover:bg-surface"
+                className="w-full rounded-lg border-2 border-primary bg-primary px-6 py-3 text-base font-bold text-white transition-opacity hover:opacity-90"
               >
-                Alleen noodzakelijk
+                Weigeren
               </button>
             </div>
           </div>
@@ -185,7 +191,7 @@ export default function ConsentBanner() {
                   <p className="text-sm font-semibold text-primary">Statistieken</p>
                   <p className="text-xs text-muted mt-0.5">Helpt ons begrijpen hoe bezoekers de site gebruiken (Google Analytics, Microsoft Clarity).</p>
                 </div>
-                <Toggle checked={analyticsChecked} onChange={setAnalyticsChecked} />
+                <Toggle label="Statistieken" checked={analyticsChecked} onChange={setAnalyticsChecked} />
               </div>
 
               {/* Marketing: ad_storage, ad_user_data, ad_personalization */}
@@ -194,7 +200,7 @@ export default function ConsentBanner() {
                   <p className="text-sm font-semibold text-primary">Marketing</p>
                   <p className="text-xs text-muted mt-0.5">Campagne- en conversiemeting (Google Ads, Meta). Nodig om leadkwaliteit en campagne-effectiviteit te meten.</p>
                 </div>
-                <Toggle checked={marketingChecked} onChange={setMarketingChecked} />
+                <Toggle label="Marketing" checked={marketingChecked} onChange={setMarketingChecked} />
               </div>
             </div>
 
