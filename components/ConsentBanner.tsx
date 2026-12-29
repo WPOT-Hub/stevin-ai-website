@@ -139,35 +139,35 @@ export default function ConsentBanner() {
       <div className="max-h-[100dvh] overflow-y-auto rounded-t-2xl bg-white shadow-[0_-8px_40px_rgba(10,22,40,0.25)]">
         {!showPreferences ? (
           /* Main banner */
-          <div className="mx-auto flex max-w-6xl flex-col gap-4 p-5 md:flex-row md:items-center md:gap-10 md:px-8 md:py-7">
+          <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 pb-4 pt-3.5 md:flex-row md:items-center md:gap-8 md:px-8 lg:gap-10 lg:py-7">
             <Logo variant="primary" width={150} height={24} className="hidden w-[150px] flex-shrink-0 lg:block" />
             <div className="min-w-0 flex-1">
-              <h3 className="mb-1 text-base font-bold text-primary">
+              <h3 className="mb-0.5 text-sm font-bold text-primary md:mb-1 md:text-base">
                 Deze website gebruikt cookies
               </h3>
-              <p className="text-[13px] leading-snug text-muted sm:text-sm sm:leading-relaxed">
+              <p className="text-xs leading-snug text-muted md:text-sm md:leading-relaxed">
                 Met jouw toestemming gebruiken we cookies en delen we persoonsgegevens met Google, Microsoft en Meta om bezoek en advertentieresultaten te meten. Aanvragen en contactklikken melden we ook zonder toestemming aan Meta.{' '}
                 <a href="https://stevin.ai/privacy" className="font-medium text-primary underline underline-offset-2">
                   Privacyverklaring
                 </a>
               </p>
             </div>
-            <div className="flex flex-col gap-2.5 md:w-64 md:flex-shrink-0">
+            <div className="grid grid-cols-2 gap-2 md:w-72 md:flex-shrink-0 lg:w-64 lg:grid-cols-1 lg:gap-2.5">
               <button
                 onClick={() => handleChoice('all')}
-                className="w-full rounded-lg border-2 border-accent bg-accent px-6 py-3 text-base font-bold text-primary transition-opacity hover:opacity-90"
+                className="w-full rounded-lg border-2 border-accent bg-accent px-2 py-2.5 text-[15px] font-bold lg:px-6 lg:py-3 lg:text-base text-primary transition-opacity hover:opacity-90"
               >
                 Alles toestaan
               </button>
               <button
                 onClick={() => handleChoice('necessary')}
-                className="w-full rounded-lg border-2 border-accent bg-accent px-6 py-3 text-base font-bold text-primary transition-opacity hover:opacity-90"
+                className="w-full rounded-lg border-2 border-accent bg-accent px-2 py-2.5 text-[15px] font-bold lg:px-6 lg:py-3 lg:text-base text-primary transition-opacity hover:opacity-90"
               >
                 Alles weigeren
               </button>
               <button
                 onClick={() => setShowPreferences(true)}
-                className="w-full rounded-lg border-2 border-primary bg-white px-6 py-3 text-base font-bold text-primary transition-colors hover:border-primary"
+                className="col-span-2 w-full rounded-lg border-2 border-primary bg-white px-6 py-1.5 text-[15px] lg:col-span-1 lg:py-3 lg:text-base font-bold text-primary transition-colors hover:border-primary"
               >
                 Aanpassen
               </button>
