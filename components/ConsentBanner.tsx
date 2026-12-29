@@ -130,9 +130,10 @@ export default function ConsentBanner() {
   if (!visible) return null
 
   // W-1110 (29 dec 2026, Koen: "Gaan we gewoon nabouwen"): brede witte balk
-  // tegen de onderrand met het logo links en de knoppen gestapeld rechts. Weigeren
-  // staat op dezelfde laag, met dezelfde maat en kleur als accepteren (vuistregel
-  // 2 van de Autoriteit Persoonsgegevens, Codex op PR 410). Houd ze gelijk.
+  // tegen de onderrand met het logo links en de knoppen gestapeld rechts. Koens
+  // keuze (29 dec 2026): "Alles toestaan / aanpassen" als knoppen. Weigeren staat
+  // als link in de tekst op dezelfde laag, zodat het in een klik kan. Dat is minder
+  // opvallend dan de Autoriteit Persoonsgegevens vraagt (Codex op PR 410).
   return (
     <div ref={bannerRef} className="fixed bottom-0 left-0 right-0 z-[60]">
       <div className="max-h-[100dvh] overflow-y-auto rounded-t-2xl bg-white shadow-[0_-8px_40px_rgba(10,22,40,0.25)]">
@@ -146,8 +147,8 @@ export default function ConsentBanner() {
               </h3>
               <p className="text-[13px] leading-snug text-muted sm:text-sm sm:leading-relaxed">
                 Met jouw toestemming gebruiken we cookies en delen we persoonsgegevens met Google, Microsoft en Meta om bezoek en advertentieresultaten te meten. Aanvragen en contactklikken melden we ook zonder toestemming aan Meta.{' '}
-                <button type="button" onClick={() => setShowPreferences(true)} className="font-medium text-primary underline underline-offset-2">
-                  Zelf instellen
+                <button type="button" onClick={() => handleChoice('necessary')} className="font-medium text-primary underline underline-offset-2">
+                  Weigeren
                 </button>{' '}
                 <a href="https://stevin.ai/privacy" className="font-medium text-primary underline underline-offset-2">
                   Privacyverklaring
@@ -157,15 +158,15 @@ export default function ConsentBanner() {
             <div className="flex flex-col gap-2.5 md:w-64 md:flex-shrink-0">
               <button
                 onClick={() => handleChoice('all')}
-                className="w-full rounded-lg border-2 border-primary bg-primary px-6 py-3 text-base font-bold text-white transition-opacity hover:opacity-90"
+                className="w-full rounded-lg border-2 border-accent bg-accent px-6 py-3 text-base font-bold text-white transition-opacity hover:opacity-90"
               >
                 Alles toestaan
               </button>
               <button
-                onClick={() => handleChoice('necessary')}
-                className="w-full rounded-lg border-2 border-primary bg-primary px-6 py-3 text-base font-bold text-white transition-opacity hover:opacity-90"
+                onClick={() => setShowPreferences(true)}
+                className="w-full rounded-lg border-2 border-primary bg-white px-6 py-3 text-base font-bold text-primary transition-colors hover:border-primary"
               >
-                Weigeren
+                Aanpassen
               </button>
             </div>
           </div>
@@ -204,26 +205,26 @@ export default function ConsentBanner() {
               </div>
             </div>
 
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            <div className="flex flex-col gap-2.5 sm:flex-row">
               <button
                 onClick={handleSavePreferences}
-                className="px-6 py-2.5 text-sm font-semibold text-white bg-accent rounded-lg hover:bg-accent-dark transition-colors"
+                className="w-full rounded-lg border-2 border-primary bg-white px-6 py-3 text-base font-bold text-primary transition-colors hover:bg-surface"
               >
-                Voorkeuren opslaan
+                Selectie toestaan
               </button>
               <button
                 onClick={() => handleChoice('all')}
-                className="px-6 py-2.5 text-sm font-semibold text-primary bg-surface-alt rounded-lg border border-border hover:bg-surface transition-colors"
+                className="w-full rounded-lg border-2 border-accent bg-accent px-6 py-3 text-base font-bold text-white transition-opacity hover:opacity-90"
               >
                 Alles toestaan
               </button>
-              <button
-                onClick={() => setShowPreferences(false)}
-                className="px-6 py-2.5 text-sm font-medium text-muted hover:text-primary transition-colors"
-              >
-                Terug
-              </button>
             </div>
+            <button
+              onClick={() => setShowPreferences(false)}
+              className="mt-3 w-full py-1 text-center text-sm font-medium text-muted underline underline-offset-2 hover:text-primary"
+            >
+              Terug
+            </button>
           </div>
         )}
       </div>
