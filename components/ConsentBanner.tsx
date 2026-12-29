@@ -131,9 +131,9 @@ export default function ConsentBanner() {
 
   // W-1110 (29 dec 2026, Koen: "Gaan we gewoon nabouwen"): brede witte balk
   // tegen de onderrand met het logo links en de knoppen gestapeld rechts. Koens
-  // keuze (29 dec 2026): "Alles toestaan / aanpassen" als knoppen. Weigeren staat
-  // als link in de tekst op dezelfde laag, zodat het in een klik kan. Dat is minder
-  // opvallend dan de Autoriteit Persoonsgegevens vraagt (Codex op PR 410).
+  // keuze (29 dec 2026): "Alles toestaan / aanpassen" als knoppen. "Alles weigeren"
+  // staat ertussen, gelijk aan "Alles toestaan" in kleur, maat en letter: dat vraagt
+  // de Autoriteit Persoonsgegevens (Codex op PR 410). Een link in de tekst mag niet.
   return (
     <div ref={bannerRef} className="fixed bottom-0 left-0 right-0 z-[60]">
       <div className="max-h-[100dvh] overflow-y-auto rounded-t-2xl bg-white shadow-[0_-8px_40px_rgba(10,22,40,0.25)]">
@@ -147,9 +147,6 @@ export default function ConsentBanner() {
               </h3>
               <p className="text-[13px] leading-snug text-muted sm:text-sm sm:leading-relaxed">
                 Met jouw toestemming gebruiken we cookies en delen we persoonsgegevens met Google, Microsoft en Meta om bezoek en advertentieresultaten te meten. Aanvragen en contactklikken melden we ook zonder toestemming aan Meta.{' '}
-                <button type="button" onClick={() => handleChoice('necessary')} className="font-medium text-primary underline underline-offset-2">
-                  Weigeren
-                </button>{' '}
                 <a href="https://stevin.ai/privacy" className="font-medium text-primary underline underline-offset-2">
                   Privacyverklaring
                 </a>
@@ -158,9 +155,15 @@ export default function ConsentBanner() {
             <div className="flex flex-col gap-2.5 md:w-64 md:flex-shrink-0">
               <button
                 onClick={() => handleChoice('all')}
-                className="w-full rounded-lg border-2 border-accent bg-accent px-6 py-3 text-base font-bold text-white transition-opacity hover:opacity-90"
+                className="w-full rounded-lg border-2 border-accent bg-accent px-6 py-3 text-base font-bold text-primary transition-opacity hover:opacity-90"
               >
                 Alles toestaan
+              </button>
+              <button
+                onClick={() => handleChoice('necessary')}
+                className="w-full rounded-lg border-2 border-accent bg-accent px-6 py-3 text-base font-bold text-primary transition-opacity hover:opacity-90"
+              >
+                Alles weigeren
               </button>
               <button
                 onClick={() => setShowPreferences(true)}
@@ -176,9 +179,9 @@ export default function ConsentBanner() {
             <h3 className="text-base font-bold text-primary mb-4">
               Cookie-instellingen
             </h3>
-            <div className="space-y-3 mb-6">
+            <div className="space-y-2 sm:space-y-3 mb-4 sm:mb-6">
               {/* Noodzakelijk, altijd aan */}
-              <div className="flex items-start justify-between gap-4 p-4 rounded-xl bg-surface">
+              <div className="flex items-start justify-between gap-4 p-3 sm:p-4 rounded-xl bg-surface">
                 <div>
                   <p className="text-sm font-semibold text-primary">Noodzakelijk</p>
                   <p className="text-xs text-muted mt-0.5">Vereist voor de werking van de website.</p>
@@ -187,7 +190,7 @@ export default function ConsentBanner() {
               </div>
 
               {/* Statistieken: analytics_storage */}
-              <div className="flex items-start justify-between gap-4 p-4 rounded-xl bg-surface">
+              <div className="flex items-start justify-between gap-4 p-3 sm:p-4 rounded-xl bg-surface">
                 <div>
                   <p className="text-sm font-semibold text-primary">Statistieken</p>
                   <p className="text-xs text-muted mt-0.5">Helpt ons begrijpen hoe bezoekers de site gebruiken (Google Analytics, Microsoft Clarity).</p>
@@ -196,7 +199,7 @@ export default function ConsentBanner() {
               </div>
 
               {/* Marketing: ad_storage, ad_user_data, ad_personalization */}
-              <div className="flex items-start justify-between gap-4 p-4 rounded-xl bg-surface">
+              <div className="flex items-start justify-between gap-4 p-3 sm:p-4 rounded-xl bg-surface">
                 <div>
                   <p className="text-sm font-semibold text-primary">Marketing</p>
                   <p className="text-xs text-muted mt-0.5">Campagne- en conversiemeting (Google Ads, Meta). Nodig om leadkwaliteit en campagne-effectiviteit te meten.</p>
@@ -214,7 +217,7 @@ export default function ConsentBanner() {
               </button>
               <button
                 onClick={() => handleChoice('all')}
-                className="w-full rounded-lg border-2 border-accent bg-accent px-6 py-3 text-base font-bold text-white transition-opacity hover:opacity-90"
+                className="w-full rounded-lg border-2 border-accent bg-accent px-6 py-3 text-base font-bold text-primary transition-opacity hover:opacity-90"
               >
                 Alles toestaan
               </button>
