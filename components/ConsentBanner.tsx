@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef } from 'react'
 import { getStoredConsent, storeConsent, updateGoogleConsent, hasAnalyticsConsent, type ConsentChoice } from '@/lib/consent'
+import Logo from '@/components/Logo'
 import { pushDataLayerEvent } from '@/lib/datalayer'
 
 function Toggle({ checked, onChange }: { checked: boolean; onChange: (v: boolean) => void }) {
@@ -125,50 +126,46 @@ export default function ConsentBanner() {
 
   if (!visible) return null
 
+  // W-1110 (29 dec 2026, Koen: "Gaan we gewoon nabouwen"): brede witte balk
+  // tegen de onderrand met het logo links en de knoppen gestapeld rechts. Weigeren
+  // staat op dezelfde laag, even groot als accepteren (vuistregel 2 van de
+  // Autoriteit Persoonsgegevens). Haal die knop niet weg.
   return (
-    <div ref={bannerRef} className="fixed bottom-0 left-0 right-0 z-[60] p-3 sm:p-6">
-      <div className="mx-auto max-w-2xl rounded-2xl bg-white border border-border shadow-2xl shadow-black/10 overflow-hidden">
+    <div ref={bannerRef} className="fixed bottom-0 left-0 right-0 z-[60]">
+      <div className="max-h-[100dvh] overflow-y-auto rounded-t-2xl bg-white shadow-[0_-8px_40px_rgba(10,22,40,0.25)]">
         {!showPreferences ? (
           /* Main banner */
-          <div className="p-4 sm:p-8">
-            <h3 className="text-base font-bold text-primary mb-1 sm:mb-2">
-              Cookies en privacy
-            </h3>
-            {/* Twee blokken, zodat deze tekst op een telefoon niet groter is dan
-                de kop van de pagina en niet het LCP-element wordt (hij
-                verschijnt pas na hydratie). */}
-            <p className="text-[13px] sm:text-sm text-muted leading-snug sm:leading-relaxed mb-3 sm:mb-6">
-              We gebruiken cookies om de website te verbeteren, gedrag te begrijpen en leads beter te herleiden.{' '}
-              <span className="hidden sm:block">Je kunt zelf kiezen welke cookies je toestaat.</span>{' '}
-              <button type="button" onClick={() => setShowPreferences(true)} className="underline underline-offset-2 sm:hidden">
-                Instellingen
-              </button>
-            </p>
-            {/* Op een telefoon de knoppen naast elkaar, zodat de melding de pagina niet bedekt (W-861, 22 nov). */}
-            <div className="flex flex-row flex-wrap items-center gap-2 sm:gap-3">
+          <div className="mx-auto flex max-w-6xl flex-col gap-4 p-5 md:flex-row md:items-center md:gap-10 md:px-8 md:py-7">
+            <Logo variant="primary" width={150} height={24} className="hidden w-[150px] flex-shrink-0 lg:block" />
+            <div className="min-w-0 flex-1">
+              <h3 className="mb-1 text-base font-bold text-primary">
+                Deze website gebruikt cookies
+              </h3>
+              <p className="text-[13px] leading-snug text-muted sm:text-sm sm:leading-relaxed">
+                Daarmee zien we wat bezoekers op de site doen en welke advertenties werken. Jij kiest wat je toestaat.{' '}
+                <button type="button" onClick={() => setShowPreferences(true)} className="font-medium text-primary underline underline-offset-2">
+                  Zelf instellen
+                </button>
+              </p>
+            </div>
+            <div className="flex flex-col gap-2.5 md:w-64 md:flex-shrink-0">
               <button
                 onClick={() => handleChoice('all')}
-                className="px-4 sm:px-6 py-2.5 text-sm font-semibold text-white bg-accent rounded-lg hover:bg-accent-dark transition-colors"
+                className="w-full rounded-lg border-2 border-accent bg-accent px-6 py-3 text-base font-bold text-white transition-opacity hover:opacity-90"
               >
-                Accepteer alles
+                Alles toestaan
               </button>
               <button
                 onClick={() => handleChoice('necessary')}
-                className="px-4 sm:px-6 py-2.5 text-sm font-semibold text-primary bg-surface-alt rounded-lg border border-border hover:bg-surface transition-colors"
+                className="w-full rounded-lg border-2 border-border bg-white px-6 py-3 text-base font-medium text-primary transition-colors hover:bg-surface"
               >
                 Alleen noodzakelijk
-              </button>
-              <button
-                onClick={() => setShowPreferences(true)}
-                className="hidden sm:inline-block px-6 py-2.5 text-sm font-medium text-muted hover:text-primary transition-colors"
-              >
-                Instellingen
               </button>
             </div>
           </div>
         ) : (
           /* Preferences panel */
-          <div className="p-6 sm:p-8">
+          <div className="mx-auto max-w-2xl p-5 sm:p-8">
             <h3 className="text-base font-bold text-primary mb-4">
               Cookie-instellingen
             </h3>
@@ -212,7 +209,7 @@ export default function ConsentBanner() {
                 onClick={() => handleChoice('all')}
                 className="px-6 py-2.5 text-sm font-semibold text-primary bg-surface-alt rounded-lg border border-border hover:bg-surface transition-colors"
               >
-                Accepteer alles
+                Alles toestaan
               </button>
               <button
                 onClick={() => setShowPreferences(false)}
