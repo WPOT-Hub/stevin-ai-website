@@ -34,6 +34,10 @@ type ContactFormProps = {
    *  kwalificeren en terug te bellen. Standaard uit, zodat de andere pagina's
    *  met dit formulier niet veranderen. */
   bedrijfEnTelefoonVerplicht?: boolean
+  /** Kort formulier in de kop van een landingspagina: naam en e-mail verplicht,
+   *  telefoon en (met websiteField) website mogen leeg. Geen bedrijf en bericht.
+   *  Velden van 16px, anders zoomt een iPhone in bij het aantikken. */
+  kort?: boolean
   /** Tekst in het bedankscherm. */
   doneTitle?: string
   doneBody?: string
@@ -48,6 +52,7 @@ export default function ContactForm({
   keuzes,
   keuzeLabel = 'Wat wil je?',
   bedrijfEnTelefoonVerplicht = false,
+  kort = false,
   doneTitle = 'Bedankt voor je bericht',
   doneBody = 'We nemen zo snel mogelijk contact met je op.',
 }: ContactFormProps = {}) {
@@ -56,6 +61,15 @@ export default function ContactForm({
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState(false)
   const formStarted = useRef(false)
+  const bedanktRef = useRef<HTMLDivElement>(null)
+
+  // Het formulier klapt in na versturen: zonder dit verdwijnt het bedankblok op een
+  // telefoon achter de vaste kopbalk. Focus erbij, zodat een schermlezer het voorleest.
+  useEffect(() => {
+    if (!submitted) return
+    bedanktRef.current?.focus({ preventScroll: true })
+    bedanktRef.current?.scrollIntoView({ block: 'center' })
+  }, [submitted])
 
   useEffect(() => {
     // Backwards-compat: oude FormSubmit-redirect kwam terug met ?verzonden=1.
@@ -103,6 +117,9 @@ export default function ContactForm({
       form_source: source,
     })
 
+    // De Hub geeft ook bij geweigerde spam een 200, zodat een bot niets leert, maar dan
+    // zonder `duplicate`. Alleen een aanvraag die echt verwerkt is telt als conversie.
+    let opgeslagen = false
     try {
       const res = await fetch(HUB_ENDPOINT, {
         method: 'POST',
@@ -113,6 +130,8 @@ export default function ContactForm({
         }),
       })
       if (!res.ok) throw new Error('http ' + res.status)
+      const antwoord: unknown = await res.json().catch(() => null)
+      opgeslagen = typeof antwoord === 'object' && antwoord !== null && 'duplicate' in antwoord
     } catch {
       setLoading(false)
       setError(true)
@@ -122,20 +141,22 @@ export default function ContactForm({
     // Tracking pas na een geslaagde inzending, zodat generate_lead echt telt.
     const [firstName, ...rest] = name.trim().split(' ')
     const lastName = rest.join(' ')
-    try {
-      await pushConversionEvent('generate_lead', {
-        email,
-        ...(phone ? { phone } : {}),
-        ...(firstName ? { firstName } : {}),
-        ...(lastName ? { lastName } : {}),
-      }, {
-        event_id: eventId,
-        form: 'contact',
-        source,
-      })
-      rememberInteraction('form_submit', { label: source, page_path: window.location.pathname, placement: 'contact_form' })
-    } catch {
-      /* tracking mag de flow niet blokkeren */
+    if (opgeslagen) {
+      try {
+        await pushConversionEvent('generate_lead', {
+          email,
+          ...(phone ? { phone } : {}),
+          ...(firstName ? { firstName } : {}),
+          ...(lastName ? { lastName } : {}),
+        }, {
+          event_id: eventId,
+          form: 'contact',
+          source,
+        })
+        rememberInteraction('form_submit', { label: source, page_path: window.location.pathname, placement: 'contact_form' })
+      } catch {
+        /* tracking mag de flow niet blokkeren */
+      }
     }
     try {
       window.clarity?.('set', 'form_submit', 'contact')
@@ -148,7 +169,7 @@ export default function ContactForm({
 
   if (submitted) {
     return (
-      <div className="rounded-2xl border border-border bg-white p-8 sm:p-12 text-center">
+      <div ref={bedanktRef} tabIndex={-1} className="scroll-mt-28 rounded-2xl border border-border bg-white p-8 sm:p-12 text-center outline-none">
         <div className="text-4xl mb-4">✓</div>
         <h3 className="h-sub text-primary">{doneTitle}</h3>
         <p className="mt-2 text-muted">{doneBody}</p>
@@ -173,11 +194,11 @@ export default function ContactForm({
           page_path: window.location.pathname,
         })
       }}
-      className="rounded-2xl border border-border bg-white p-8 sm:p-12"
+      className={kort ? '[&_input]:text-base' : 'rounded-2xl border border-border bg-white p-8 sm:p-12'}
     >
       {/* Honeypot: verborgen veld dat een mens nooit invult (bot-filter op de Hub). */}
       <input type="text" name="_honey" tabIndex={-1} autoComplete="off" style={{ display: 'none' }} />
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+      <div className={`grid grid-cols-1 ${kort ? 'gap-4' : 'sm:grid-cols-2 gap-6'}`}>
         <div>
           <label htmlFor="name" className="block text-sm font-medium text-primary mb-2">
             Naam
@@ -204,6 +225,7 @@ export default function ContactForm({
             placeholder="je@bedrijf.nl"
           />
         </div>
+        {!kort && (
         <div>
           <label htmlFor="company" className="block text-sm font-medium text-primary mb-2">
             Bedrijf
@@ -217,9 +239,10 @@ export default function ContactForm({
             placeholder="Je bedrijfsnaam"
           />
         </div>
+        )}
         <div>
           <label htmlFor="phone" className="block text-sm font-medium text-primary mb-2">
-            Telefoonnummer
+            {kort ? 'Telefoonnummer (mag leeg blijven)' : 'Telefoonnummer'}
           </label>
           <input
             id="phone"
@@ -237,9 +260,9 @@ export default function ContactForm({
         </div>
       </div>
       {websiteField && (
-        <div className="mt-6">
+        <div className={kort ? 'mt-4' : 'mt-6'}>
           <label htmlFor="website" className="block text-sm font-medium text-primary mb-2">
-            Website
+            {kort ? 'Website (mag leeg blijven)' : 'Website'}
           </label>
           <input
             id="website"
@@ -275,6 +298,7 @@ export default function ContactForm({
           </select>
         </div>
       )}
+      {!kort && (
       <div className="mt-6">
         <label htmlFor="message" className="block text-sm font-medium text-primary mb-2">
           {messageLabel}
@@ -290,15 +314,16 @@ export default function ContactForm({
           placeholder={messagePlaceholder}
         />
       </div>
+      )}
       <button
         type="submit"
         disabled={loading}
-        className="mt-6 w-full sm:w-auto px-8 py-3.5 text-base font-semibold text-white bg-accent rounded-xl hover:bg-accent-dark transition-colors disabled:opacity-60"
+        className={`mt-6 w-full ${kort ? '' : 'sm:w-auto'} px-8 py-3.5 text-base font-semibold text-white bg-accent rounded-xl hover:bg-accent-dark transition-colors disabled:opacity-60`}
       >
         {loading ? 'Verzenden...' : submitLabel}
       </button>
       {error && (
-        <p className="mt-4 text-sm text-red-600">
+        <p role="alert" className="mt-4 text-sm text-red-600">
           Er ging iets mis bij het verzenden. Mail ons gerust direct op{' '}
           <a href="mailto:info@stevin.ai" className="underline">info@stevin.ai</a>.
         </p>
