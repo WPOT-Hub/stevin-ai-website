@@ -62,6 +62,7 @@ export default function ContactForm({
   const [error, setError] = useState(false)
   const formStarted = useRef(false)
   const bedanktRef = useRef<HTMLDivElement>(null)
+  const foutRef = useRef<HTMLParagraphElement>(null)
 
   // Het formulier klapt in na versturen: zonder dit verdwijnt het bedankblok op een
   // telefoon achter de vaste kopbalk. Focus erbij, zodat een schermlezer het voorleest.
@@ -70,6 +71,11 @@ export default function ContactForm({
     bedanktRef.current?.focus({ preventScroll: true })
     bedanktRef.current?.scrollIntoView({ block: 'center' })
   }, [submitted])
+
+  // W-1111: een foutmelding achter de cookiebanner of buiten beeld ziet niemand.
+  useEffect(() => {
+    if (error) foutRef.current?.scrollIntoView({ block: 'center' })
+  }, [error])
 
   useEffect(() => {
     // Backwards-compat: oude FormSubmit-redirect kwam terug met ?verzonden=1.
@@ -323,7 +329,7 @@ export default function ContactForm({
         {loading ? 'Verzenden...' : submitLabel}
       </button>
       {error && (
-        <p role="alert" className="mt-4 text-sm text-red-600">
+        <p ref={foutRef} role="alert" className="mt-4 text-sm text-red-600">
           Er ging iets mis bij het verzenden. Mail ons gerust direct op{' '}
           <a href="mailto:info@stevin.ai" className="underline">info@stevin.ai</a>.
         </p>
