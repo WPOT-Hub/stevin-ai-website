@@ -164,8 +164,7 @@ export default function RethinkLeadopvolging({ kop, accent }: { kop: string; acc
             <span className="kop-rust">niet om klikken.</span>
           </h2>
           <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
-            We vragen na welke aanvraag een opdracht werd. Zo
-            weet je welke campagne klanten oplevert, en niet alleen klikken.
+            We kijken welke campagnes je werk opleveren. Daar gaat je budget naartoe.
           </p>
           <p className="m-0 mt-6 text-[15px]">
             <Link
