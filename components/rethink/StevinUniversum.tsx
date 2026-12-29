@@ -169,12 +169,11 @@ const BEELD: Record<BronId | 'advisor', { logo: string } | { glyph: Glyph }> = {
 
 // Logo's rond Klantgegevens, elk op een eigen plek met een eigen lijn (Koen,
 // 28 dec 2026: reviews erbij, "niet naast elkaar gewoon los", en e-mailmarketing
-// met Mailchimp). `opzij` is van het brein af, `omlaag` is naar beneden.
+// met Mailchimp; 29 dec: alleen Google, met lichtpuntjes erheen). `opzij` is van het brein af, `omlaag` is naar beneden.
 // Herkomst en keuze van de logo's in docs/MERKLOGOS_W535.md.
 const KLANT_LOGOS = [
   { id: 'google', label: 'Reviews', logo: '/logos/merken/google.svg', opzij: -120, omlaag: 96 },
-  { id: 'trustpilot', label: 'Trustpilot', logo: '/logos/merken/trustpilot.svg', opzij: 92, omlaag: 52 },
-  { id: 'mail', label: 'E-mailmarketing', logo: '/logos/merken/mailchimp.svg', opzij: -16, omlaag: 128 },
+  { id: 'mail', label: 'E-mailmarketing', logo: '/logos/merken/mailchimp.svg', opzij: 56, omlaag: 104 },
 ]
 const LOGO_R = 12
 
@@ -233,7 +232,7 @@ const GAP = 7
 const STROOM = 3
 // Lichtpuntjes langs de keten van een gekozen bron: een per lijn (W-535,
 // Koen 11 okt 21:51). Zo lang duurt een rondje van bron naar meetpunt (ms).
-const KETEN_MAX = Math.max(0, ...Object.values(KETEN).map((k) => k?.length ?? 0))
+const KETEN_MAX = Math.max(0, ...Object.values(KETEN).map((k) => k?.length ?? 0)) + KLANT_LOGOS.length
 const KETEN_DUUR = 2400
 
 // Wat Stevin onthoudt van het voorbeeldbedrijf (verzonnen installatiebedrijf
@@ -1500,9 +1499,14 @@ export default function StevinUniversum({
       // motion of Beweging uit niet: dan staan alleen de lijnen stil te lichten.
       if (ketenStart.current.fc !== fc) ketenStart.current = { fc, tijd }
       const bronI = keten.length ? knopen.findIndex((n) => n.soort === 'hub' && n.hub === fc) : -1
+      // Ook naar de logo's die bij de gekozen bron horen.
+      const doelen = [
+        ...keten.map((id) => knopen.findIndex((n) => n.soort === 'hub' && n.hub === id)),
+        ...labelIdx.filter((i) => knopen[i].logo && knopen[i].hub === fc),
+      ]
       ketenEls.current.forEach((el, s) => {
         if (!el) return
-        const naar = s < keten.length ? knopen.findIndex((n) => n.soort === 'hub' && n.hub === keten[s]) : -1
+        const naar = doelen[s] ?? -1
         if (stilNu || bronI < 0 || naar < 0) {
           if (el.getAttribute('opacity') !== '0') el.setAttribute('opacity', '0')
           return

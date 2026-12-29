@@ -112,26 +112,16 @@ het logo als "werkt met".
 
 Alle drie nagekeken op scripts, foreignObject en externe verwijzingen: geen.
 
-## Reviews bij Klantgegevens (28 dec 2026)
+## Reviews en e-mailmarketing bij Klantgegevens (28 en 29 dec 2026)
 
-Koen, 28 dec 2026: "Hier moet eigenlijk nog een review icoon bij", met Google en
-daarnaast "een andere review gigant zoek gewoon de meest gebruikte". Gekozen:
-**Google** (label Reviews) en **Trustpilot**, elk op een eigen plek (Koen, 28 dec
-14:17: "niet naast elkaar gewoon los"), plus **Mailchimp** (label E-mailmarketing).
+Koen, 28 dec 2026: "Hier moet eigenlijk nog een review icoon bij". Op 29 dec:
+"houd het maar bij Google logo en dan als tekst reviews". Trustpilot heeft een
+dag live gestaan en is weer weg.
 
-- Waarom Trustpilot: schattingen van Similarweb, gelezen 28 dec 2026.
-  nl.trustpilot.com 3,7 miljoen bezoeken (okt 2026, de pagina noemt een periode
-  van drie maanden, onduidelijk of dit per maand is), kiyoh.com 284.000 per
-  maand (okt 2026), nl-be.trustpilot.com 550.000 per maand (nov 2026). Voor
-  Klantenvertellen geen bezoekcijfer gevonden. Geen onafhankelijk onderzoek
-  gevonden naar het aantal bedrijven per platform.
-- Koppelen: Trustpilot heeft een API als betaalde module
-  (developers.trustpilot.com/api-module-overview). Reviews van klanten inlezen
-  is bij ons nog niet gebouwd. De Hub leest alleen de Google-score van Stevin.
-- `google.svg`: Iconify `logos:google-icon` (CC0). `trustpilot.svg`: Iconify
-  `simple-icons:trustpilot` (CC0), ingekleurd #00B67A. Uit de npm-pakketten
-  @iconify-json/logos en @iconify-json/simple-icons. Geen scripts of externe
-  verwijzingen. Merkrichtlijnen niet nagekeken.
+- Reviews van klanten inlezen is nog niet gebouwd. De Hub leest alleen de
+  Google-score van Stevin.
+- `google.svg`: Iconify `logos:google-icon` (CC0), uit het npm-pakket
+  @iconify-json/logos. Merkrichtlijnen niet nagekeken.
 - `mailchimp.svg`: hetzelfde logo als `public/logos/tools/mailchimp.svg`
   (Simple Icons), ingekleurd #FFE01B voor de donkere achtergrond. Staat voor
   e-mailmarketing.
