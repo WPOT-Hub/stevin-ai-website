@@ -66,7 +66,7 @@ export const CASE: Case = {
     label: 'Lees over Google Ads uitbesteden',
     href: '/google-ads-uitbesteden',
   },
-  bron: 'Bron: logboek, Google Ads en de webwinkel van Sterker Witgoed, 30 september tot en met 23 november 2026. Een groeicijfer volgt als de nieuwe opzet vier weken draait.',
+  bron: 'Bron: logboek, Google Ads en de webwinkel van Sterker Witgoed, 30 september tot en met 23 november 2026.',
 }
 
 export const META = {

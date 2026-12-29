@@ -18,16 +18,18 @@ import type { Case } from '@/components/rethink/RethinkCase'
 // casepagina en de advertentieversie (/lp/case/...) dezelfde tekst tonen.
 export const CASE: Case = {
   eyebrow: 'Klantcase: Hans Schepers',
-  kop: 'Bijna drie keer zoveel aanvragen voor Hans.',
-  accent: 'Voor het werk dat hij het liefst doet.',
+  kop: '“Ik was al blij als er iemand een keer belde.',
+  accent: 'Nu zijn we weer offertes aan het maken.”',
   knop: 'case_hans_kop',
   lede: 'Hans Schepers herstoffeert meubels in Oirschot. Zijn advertentiebudget ging naar alle klussen tegelijk, en echte aanvragen belandden in de spam. Wij richtten zijn advertenties op herstofferen en reparatie. Nu komen er bijna drie keer zoveel aanvragen binnen als daarvoor.',
   beeld: (
     <figure className="m-0 rounded-2xl border border-border bg-[#F3F6FA] p-8 sm:p-12">
-      <blockquote className="m-0 citaat text-primary" style={{ fontSize: 'clamp(26px, 3.4vw, 40px)' }}>
-        “Ik was al blij als er iemand een keer belde. Nu zijn we weer offertes aan het maken.”
-      </blockquote>
-      <figcaption className="mt-5 font-display text-[15px] font-medium text-[#5B6B85]">Hans, Hans Schepers Stoffering</figcaption>
+      <p className="m-0 kop text-primary" style={{ fontSize: 'clamp(26px, 3.4vw, 40px)' }}>
+        Bijna drie keer zoveel aanvragen per maand.
+      </p>
+      <figcaption className="mt-5 max-w-[620px] text-[16px] leading-[1.55] text-[#5B6B85]">
+        In dezelfde periode ging het advertentiebudget omhoog en is de meting hersteld. Een deel van de stijging komt daarvan.
+      </figcaption>
     </figure>
   ),
   probleemKop: 'Waar hij mee zat.',
