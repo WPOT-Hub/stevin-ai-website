@@ -329,7 +329,7 @@ export default function ContactForm({
         {loading ? 'Verzenden...' : submitLabel}
       </button>
       {error && (
-        <p ref={foutRef} role="alert" className="mt-4 text-sm text-red-600">
+        <p ref={foutRef} role="alert" className="mt-4 scroll-mt-28 text-sm text-red-600">
           Er ging iets mis bij het verzenden. Mail ons gerust direct op{' '}
           <a href="mailto:info@stevin.ai" className="underline">info@stevin.ai</a>.
         </p>
