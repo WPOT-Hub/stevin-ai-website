@@ -29,7 +29,7 @@ const PAKKETTEN = [
     sub: 'Excl. btw. De opstart kost eenmalig €3.499.',
     punten: [
       'We doen je campagnes en verbeteren je website.',
-      'We meten welke aanvraag een opdracht werd, via je CRM.',
+      'We kijken welke campagnes je werk opleveren, via je CRM.',
       'We sturen bij op aanvragen en omzet, niet op klikken.',
       'Het Stevin-brein legt vanaf dag 1 elk besluit vast, met de reden erbij.',
     ],

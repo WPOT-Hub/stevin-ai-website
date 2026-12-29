@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     // W-909: euroteken en excl. btw erbij. "Vaste prijs" is eruit om binnen 155 tekens te blijven
     // (met die woorden erbij 167, en dan kapt metaOmschrijving de laatste zin af); nu 154.
     description:
-      'Facebook, Instagram, LinkedIn en TikTok uitbesteden vanaf €1.499 per maand, excl. btw. Geen opslag op je budget, accounts op jouw naam. Gemeten tot omzet.',
+      'Facebook, Instagram, LinkedIn en TikTok uitbesteden vanaf €1.499 per maand, excl. btw. Geen opslag op je budget, accounts op je naam. We tellen aanvragen.',
   })
 }
 

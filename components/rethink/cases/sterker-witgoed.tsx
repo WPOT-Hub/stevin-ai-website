@@ -41,7 +41,7 @@ export const CASE: Case = {
     { t: 'Campagnes opnieuw opgebouwd', d: 'Op basis van wat de winkel echt verkoopt en wat er overblijft.' },
     { t: 'Elk punt vastgelegd', d: 'Met bewijs, een oplossing en een terugdraaipunt. 62 gesprekken, telefoontjes en appjes met Faysal en zijn webbouwer staan er ook in.' },
     { t: 'De productfeed hersteld', d: 'Na de overstap stonden refurbished apparaten in Google als nieuw. We vonden het en zetten het recht.' },
-    { t: 'Niet alleen naar Google kijken', d: 'Google Ads telt deze week een kwart minder aankopen dan de winkel. Wie alleen daarnaar kijkt, stuurt bij op een scheef beeld.' },
+    { t: 'Niet alleen naar Google kijken', d: 'Van 15 tot en met 22 november telde Google Ads een kwart minder aankopen dan er via Google in de winkel binnenkwamen. Wie alleen daarnaar kijkt, stuurt bij op een scheef beeld.' },
   ],
   aanpakBeeld: (
     <div className="rounded-2xl bg-white px-2 py-2">

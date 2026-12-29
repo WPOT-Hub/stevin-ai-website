@@ -46,7 +46,7 @@ export default function RethinkWerkspot({ branche }: { branche: Branche }) {
     },
     {
       v: 'Is Stevin.AI een ander leadplatform?',
-      a: 'Nee. Wij verkopen geen aanvragen. We zetten je eigen advertenties, je Google-profiel en je site zo neer dat aanvragen bij jou binnenkomen, en we meten welke daarvan een opdracht werden. Wat je opbouwt staat op jouw naam.',
+      a: 'Nee. Wij verkopen geen aanvragen. We zetten je eigen advertenties, je Google-profiel en je site zo neer dat aanvragen bij jou binnenkomen, en we kijken welke campagnes je werk opleveren. Wat je opbouwt staat op jouw naam.',
     },
     {
       v: 'Moet ik stoppen met Werkspot?',
@@ -181,8 +181,8 @@ export default function RethinkWerkspot({ branche }: { branche: Branche }) {
       />
 
       <Kennismaken
-        kop="Reken je cijfers samen met ons door."
-        zin="Neem je laatste Werkspot-factuur mee. In een half uur zie je wat een opdracht je kost en wat een eigen kanaal zou moeten opleveren. Past het niet, dan zeggen we dat."
+        kop="Wij rekenen het met je door."
+        zin="In een half uur zien we samen wat een opdracht je bij Werkspot kost en wat een eigen kanaal zou moeten opleveren. Past het niet, dan zeggen we dat."
       />
     </main>
   )

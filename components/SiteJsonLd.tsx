@@ -20,7 +20,7 @@ const organization = {
   telephone: TELEFOON.e164,
   // Zelfde verhaal als de homepage (vindbaarheidstoets 11 okt, A4).
   description:
-    'Stevin.AI is een marketingbureau uit Breda voor mkb-bedrijven in Nederland en België. Je ziet welke aanvraag een opdracht werd, en we verdienen niets aan je advertentiebudget.',
+    'Stevin.AI is een marketingbureau uit Breda voor mkb-bedrijven in Nederland en België. Je ziet welke campagnes je werk opleveren, en we verdienen niets aan je advertentiebudget.',
   url: 'https://stevin.ai',
   logo: {
     '@type': 'ImageObject',

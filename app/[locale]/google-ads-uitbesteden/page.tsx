@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     // W-535: was 'Vanaf 399'. Uitbesteden is vanaf 1.499 (marketing en sales); 399 is zelf doen.
     // W-909: euroteken en excl. btw erbij, de grens van metaOmschrijving is 155 tekens.
     description:
-      'Google Ads uitbesteden vanaf €1.499 per maand, zelf doen kan vanaf €399, excl. btw. Accounts op je eigen naam, meten tot omzet en geen marge op je budget.',
+      'Google Ads uitbesteden vanaf €1.499 per maand, zelf doen kan vanaf €399, excl. btw. Accounts op eigen naam, sturen op aanvragen, geen marge op je budget.',
   })
 }
 
