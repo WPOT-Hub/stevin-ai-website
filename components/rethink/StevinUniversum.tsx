@@ -167,6 +167,17 @@ const BEELD: Record<BronId | 'advisor', { logo: string } | { glyph: Glyph }> = {
   advisor: { glyph: 'advies' },
 }
 
+// Logo's rond Klantgegevens, elk op een eigen plek met een eigen lijn (Koen,
+// 28 dec 2026: reviews erbij, "niet naast elkaar gewoon los", en e-mailmarketing
+// met Mailchimp). `opzij` is van het brein af, `omlaag` is naar beneden.
+// Herkomst en keuze van de logo's in docs/MERKLOGOS_W535.md.
+const KLANT_LOGOS = [
+  { id: 'google', label: 'Reviews', logo: '/logos/merken/google.svg', opzij: -120, omlaag: 96 },
+  { id: 'trustpilot', label: 'Trustpilot', logo: '/logos/merken/trustpilot.svg', opzij: 92, omlaag: 52 },
+  { id: 'mail', label: 'E-mailmarketing', logo: '/logos/merken/mailchimp.svg', opzij: -16, omlaag: 128 },
+]
+const LOGO_R = 12
+
 // Lijn-glyphs op een raster van 24 bij 24, getekend met een haarlijn die op
 // elke diepte even dik blijft (vector-effect in de CSS).
 function GlyphPaden({ glyph }: { glyph: Glyph }) {
@@ -276,6 +287,8 @@ interface Knoop {
   y: number
   z: number
   r: number
+  /** Logo in een glazen rondje in plaats van een stip (alleen bij een sat). */
+  logo?: string
 }
 
 // Vaste willekeur, zodat server en browser hetzelfde beeld tekenen.
@@ -335,6 +348,26 @@ function bouwKnopen(): { knopen: Knoop[]; lijnen: [number, number][]; ketenVan: 
           r: 3.6,
         }) - 1
       lijnen.push([ki, hi])
+    }
+    // Vaste plekken bij de bron, buiten de willekeur om: zo blijft de rest van
+    // het beeld precies staan zoals het stond.
+    if (b.id === 'klantgegevens') {
+      const ver = Math.hypot(hub.x, hub.z) || 1
+      for (const l of KLANT_LOGOS) {
+        const ki =
+          knopen.push({
+            id: `${b.id}-${l.id}`,
+            hub: b.id,
+            soort: 'sat',
+            label: l.label,
+            x: hub.x + (hub.x / ver) * l.opzij,
+            y: hub.y + l.omlaag,
+            z: hub.z + (hub.z / ver) * l.opzij,
+            r: LOGO_R,
+            logo: l.logo,
+          }) - 1
+        lijnen.push([ki, hi])
+      }
     }
   })
 
@@ -1202,7 +1235,7 @@ export default function StevinUniversum({
         ...labelIdx.filter((i) => knopen[i].soort === 'hub' && isAan(i) && i !== gk),
         ...labelIdx.filter((i) => knopen[i].soort === 'hub' && !isAan(i)),
         ...labelIdx.filter((i) => knopen[i].soort === 'sat')]
-      const stipIdx = labelIdx.filter((i) => knopen[i].soort === 'hub' || knopen[i].soort === 'advisor')
+      const stipIdx = labelIdx.filter((i) => knopen[i].soort === 'hub' || knopen[i].soort === 'advisor' || (knopen[i].logo && zichtbaar(i)))
       const vasteVakken = (Pn: Pt[], metToon: boolean) => {
         const bezet: Vak[] = [logo]
         const labels: Vak[] = []
@@ -1230,7 +1263,8 @@ export default function StevinUniversum({
           // Eerst de kant waar het label al staat: dan springt het niet heen
           // en weer.
           const nu = metToon ? labelKant.current[i] : undefined
-          const kanten: Kant[] = nu && nu !== 'm' ? [nu, ...(['r', 'l', 'o'] as Kant[]).filter((x) => x !== nu)] : ['r', 'l', 'o']
+          // Een logo heeft zijn naam eronder: ernaast loopt de lijn van de buur.
+          const kanten: Kant[] = n.logo ? ['o', 'r', 'l'] : nu && nu !== 'm' ? [nu, ...(['r', 'l', 'o'] as Kant[]).filter((x) => x !== nu)] : ['r', 'l', 'o']
           const moet = isAan(i) || fc === n.hub
           // Net gewisseld, verschenen of verdwenen (LABEL_RUST): dan blijft
           // het label zoals het was, zolang het niet over een ander label, het
@@ -1787,7 +1821,7 @@ export default function StevinUniversum({
             ref={(el) => {
               haloEls.current[i] = el
             }}
-            r={n.r * (glas ? 2.2 : 3.2)}
+            r={n.r * (glas ? 2.2 : n.logo ? 2 : 3.2)}
             fill={`url(#${gloedId})`}
             className="su-halo"
             pointerEvents="none"
@@ -1796,7 +1830,17 @@ export default function StevinUniversum({
         {glas && tekenGlas(n, i)}
         {/* Het brein heeft geen stip: het Stevin-icoon staat los op het donkere
             vlak, nooit in een gekleurd rondje. */}
-        {!glas && n.soort !== 'brein' && (
+        {n.logo && (
+          <g pointerEvents="none">
+            {/* Dekkend, anders loopt de lijn naar de bron door het logo. */}
+            <circle r={LOGO_R} fill="#0A1628" />
+            <circle r={LOGO_R} fill={`url(#${glasVulId})`} />
+            <circle r={LOGO_R} fill={`url(#${glasGlansId})`} />
+            <image href={n.logo} x={-LOGO_R * 0.55} y={-LOGO_R * 0.55} width={LOGO_R * 1.1} height={LOGO_R * 1.1} />
+            <circle r={LOGO_R} className="su-glas" data-aan="1" />
+          </g>
+        )}
+        {!glas && !n.logo && n.soort !== 'brein' && (
           <circle
             ref={(el) => {
               stipEls.current[i] = el
