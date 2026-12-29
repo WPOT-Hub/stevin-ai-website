@@ -87,7 +87,7 @@ function OokBouwen() {
         <div className={`grid max-w-[560px] gap-6 ${tekst}`}>
           <p className="m-0">
             Zit je &rsquo;s avonds nog planningen te maken of bonnetjes uit te zoeken? Je hoeft niet te weten wat AI voor je kan doen.
-            Vertel ons welk werk je avonden kost, dan bouwen we een agent die het voor je klaarzet. Jij kijkt het na en beslist.
+            Vertel ons welk werk je avonden kost, dan bouwen we een agent die het voor je klaarzet. Jij beslist zelf wat eruit gaat.
           </p>
           <p className="m-0">
             Zo werken we zelf ook. Onze agents bewaken campagnes, zetten facturen klaar en houden bij wat we met klanten afspreken. Zo
