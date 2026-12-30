@@ -2,17 +2,19 @@
 
 import { useEffect, useRef, useState } from 'react'
 import BewegingKnop, { useBeweging } from './BewegingKnop'
+import PijlKnop from '@/components/PijlKnop'
 import { ZIJ, breinNaastTekst } from './HeroUniversum'
 import type { BronId } from './netwerk'
 import StevinUniversum from './StevinUniversum'
 
 /**
- * Van klik tot klant in vier stappen, met het brein van de homepage ernaast
+ * De kop van /google-ads-uitbesteden: van klik tot klant in vier stappen, met
+ * het brein van de homepage ernaast. Koen, 30 dec 2026: "moet dat niet gewoon
+ * onze header zijn als we adverteren". Zijn eerdere vraag om de stappen:
  * (Koen, 30 dec 2026: "de funnel een beetje meenemen", "belt, klant etc"). De
  * bron van de stap licht op. De stappen lopen vanzelf door tot je er een kiest
  * of de beweging uitzet. Alle tekst staat er altijd, dus er verschuift niets.
- * Het brein zelf is beeld: niet te bedienen en verborgen voor schermlezers. Het
- * laadt pas als het blok in de buurt komt, zodat het formulier er niet op wacht.
+ * Het brein zelf is beeld: niet te bedienen en verborgen voor schermlezers.
  */
 const STAPPEN: { bron: BronId; kop: string; tekst: string }[] = [
   { bron: 'google_ads', kop: 'Klikt', tekst: 'Iemand klikt op je advertentie.' },
@@ -72,51 +74,80 @@ export default function BreinFunnel() {
 
   return (
     <section className="relative overflow-hidden bg-primary text-white" aria-labelledby="funnel">
-      <div className="mx-auto flex max-w-[1200px] flex-col px-6 py-28 zij:min-h-[min(100svh,900px)] zij:justify-center">
-        <div className="relative z-[1] max-w-[500px] tablet:max-w-[620px]">
-          <h2 id="funnel" className="m-0 kop text-white" style={{ fontSize: 'clamp(min(36px, 9.8vw), 4.6vw, 68px)' }}>
-            Van klik tot klant. <span className="kop-rust mt-3 block">Ook als iemand belt.</span>
-          </h2>
-        </div>
-      <div ref={vlakRef} className="relative -mx-6 h-[min(56svh,440px)] zij:absolute zij:inset-0 zij:mx-0 zij:h-auto">
-        <div inert aria-hidden="true" className="absolute inset-0">
-          {vlak && dichtbij && (
-            <StevinUniversum
-              key={naast ? 'naast' : 'onder'}
-              focus={STAPPEN[stap].bron}
-              middenX={plek?.middenX ?? 0.5}
-              middenY={0.5}
-              schaal={plek?.schaal ?? 1}
-              vrijLinks={naast ? rand : 0}
-              zonderKaart
-            />
-          )}
-        </div>
-        <BewegingKnop uit={bewegingUit} onWissel={wisselBeweging} plek="bottom-3 left-4 z-[2] grid zij:bottom-auto zij:left-auto zij:right-[29px] zij:top-1/2" />
-      </div>
-        <div className="relative z-[1] max-w-[460px] tablet:max-w-[620px] zij:max-w-[460px]">
-          <ol className="m-0 list-none p-0 zij:mt-10">
-            {STAPPEN.map((s, i) => (
-              <li key={s.bron} className="border-t border-white/20">
-                <button
-                  type="button"
-                  aria-current={stap === i ? 'step' : undefined}
-                  onClick={() => {
-                    setStap(i)
-                    setGekozen(true)
-                  }}
-                  className={`block w-full py-4 text-left transition-colors duration-500 ${stap === i ? 'text-white' : 'text-white/60 hover:text-white'}`}
+      <div className="relative">
+        <div className="mx-auto flex max-w-[1200px] flex-col px-6 pb-8 pt-4 zij:min-h-[min(calc(100svh-150px),760px)] zij:justify-center zij:py-8">
+          <div className="relative z-[1] max-w-[500px] tablet:max-w-[620px] zij:max-w-[500px]">
+            <h1 id="funnel" className="m-0 kop text-white" style={{ fontSize: 'clamp(min(38px, 10.4vw), 4.4vw, 64px)' }}>
+              Google Ads uitbesteden. <span className="kop-rust">Van klik tot klant.</span>
+            </h1>
+            <p className="m-0 mt-5 max-w-[440px] text-[18px] leading-[1.5] text-white/80">
+              We volgen je aanvragen tot ze klant zijn. Ook als iemand belt.
+            </p>
+            <div className="mt-7">
+              <PijlKnop href="#aanvraag" data-cta="google_ads_kop" donker>
+                Plan nu een afspraak
+              </PijlKnop>
+            </div>
+          </div>
+
+          <div ref={vlakRef} className="relative -mx-6 h-[min(52svh,400px)] zij:absolute zij:inset-0 zij:mx-0 zij:h-auto">
+            <div inert aria-hidden="true" className="absolute inset-0">
+              {vlak && dichtbij && (
+                <StevinUniversum
+                  key={naast ? 'naast' : 'onder'}
+                  focus={STAPPEN[stap].bron}
+                  middenX={plek?.middenX ?? 0.5}
+                  middenY={0.5}
+                  schaal={plek?.schaal ?? 1}
+                  vrijLinks={naast ? rand : 0}
+                  zonderKaart
+                />
+              )}
+            </div>
+            <BewegingKnop uit={bewegingUit} onWissel={wisselBeweging} plek="bottom-3 left-4 z-[2] grid zij:bottom-auto zij:left-auto zij:right-[29px] zij:top-1/2" />
+          </div>
+
+          <div className="relative z-[1] zij:mt-10 zij:max-w-[500px]">
+            <ol className="m-0 grid list-none grid-cols-2 gap-x-5 p-0">
+              {STAPPEN.map((s, i) => (
+                <li key={s.bron} className={`border-t-2 transition-colors duration-500 ${stap === i ? 'border-accent' : 'border-white/20'}`}>
+                  <button
+                    type="button"
+                    aria-current={stap === i ? 'step' : undefined}
+                    onClick={() => {
+                      setStap(i)
+                      setGekozen(true)
+                    }}
+                    className={`block w-full py-3 text-left font-display text-[17px] font-bold leading-snug transition-colors duration-500 sm:text-[19px] ${stap === i ? 'text-white' : 'text-white/60 hover:text-white'}`}
+                  >
+                    {s.kop}
+                  </button>
+                </li>
+              ))}
+            </ol>
+            {/* Alle vier in hetzelfde vak: de hoogte is die van de langste, dus er verschuift niets. */}
+            <div className="mt-1 grid">
+              {STAPPEN.map((s, i) => (
+                <p
+                  key={s.bron}
+                  className={`m-0 text-pretty text-[16px] leading-[1.5] text-white/80 transition-opacity duration-500 [grid-area:1/1] ${stap === i ? '' : 'opacity-0'}`}
                 >
-                  <span className="block font-display text-[20px] font-bold leading-snug">{s.kop}</span>
-                  <span className="mt-1 block text-pretty text-[16px] leading-[1.5]">{s.tekst}</span>
-                </button>
-              </li>
-            ))}
-          </ol>
-          <p className="m-0 mt-4 max-w-[460px] text-[14.5px] leading-[1.5] text-white/60">
-            Hiervoor koppelen we je telefooncentrale en je CRM, als die te koppelen zijn.
-          </p>
+                  {s.tekst}
+                </p>
+              ))}
+            </div>
+          </div>
         </div>
+      </div>
+
+      <div className="relative z-[1] mx-auto max-w-[1200px] px-6 pb-10">
+        <ul className="m-0 grid list-none gap-x-10 p-0 zij:grid-cols-3">
+          {['24/7 campagnebewaking', '100% tevredenheidsgarantie', 'Je account op jouw naam'].map((t) => (
+            <li key={t} className="border-t border-white/20 py-4 font-display text-[17px] font-medium sm:text-[19px]">
+              {t}
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   )

@@ -68,23 +68,31 @@ function Blokken({ className }: { className: string }) {
   )
 }
 
-/** Kop met een kort formulier ernaast (telefoon: eronder), voor bezoekers uit advertenties. */
-function KopMetFormulier() {
-  return (
-    <section className="bg-primary px-6 pb-20 pt-6 text-white sm:pt-14 lg:pb-28">
-      <div className="mx-auto grid max-w-[1152px] gap-x-16 gap-y-10 lg:grid-cols-[1.15fr_1fr] lg:items-center">
-        <div>
-          <h1 className="m-0 kop text-white" style={{ fontSize: 'clamp(min(38px, 10.4vw), 4.9vw, 70px)' }}>
-            Google Ads uitbesteden. <span className="kop-rust">Zonder de controle kwijt te raken.</span>
-          </h1>
-          <p className="m-0 mt-6 max-w-[460px] text-[18px] leading-[1.5] text-white/80 zij:text-[19px]">
-            Je ziet wat er in je account gebeurt en wat het oplevert.
-          </p>
-        </div>
+// Stilstand kijkt de Hub elk uur na, een klikreeks elk kwartier, dag en nacht
+// (docs/kennis/GOOGLE_ADS_BEHEER_W1048.md in Stevin-Hub, W-1097 en W-1099).
+const TOELICHTING = [
+  {
+    kop: '24/7 campagnebewaking',
+    tekst: 'Dag en nacht controleren we elk uur of je advertenties nog draaien, en vaker of er vreemde klikken zijn. Klopt er iets niet, dan krijgen wij meteen een melding.',
+  },
+  {
+    kop: 'Telefoontjes tellen mee',
+    tekst: 'We koppelen je telefooncentrale en je CRM, als die te koppelen zijn. Zo zie je welke campagne je een klant opleverde.',
+  },
+  {
+    kop: '100% tevredenheidsgarantie',
+    tekst: 'Niet tevreden na de eerste maand? Dan betaal je het maandbedrag van die maand niet. De opstart en je advertentiebudget vallen hier niet onder.',
+  },
+]
 
-        <div id="aanvraag" data-chat-wijkt="" className="scroll-mt-24 rounded-[20px] bg-white p-6 text-primary sm:p-8">
+/** De toelichting op de kop, met het korte formulier ernaast (telefoon: het formulier eerst). */
+function ToelichtingMetFormulier() {
+  return (
+    <section className="px-6 py-14 sm:py-28">
+      <div className="mx-auto grid max-w-[1152px] gap-x-20 gap-y-14 lg:grid-cols-[1.1fr_1fr] lg:items-start">
+        <div id="aanvraag" data-chat-wijkt="" className="scroll-mt-24 rounded-[20px] bg-[#F3F7FF] p-6 text-primary sm:p-8 lg:order-2">
           <h2 className="m-0 mb-5 font-display text-[22px] font-bold leading-[1.25]" style={{ letterSpacing: '-0.01em' }}>
-            Plan een kennismaking
+            Je laat geld liggen. Plan nu een afspraak.
           </h2>
           <ContactForm
             kort
@@ -95,11 +103,24 @@ function KopMetFormulier() {
               aan: ['Google Ads'],
             }}
             subject="Kennismaking Google Ads"
-            submitLabel="Vraag een kennismaking aan"
+            submitLabel="Plan nu een afspraak"
             daarna="We nemen binnen een werkdag contact met je op om een moment te kiezen."
             doneTitle="Je aanvraag is binnen"
             doneBody="We nemen binnen een werkdag contact met je op om een moment te kiezen."
           />
+        </div>
+        <div>
+          <h2 className="m-0 kop text-primary" style={{ fontSize: 'clamp(min(36px, 9.8vw), 4.2vw, 60px)' }}>
+            Wij letten op. Jij ziet wat het oplevert.
+          </h2>
+          <ul className="m-0 mt-10 list-none p-0">
+            {TOELICHTING.map((t) => (
+              <li key={t.kop} className="border-t border-primary/20 py-6">
+                <h3 className="m-0 font-display text-[21px] font-bold leading-snug text-primary">{t.kop}</h3>
+                <p className={`m-0 mt-2 max-w-[500px] ${tekst}`}>{t.tekst}</p>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>
@@ -109,7 +130,8 @@ function KopMetFormulier() {
 export default function RethinkGoogleAds() {
   return (
     <main className="bg-white">
-      <KopMetFormulier />
+      <BreinFunnel />
+      <ToelichtingMetFormulier />
 
       {/* De eerste twee zinnen die Hans op 21 nov 2026 bevestigde (LOGBOEK Hans Schepers). Letterlijk laten staan. */}
       <section className="relative overflow-hidden bg-accent px-6 pb-72 pt-28 sm:py-40">
@@ -153,8 +175,6 @@ export default function RethinkGoogleAds() {
           </ol>
         </div>
       </section>
-
-      <BreinFunnel />
 
       {/* Bedragen zoals op de homepage en /tarieven (W-1059). */}
       <section className="px-6 pt-28 sm:pt-40" aria-labelledby="kosten">

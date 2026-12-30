@@ -38,6 +38,7 @@ const PAGINAS = [
   'RethinkGeo',
   'RethinkLeadopvolging',
   'RethinkGoogleAds',
+  'BreinFunnel',
   'RethinkSocial',
   'RethinkMarketingIntelligence',
   'RethinkContact',
@@ -59,6 +60,7 @@ const VRAGEN: { vraag: string; bevat: string[][] }[] = [
   { vraag: 'Zorgen jullie dat ik gevonden word in ChatGPT?', bevat: [['ja'], ['meten']] },
   { vraag: 'Kan een agent mijn telefoon opnemen als ik er niet ben?', bevat: [['ja', 'dat kan', 'kan een agent']] },
   { vraag: 'Wat is het verschil tussen adverteren op Google en op Instagram?', bevat: [['zoek'], ['instagram']] },
+  { vraag: 'Kunnen jullie zien welke campagne een telefoontje opleverde?', bevat: [['ja', 'dat kan', 'kunnen we'], ['campagne', 'advertentie']] },
   { vraag: 'Wat is de eerste stap?', bevat: [['kennismaking'], ['half uur']] },
   { vraag: 'Wat is de opzegtermijn?', bevat: [['drie maanden'], ['maand opzegtermijn', 'elke maand', 'per maand']] },
 ]

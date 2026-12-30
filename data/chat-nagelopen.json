@@ -1,27 +1,29 @@
 {
-  "nagelopen": "2026-12-29T21:30:46.915Z",
+  "nagelopen": "2026-12-30T12:45:46.324Z",
   "paginas": {
     "components/rethink/RethinkHome.tsx": "1d45e997e8c1be3b",
     "components/rethink/RethinkPlatform.tsx": "ca7b9f40494bc120",
     "components/rethink/RethinkTarieven.tsx": "cf22d53414004291",
     "components/rethink/RethinkGeo.tsx": "86d8b13c90b47e19",
     "components/rethink/RethinkLeadopvolging.tsx": "d16c66ffdb8bb522",
-    "components/rethink/RethinkGoogleAds.tsx": "a72a15d700555e3f",
+    "components/rethink/RethinkGoogleAds.tsx": "4bd9a34a2b2afc4d",
+    "components/rethink/BreinFunnel.tsx": "d428d7a628479374",
     "components/rethink/RethinkSocial.tsx": "fbb6d6462ec8e5ff",
     "components/rethink/RethinkMarketingIntelligence.tsx": "b0d971d54237a1e9",
     "components/rethink/RethinkContact.tsx": "c72de60682189e3e",
     "components/rethink/RethinkBlokken.tsx": "6faeb4372dc6b3ae"
   },
   "antwoorden": {
-    "Wat kost het?": "Marketing en sales vanaf 1.499 euro per maand. Met opvolging, telefoon en automatisering erbij vanaf 2.499 euro per maand, en wil je het zelf doen, dan vanaf 399 euro per maand. Alle bedragen zijn exclusief btw.",
-    "Wat krijg ik voor 2499 per maand?": "Bij 2.499 euro per maand krijg je marketing en sales, dus je campagnes, je website en de meting die laat zien welke campagnes opdrachten opleveren. Daarbovenop nemen we de opvolging van je aanvragen op ons, zodat elke aanvraag snel antwoord krijgt, ook 's avonds, en offertes die blijven liggen worden opgevolgd. We bouwen ook agents die het terugkerende werk van je team overnemen.",
-    "Wat doen jullie precies?": "Stevin.AI is een agentic agency: we halen klanten voor je binnen en bouwen agents die de telefoon opnemen, afspraken inplannen en je offertes opvolgen. Zo krijg je meer opdrachten en bespaar je tijd. We doen de marketing over alle kanalen, online en offline, inclusief de meting erachter. Hoe komen nieuwe klanten nu vooral bij je binnen?",
-    "Bouwen jullie ook agents buiten marketing en sales, bijvoorbeeld voor mijn administratie?": "Ja, dat doen we ook. We bouwen een agent die dat werk voor je klaarzet, en jij beslist zelf wat eruit gaat.",
+    "Wat kost het?": "Marketing en sales kost vanaf 1.499 euro per maand. Met opvolging, telefoon en automatisering zit je op vanaf 2.499 euro per maand, en om het zelf te doen vanaf 399 euro per maand. Alle bedragen zijn exclusief btw en je vindt ze ook op de pagina Tarieven.",
+    "Wat krijg ik voor 2499 per maand?": "Voor 2.499 euro per maand krijg je je campagnes, je website en de meting via je CRM, plus de opvolging: elke aanvraag krijgt snel antwoord, ook 's avonds, en offertes die blijven liggen volgen we op. Daarnaast bouwen we agents die het terugkerende werk van je team overnemen. Alle bedragen zijn exclusief btw.",
+    "Wat doen jullie precies?": "Stevin haalt klanten voor je binnen via advertenties, website en andere kanalen, online en offline. Daarnaast bouwen we agents die de telefoon opnemen, afspraken inplannen en je offertes opvolgen, zodat je meer omzet haalt en tijd overhoudt. Wat zou je met je marketing het liefst willen bereiken?",
+    "Bouwen jullie ook agents buiten marketing en sales, bijvoorbeeld voor mijn administratie?": "Ja, dat doen we ook. We bouwen een agent die dat werk voor je klaarzet, en jij beslist zelf wat eruit gaat. Het is maatwerk: we zoeken eerst samen uit welk werk je de meeste tijd kost, daarna krijg je een voorstel. Wat doe je al met AI?",
     "Doen jullie ook iets met bestaande klanten, zoals reviews en herhaalaankopen?": "Ja. We zorgen dat klanten terugkomen en je aanbevelen. Je agent vraagt om een review en laat je klant weten wanneer er weer onderhoud nodig is. Wat er bij jou past, hangt af van wat je verkoopt.",
-    "Zorgen jullie dat ik gevonden word in ChatGPT?": "Ja, daar werken we aan. Elke week meten we met dezelfde vragen of AI-assistenten zoals ChatGPT en Gemini jouw bedrijf noemen, en welke concurrenten erbij staan. Garanderen dat een AI je noemt kan niemand, ook wij niet, maar na een kwartaal heb je een betrouwbaar beeld.",
-    "Kan een agent mijn telefoon opnemen als ik er niet ben?": "Ja, dat kan. Kun jij of je team niet opnemen, ook niet buiten kantooruren, dan neemt de agent op, vraagt waar het over gaat en legt de gegevens vast. Hoe het bij jou werkt, hangt af van je telefoon en je systemen.",
-    "Wat is het verschil tussen adverteren op Google en op Instagram?": "Met Google adverteer je vooral voor mensen die al naar iets zoeken. Op Facebook en Instagram kom je ook bij mensen die daar nog niet mee bezig waren. Beide kunnen opdrachten opleveren en elkaar helpen, dus we kijken in je eigen cijfers wat er echt werkt.",
-    "Wat is de eerste stap?": "De eerste stap is een kennismaking van een half uur, online. We kijken samen waar het bij jou beter kan en waar jouw traject begint. Kunnen we er voor jou niets mee, dan zeggen we dat eerlijk.",
+    "Zorgen jullie dat ik gevonden word in ChatGPT?": "Ja, daar werken we aan. We meten elke week met dezelfde vragen of ChatGPT en Gemini jouw bedrijf noemen, en welke concurrenten erbij staan. Daarna maken we ontbrekende pagina's en zorgen we dat je Google-profiel, reviews en vermeldingen kloppen, al kan niemand garanderen dat een AI je noemt.",
+    "Kan een agent mijn telefoon opnemen als ik er niet ben?": "Ja, dat kan. Kun jij of je team niet opnemen, ook buiten kantooruren, dan neemt de agent op, vraagt waar het over gaat en legt de gegevens vast. Hoe het bij jou werkt, hangt af van je telefoon en je systemen.",
+    "Wat is het verschil tussen adverteren op Google en op Instagram?": "Met een advertentie in de zoekresultaten van Google bereik je vooral mensen die al iets zoeken. Op Instagram en Facebook bereik je ook mensen die er nog niet mee bezig waren. Allebei kunnen opdrachten opleveren en elkaar helpen, en zoeken er genoeg mensen naar jouw vak, dan beginnen we meestal bij Google.",
+    "Kunnen jullie zien welke campagne een telefoontje opleverde?": "Soms wel. Neemt iemand zelf contact op, dan kunnen we die aanvraag soms terugkoppelen aan de advertentie. Hoe dat bij jouw telefoon en systemen werkt, bespreken we in de kennismaking.",
+    "Wat is de eerste stap?": "De eerste stap is een kennismaking van een half uur, online. Samen kijken we waar het bij jou beter kan en waar jouw traject begint. Kunnen we niets voor je doen, dan zeggen we dat eerlijk.",
     "Wat is de opzegtermijn?": "Doen wij het voor je, dan liggen de eerste drie maanden vast. Daarna kun je elke maand opzeggen, met een maand opzegtermijn. Ben je na de eerste maand niet tevreden, dan geldt onze tevredenheidsgarantie en stopt de opdracht eerder."
   }
 }
