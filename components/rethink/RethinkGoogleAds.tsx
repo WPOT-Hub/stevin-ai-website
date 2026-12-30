@@ -1,7 +1,7 @@
 import ContactForm from '@/components/ContactForm'
 import PijlKnop from '@/components/PijlKnop'
 import { Link } from '@/i18n/navigation'
-import BreinTelefoon from './BreinTelefoon'
+import BreinFunnel from './BreinFunnel'
 import { Garantie, Knop, LeesVerder, Vragen, tekst } from './RethinkBlokken'
 
 // /google-ads-uitbesteden in de vorm van de homepage (W-1076) en de
@@ -154,7 +154,7 @@ export default function RethinkGoogleAds() {
         </div>
       </section>
 
-      <BreinTelefoon />
+      <BreinFunnel />
 
       {/* Bedragen zoals op de homepage en /tarieven (W-1059). */}
       <section className="px-6 pt-28 sm:pt-40" aria-labelledby="kosten">
