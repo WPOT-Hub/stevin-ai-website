@@ -79,7 +79,6 @@ function KopMetFormulier() {
           <p className="m-0 mt-6 max-w-[460px] text-[18px] leading-[1.5] text-white/80 zij:text-[19px]">
             Je ziet wat er in je account gebeurt en wat het oplevert.
           </p>
-          <p className="m-0 mt-6 font-display text-[20px] font-bold text-white">Vanaf €1.499 per maand</p>
         </div>
 
         <div id="aanvraag" data-chat-wijkt="" className="scroll-mt-24 rounded-[20px] bg-white p-6 text-primary sm:p-8">
@@ -172,7 +171,19 @@ export default function RethinkGoogleAds() {
               €1.499
             </p>
           </div>
-          <p className={`m-0 mt-10 max-w-[680px] ${tekst}`}>
+          {/* De prijs staat alleen hier, met wat je ervoor krijgt (Koen, 30 dec: "zonder context klinkt dit veel"). */}
+          <ul className="m-0 mt-10 grid list-none gap-x-10 p-0 zij:grid-cols-3">
+            {[
+              'We doen je campagnes en verbeteren je website.',
+              'We kijken welke campagnes je werk opleveren, via je CRM.',
+              'We sturen bij op aanvragen en omzet, niet op klikken.',
+            ].map((t) => (
+              <li key={t} className="border-t border-primary/20 py-5 text-[18px] font-medium leading-[1.4] text-primary">
+                {t}
+              </li>
+            ))}
+          </ul>
+          <p className={`m-0 mt-8 max-w-[680px] ${tekst}`}>
             Vanafprijs per maand, excl. btw. De opstart kost eenmalig €3.499. Je advertentiebudget betaal je zelf aan Google. Wij rekenen
             er geen marge op.{' '}
             <Link href="/tarieven" data-cta="kosten_tarieven" className="font-semibold text-accent underline underline-offset-4">
