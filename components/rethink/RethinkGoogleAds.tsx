@@ -1,68 +1,25 @@
 import ContactForm from '@/components/ContactForm'
+import PijlKnop from '@/components/PijlKnop'
 import { Link } from '@/i18n/navigation'
-import NodeWatermerk from './NodeWatermerk'
-import { DonkerBlok, Garantie, Kennismaken, Kosten, LeesVerder, Punten, Vragen, h2Stijl, tekst } from './RethinkBlokken'
+import { Garantie, Knop, LeesVerder, Vragen, tekst } from './RethinkBlokken'
 
-// De nieuwe /google-ads-uitbesteden (W-535), in de stijl van de homepage.
-// Zoekterm "ads uitbesteden" (docs/zoekintentie/stevin.ai.md in Stevin-Hub):
-// commerciele SERP, dienstpagina, de soort klopt. Daarom blijven de kop, de
-// kostenkop en de vragen die de zoekvraag beantwoorden staan, ingekort.
+// /google-ads-uitbesteden in de vorm van de homepage (W-1076) en de
+// huisstijlgids van 23 dec 2026: een gedachte per scherm, twee kleuren per vlak,
+// geen stippen, geen staande streep, de garantie en de prijs op een plek.
+// Koen, 30 dec 2026: "te druk?", "doen we dat streepje nog", "we steken veel
+// tijd in ons design. dan moet dat ook consequent zijn".
 //
-// Weg: de diagnose als verplichte eerste stap en "Start de diagnose", de
-// voor-en-natabel (zei hetzelfde als de herkenning), "dag en nacht" (niet
-// waar te maken) en het Desk-scherm onderaan (zwaar op mobiel).
+// Zoekterm "ads uitbesteden" (docs/zoekintentie/stevin.ai.md in Stevin-Hub):
+// de kop, de kosten en de vragen die de zoekvraag beantwoorden blijven staan.
 
-const HERKEN = [
-  {
-    t: 'Je account staat niet op jouw naam',
-    d: 'Het bureau maakte het aan, dus het is van hen. Stop je, dan begin je opnieuw: geen historie, geen leerdata, geen campagnes.',
-  },
-  {
-    t: 'Je krijgt cijfers, geen antwoord',
-    d: 'Een rapport vol vertoningen en klikken. Hoeveel aanvragen er echt bij kwamen, weet niemand precies.',
-  },
-  {
-    t: 'Je weet niet wat er gedaan is',
-    d: 'De factuur komt elke maand. Wat er die maand in je account veranderd is, staat nergens.',
-  },
-  {
-    t: 'Er zit een marge op je mediabudget',
-    d: 'Je betaalt 2.000 euro aan advertenties, maar hoeveel daarvan bij Google aankomt, kun je niet zien.',
-  },
-]
+const GROOT = { fontSize: 'clamp(min(36px, 9.8vw), 5.6vw, 84px)' } as const
 
-const STAPPEN = [
-  {
-    t: 'Eerst zetten we alles goed',
-    d: 'Meting die elke aanvraag telt, de koppeling met je CRM, en opgeruimde campagnes. Dit gebeurt voordat er een euro extra naar advertenties gaat.',
-  },
-  {
-    t: 'Daarna beheren we actief',
-    d: "Zoektermen, biedingen, advertenties en landingspagina's. We sturen op aanvragen en omzet, niet op klikken. Valt je meting uit, dan zien we dat dezelfde dag.",
-  },
-  {
-    t: 'Je ziet wat er gedaan is',
-    d: 'Elke wijziging staat met datum en reden in een logboek. Je weet dus altijd waarvoor je betaalt.',
-  },
-]
-
-// Google naast Meta (W-535, opdracht van Koen via Dot, 27 dec 2026). Een bedacht
-// voorbeeld, geen klantcase. "Meestal bij Google" volgt de kennislaag: bij een
-// klein budget en bestaande zoekvraag eerst die zoekvraag bedienen
-// (docs/knowledge/ADVISOR_KNOWLEDGE.md in Stevin-Hub).
-const GOOGLE_META = [
-  {
-    t: 'Op Google zoekt iemand al',
-    d: "Een stel wil een nieuwe badkamer en typt 'badkamer laten plaatsen' in. Ze zien je advertentie en vragen een offerte aan. Zoekt er bij jou in de buurt bijna niemand, dan helpt meer budget voor die advertentie weinig.",
-  },
-  {
-    t: 'Op Instagram zien ze wat jij maakt',
-    d: 'De buren zitten op de bank en zien foto\'s van een badkamer die jij net hebt opgeleverd. Ze waren niet aan het zoeken, maar nu praten ze erover. Misschien vragen ze meteen een offerte aan. Misschien pas over een halfjaar.',
-  },
-  {
-    t: 'Samen kunnen ze elkaar helpen',
-    d: 'Wie je werk op Instagram zag, kan je later op Google opzoeken. Zoeken er genoeg mensen naar jouw vak, dan beginnen we meestal bij Google. Meta komt erbij als je meer mensen wilt bereiken dan er nu zoeken.',
-  },
+// Echte regels uit het logboek van een klant, dezelfde als in LogboekSchuif.tsx
+// (W-964). Zonder klantnaam. Niet mooier maken dan ze zijn.
+const LOGBOEK = [
+  { dag: '30 nov', wat: 'Actieteksten gaan om middernacht terug naar de standaardversie.', wie: 'Akkoord consultant, 21:55' },
+  { dag: '6 nov', wat: 'Avondcampagne weer aan, met een lager budget.', wie: 'Akkoord klant, 14:44' },
+  { dag: '1 nov', wat: 'Doel-ROAS verlaagd, zoals afgesproken met de klant.', wie: 'Akkoord klant, 26 oktober' },
 ]
 
 const VRAGEN = [
@@ -79,6 +36,14 @@ const VRAGEN = [
     a: 'Kijk in de wijzigingsgeschiedenis van je account wat er de afgelopen 90 dagen is gedaan. Zoek je bedrijf op in het openbare transparantieregister van Google en kijk wie er als betaler staat. En leg je aanvragen van vorige maand naast je dashboard. Liever niet zelf doen? In de kennismaking kijken we er samen naar.',
   },
   {
+    v: 'Google of Meta, waar begin ik?',
+    a: 'Op Google bereik je vooral mensen die al zoeken. Op Facebook en Instagram, allebei van Meta, bereik je ook mensen die er nog niet mee bezig waren. Stel, je plaatst badkamers. Dan zoekt een stel op Google naar iemand die hun badkamer plaatst, en zien de buren op Instagram foto\'s van een badkamer die jij net hebt opgeleverd. Zoeken er genoeg mensen naar jouw vak, dan beginnen we meestal bij Google. Meta komt erbij als je meer mensen wilt bereiken dan er nu zoeken.',
+  },
+  {
+    v: 'Hoe weet ik of het echt iets oplevert?',
+    a: 'Google en Meta kunnen dezelfde aanvraag allebei meetellen. Wij kijken het na in je eigen cijfers: bij een vakbedrijf de opdrachten, bij een webwinkel de betaalde bestellingen.',
+  },
+  {
     v: 'Doen jullie ook SEA, Shopping en Microsoft Ads?',
     a: 'Ja. Google Ads is meestal het zwaartepunt, maar Shopping, YouTube, Microsoft Ads en de sociale kanalen horen bij hetzelfde werk.',
   },
@@ -92,110 +57,49 @@ const VRAGEN = [
   },
 ]
 
-/**
- * Kop met een kort formulier ernaast (telefoon: eronder), voor bezoekers uit
- * advertenties. Vervangt het bewegende brein: op een telefoon stond de knop op
- * 974 px terwijl het scherm bij 844 ophoudt, zonder bewijs in beeld (29 dec 2026).
- * Het citaat zijn de eerste twee zinnen die Hans op 21 nov 2026 bevestigde (LOGBOEK
- * Hans Schepers), dezelfde als in CaseCarousel. Letterlijk laten staan.
- */
-function KopMetFormulier() {
+/** De twee blokken uit het logo, groot en half uit beeld (huisstijlgids, "Ons element"). */
+function Blokken({ className }: { className: string }) {
   return (
-    <section className="relative overflow-hidden bg-primary px-6 pb-16 pt-4 text-white sm:pt-14 lg:pb-24">
-      <NodeWatermerk seed={11} thema="donker" />
-      <div className="relative mx-auto grid max-w-[1152px] gap-x-14 gap-y-8 lg:grid-cols-[1.1fr_1fr] lg:grid-rows-[auto_1fr]">
-        <div>
-          <p className="m-0 mb-4 hidden koplabel text-accent sm:block">Google Ads uitbesteden</p>
-          <h1 className="m-0 text-balance kop text-white" style={{ ...h2Stijl, fontSize: 'clamp(min(30px, 8.2vw), 3.8vw, 52px)' }}>
-            Google Ads uitbesteden. <span className="kop-rust">Zonder de controle kwijt te raken.</span>
-          </h1>
-          <p className="m-0 mt-5 max-w-[560px] text-[18px] leading-[1.5] text-white/80">
-            Je ziet wat er in je account gebeurt en wat het oplevert. Je account blijft van jou.
-          </p>
-          <p className="m-0 mt-5 border-l-2 border-accent pl-4 text-[16px] leading-[1.5] text-white">
-            Niet tevreden na de eerste maand? Dan betaal je die maand niet en stopt de opdracht. De opstart en je advertentiebudget
-            betaal je wel.{' '}
-            <a href="#garantie" className="text-white/70 underline underline-offset-4 hover:text-white">
-              Zo werkt de garantie
-            </a>
-          </p>
-        </div>
-
-        <div id="aanvraag" data-chat-wijkt="" className="scroll-mt-24 rounded-[20px] bg-white p-6 text-primary sm:p-8 lg:row-span-2 lg:self-start">
-          <h2 className="m-0 font-display text-[22px] font-bold leading-[1.25]" style={{ letterSpacing: '-0.01em' }}>
-            Plan een kennismaking
-          </h2>
-          <p className="m-0 mb-5 mt-2 text-[16px] leading-[1.5] text-[#2A3A54]">
-            We kijken een half uur samen in je account. Je hoort wat wij als eerste zouden aanpassen.
-          </p>
-          <ContactForm
-            kort
-            websiteField
-            subject="Kennismaking Google Ads"
-            submitLabel="Vraag een kennismaking aan"
-            doneTitle="Je aanvraag is binnen"
-            doneBody="We nemen binnen een werkdag contact met je op om een moment te kiezen."
-          />
-        </div>
-
-        <div className="lg:self-start">
-          <figure className="m-0">
-            <blockquote className="m-0 citaat text-[22px] leading-[1.35] text-white">
-              “Ik was al blij als er iemand een keer belde. Nu zijn we weer offertes aan het maken.”
-            </blockquote>
-            <figcaption className="mt-3 text-[14px] text-white/70">
-              Hans, Hans Schepers Stoffering.{' '}
-              <Link href="/case-studies/hans-schepers" className="underline underline-offset-4 hover:text-white">
-                Lees zijn verhaal
-              </Link>
-            </figcaption>
-          </figure>
-          <p className="m-0 mt-7 text-[16px] leading-[1.5] text-white/80">
-            Vanaf €1.499 per maand, met een eenmalige opstart van €3.499. Exclusief btw en advertentiebudget.
-          </p>
-        </div>
-      </div>
-    </section>
+    <svg viewBox="6 7 36 34" aria-hidden="true" className={`pointer-events-none absolute ${className}`} fill="currentColor">
+      <rect x="6" y="7" width="30" height="14" rx="4" />
+      <rect x="12" y="27" width="30" height="14" rx="4" />
+    </svg>
   )
 }
 
-// Teksten en cijfers gelijk aan de casepagina's; daar staat ook de volledige meting.
-const CASES = [
-  {
-    href: '/case-studies/hans-schepers',
-    klant: 'Hans Schepers Stoffering',
-    getal: 'Bijna 3x',
-    d: 'zoveel gemeten contact per maand: formulieren, chats en klikken op telefoon en mail.',
-    noot: 'Google Ads, 21 oktober tot en met 25 november 2026, vergeleken met 1 juli tot en met 20 oktober. De hele berekening staat in de case.',
-  },
-  {
-    href: '/case-studies/sterker-witgoed',
-    klant: 'Sterker Witgoed',
-    getal: '1 van 128',
-    d: 'klikken op refurbished ging na het herstel nog naar een apparaat dat als nieuw stond. Daarvoor was dat 2 van de 3.',
-    noot: 'Gemeten van 21 tot 23 november 2026.',
-  },
-]
-
-function Cases() {
+/** Kop met een kort formulier ernaast (telefoon: eronder), voor bezoekers uit advertenties. */
+function KopMetFormulier() {
   return (
-    <section className="px-6" style={{ paddingTop: 88, paddingBottom: 88 }}>
-      <div className="mx-auto max-w-[1152px]">
-        <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
-          Wat we voor klanten deden.
-        </h2>
-        <div className="mt-10 grid gap-6 md:grid-cols-2">
-          {CASES.map((c) => (
-            <Link key={c.href} href={c.href} className="flex flex-col rounded-[20px] bg-[#F3F7FF] p-8 text-primary transition-colors hover:bg-[#E2EEFF]">
-              <span className="koplabel text-accent">{c.klant}</span>
-              <span className="mt-4 font-display text-[44px] font-extrabold leading-none" style={{ letterSpacing: '-0.03em' }}>
-                {c.getal}
-              </span>
-              <span className="mt-3 text-[18px] leading-[1.5] text-[#2A3A54]">{c.d}</span>
-              <span className="mt-4 text-[13px] leading-[1.5] text-[#5A6A85]">{c.noot}</span>
-              <span className="mt-5 text-[16px] font-semibold underline underline-offset-4">Bekijk de case</span>
-            </Link>
-          ))}
+    <section className="bg-primary px-6 pb-20 pt-6 text-white sm:pt-14 lg:pb-28">
+      <div className="mx-auto grid max-w-[1152px] gap-x-16 gap-y-10 lg:grid-cols-[1.15fr_1fr] lg:items-center">
+        <div>
+          <h1 className="m-0 kop text-white" style={{ fontSize: 'clamp(min(38px, 10.4vw), 4.9vw, 70px)' }}>
+            Google Ads uitbesteden. <span className="kop-rust">Zonder de controle kwijt te raken.</span>
+          </h1>
+          <p className="m-0 mt-6 max-w-[460px] text-[18px] leading-[1.5] text-white/80 zij:text-[19px]">
+            Je ziet wat er in je account gebeurt en wat het oplevert.
+          </p>
+          <p className="m-0 mt-6 font-display text-[20px] font-bold text-white">Vanaf €1.499 per maand</p>
+        </div>
+
+        <div id="aanvraag" data-chat-wijkt="" className="scroll-mt-24 rounded-[20px] bg-white p-6 text-primary sm:p-8">
+          <h2 className="m-0 mb-5 font-display text-[22px] font-bold leading-[1.25]" style={{ letterSpacing: '-0.01em' }}>
+            Plan een kennismaking
+          </h2>
+          <ContactForm
+            kort
+            websiteField
+            hulp={{
+              vraag: 'Waar wil je hulp bij? (meer mag)',
+              opties: ['Google Ads', 'Andere kanalen', 'Automatisering'],
+              aan: ['Google Ads'],
+            }}
+            subject="Kennismaking Google Ads"
+            submitLabel="Vraag een kennismaking aan"
+            daarna="We nemen binnen een werkdag contact met je op om een moment te kiezen."
+            doneTitle="Je aanvraag is binnen"
+            doneBody="We nemen binnen een werkdag contact met je op om een moment te kiezen."
+          />
         </div>
       </div>
     </section>
@@ -207,75 +111,107 @@ export default function RethinkGoogleAds() {
     <main className="bg-white">
       <KopMetFormulier />
 
-      <section className="px-6 pb-24 pt-20 sm:pt-24">
-        <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
-            Waarom uitbesteden vaak verkeerd voelt.
-          </h2>
-          <Punten items={HERKEN} />
-          <p className={`m-0 mt-10 max-w-[620px] ${tekst}`}>Dit zijn geen uitzonderingen. Zo werkt de markt, zolang niemand meekijkt.</p>
-        </div>
-      </section>
-
-      <DonkerBlok seed={23} label="Hoe wij het doen">
-        <h2 className="m-0 max-w-[18ch] kop text-white" style={h2Stijl}>
-          Eerst goed zetten, dan pas beheren.
-        </h2>
-        <Punten items={STAPPEN} donker kolommen={3} />
-      </DonkerBlok>
-
-      <Cases />
-
-      <Kosten kop="Google Ads en SEA uitbesteden: de kosten." kanaal="Google Ads" />
-
-      <section id="google-of-meta" className="scroll-mt-24 bg-[#F3F7FF] px-6" style={{ paddingTop: 104, paddingBottom: 104 }}>
-        <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[20ch] kop text-primary" style={h2Stijl}>
-            Google of Meta?{' '}
-            <span className="kop-rust">Ze doen niet hetzelfde.</span>
-          </h2>
-          <p className={`m-0 mt-6 max-w-[680px] ${tekst}`}>
-            Met een advertentie in de zoekresultaten van Google bereik je vooral mensen die al iets zoeken. Op Facebook en
-            Instagram, allebei van Meta, bereik je ook mensen die er nog niet mee bezig waren. Stel, je verkoopt en plaatst
-            badkamers.
-          </p>
-          <Punten items={GOOGLE_META} kolommen={3} />
-        </div>
-      </section>
-
-      <section className="px-6" style={{ paddingTop: 104, paddingBottom: 104 }}>
-        <div className="mx-auto max-w-[1152px]">
-          <h2 className="m-0 max-w-[18ch] kop text-primary" style={h2Stijl}>
-            Het gaat ons om opdrachten,{' '}
-            <span className="kop-rust">niet om klikken.</span>
-          </h2>
-          <div className={`mt-6 flex max-w-[680px] flex-col gap-5 ${tekst}`}>
-            <p className="m-0">
-              Iemand ziet &apos;s avonds je advertentie op Instagram, klikt de volgende ochtend op je advertentie in Google en vraagt
-              een offerte aan. Google en Meta kunnen die aanvraag dan allebei meetellen. Tel je hun rapporten bij elkaar op, dan kom
-              je op twee aanvragen. Je kreeg er maar een.
-            </p>
-            <p className="m-0">
-              We gebruiken die rapporten om je advertenties bij te sturen. Of het werkt, kijken we na in je eigen cijfers: bij een
-              vakbedrijf de opdrachten, bij een webwinkel de betaalde bestellingen. Weten we ook wat inkoop, verzending en retouren je
-              kosten, dan rekenen we uit wat je eraan overhoudt.
-            </p>
+      {/* De eerste twee zinnen die Hans op 21 nov 2026 bevestigde (LOGBOEK Hans Schepers). Letterlijk laten staan. */}
+      <section className="relative overflow-hidden bg-accent px-6 pb-72 pt-28 sm:py-40">
+        <Blokken className="-bottom-16 -right-24 w-[300px] text-primary sm:-right-40 sm:bottom-auto sm:top-1/2 sm:w-[min(46vw,640px)] sm:-translate-y-1/2" />
+        <div className="relative mx-auto max-w-[1152px]">
+          <figure className="m-0 max-w-[640px]">
+            <blockquote className="m-0 citaat text-white" style={{ fontSize: 'clamp(min(36px, 9.6vw), 4.4vw, 64px)' }}>
+              “Ik was al blij als er iemand een keer belde. Nu zijn we weer offertes aan het maken.”
+            </blockquote>
+            <figcaption className="mt-7 font-display text-[16px] font-medium text-primary">Hans, Hans Schepers Stoffering</figcaption>
+          </figure>
+          <div className="mt-8">
+            <PijlKnop href="/case-studies/hans-schepers" data-cta="google_ads_case_hans" className="pijlknop-op-blauw">
+              Lees de case
+            </PijlKnop>
           </div>
         </div>
       </section>
 
-      <Vragen kop="Wat ondernemers ons vragen" vragen={VRAGEN} />
+      <section className="px-6 pt-28 sm:pt-40">
+        <div className="mx-auto grid max-w-[1152px] gap-12 lg:grid-cols-2 lg:gap-20">
+          <div>
+            <h2 className="m-0 kop text-primary" style={GROOT}>
+              Je ziet wat we doen.
+            </h2>
+            <p className={`m-0 mt-8 max-w-[440px] ${tekst}`}>
+              Elke wijziging staat in een logboek, met datum en akkoord. Dit zijn drie regels uit het logboek van een klant. Je account staat op
+              jouw naam, ook als je bij ons weggaat.
+            </p>
+          </div>
+          <ol className="m-0 list-none p-0 lg:pt-2">
+            {LOGBOEK.map((r) => (
+              <li key={r.dag} className="grid grid-cols-[72px_1fr] gap-x-4 border-t border-primary/20 py-6 text-primary">
+                <span className="pt-1 text-[16px] font-medium">{r.dag}</span>
+                <div>
+                  <p className="m-0 font-display text-[20px] font-medium leading-snug sm:text-[22px]">{r.wat}</p>
+                  <p className="m-0 mt-2 text-[15px] text-[#5A6A85]">{r.wie}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* Bedragen zoals op de homepage en /tarieven (W-1059). */}
+      <section className="px-6 pt-28 sm:pt-40" aria-labelledby="kosten">
+        <div className="mx-auto max-w-[1152px]">
+          <h2 id="kosten" className="m-0 max-w-[14ch] kop text-primary" style={GROOT}>
+            Wat kost Google Ads uitbesteden?
+          </h2>
+          <span aria-hidden="true" className="mt-14 block h-3.5 w-full rounded-[4px] bg-accent" />
+          <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between sm:gap-8">
+            <div>
+              <h3 className="m-0 font-display text-[24px] font-bold text-primary sm:text-[28px]" style={{ letterSpacing: '-0.02em' }}>
+                Marketing en sales
+              </h3>
+              <p className={`m-0 mt-1 ${tekst}`}>Google Ads, samen met je andere kanalen</p>
+            </div>
+            <p className="m-0 kop text-primary" style={{ fontSize: 'clamp(56px, 8vw, 120px)' }}>
+              €1.499
+            </p>
+          </div>
+          <p className={`m-0 mt-10 max-w-[680px] ${tekst}`}>
+            Vanafprijs per maand, excl. btw. De opstart kost eenmalig €3.499. Je advertentiebudget betaal je zelf aan Google. Wij rekenen
+            er geen marge op.{' '}
+            <Link href="/tarieven" data-cta="kosten_tarieven" className="font-semibold text-accent underline underline-offset-4">
+              Alle tarieven
+            </Link>
+          </p>
+        </div>
+      </section>
+
+      <div className="pt-12 sm:pt-20">
+        <Garantie />
+      </div>
+
+      {/* /social-media-uitbesteden linkt naar dit anker, het antwoord staat bij de vragen. */}
+      <div id="google-of-meta" className="scroll-mt-24">
+        <Vragen kop="Wat ondernemers ons vragen" vragen={VRAGEN} />
+      </div>
 
       <LeesVerder
         items={[
           { label: 'Google Ads-conversies meten', href: '/blog/google-ads-conversies-meten', d: 'Vier fouten die je cijfers waardeloos maken, en hoe je ze nakijkt.' },
           { label: 'Wat kost Google Ads uitbesteden?', href: '/blog/wat-kost-google-ads-uitbesteden', d: 'Wat bureaus vragen, wat erin zit, en wat je vraagt voordat je tekent.' },
+          { label: 'Case Sterker Witgoed', href: '/case-studies/sterker-witgoed', d: 'Refurbished apparaten stonden in de advertenties als nieuw. Zo is dat hersteld.' },
         ]}
       />
 
-      <Garantie />
-
-      <Kennismaken />
+      <section id="kennismaken" className="scroll-mt-24 bg-primary px-6 py-28 text-white sm:py-44">
+        <div className="mx-auto max-w-[1152px]">
+          <h2 className="m-0 max-w-[14ch] kop text-white" style={{ fontSize: 'clamp(min(40px, 10.8vw), 7vw, 104px)' }}>
+            Wat zouden wij als eerste doen?
+          </h2>
+          <p className="m-0 mt-8 max-w-[520px] text-[19px] leading-[1.55] text-white/80">
+            Dat hoor je in een half uur. Past het niet, dan zeggen we dat ook.
+          </p>
+          <div className="mt-8">
+            <Knop cta="kennismaking" licht />
+          </div>
+        </div>
+      </section>
     </main>
   )
 }

@@ -38,6 +38,11 @@ type ContactFormProps = {
    *  telefoon en (met websiteField) website mogen leeg. Geen bedrijf en bericht.
    *  Velden van 16px, anders zoomt een iPhone in bij het aantikken. */
   kort?: boolean
+  /** Een vraag met aantikbare keuzes bovenaan, meer tegelijk mag en niets ook.
+   *  Gaat net als `keuzes` als regel in het bericht naar de Hub. */
+  hulp?: { vraag: string; opties: string[]; aan?: string[] }
+  /** Regel onder de knop: wat er na het versturen gebeurt. */
+  daarna?: string
   /** Tekst in het bedankscherm. */
   doneTitle?: string
   doneBody?: string
@@ -53,6 +58,8 @@ export default function ContactForm({
   keuzeLabel = 'Wat wil je?',
   bedrijfEnTelefoonVerplicht = false,
   kort = false,
+  hulp,
+  daarna,
   doneTitle = 'Bedankt voor je bericht',
   doneBody = 'We nemen zo snel mogelijk contact met je op.',
 }: ContactFormProps = {}) {
@@ -107,7 +114,13 @@ export default function ContactForm({
     // voor te doen zetten we het bovenaan het bericht, zodat het in Slack en in
     // de mail direct zichtbaar is.
     const keuze = ((data.get('keuze') as string) ?? '').trim()
-    const message = [website.trim() ? `Website: ${website.trim()}` : '', keuze ? `Keuze: ${keuze}` : '', rawMessage]
+    const hulpBij = data.getAll('hulp').join(', ')
+    const message = [
+      website.trim() ? `Website: ${website.trim()}` : '',
+      keuze ? `Keuze: ${keuze}` : '',
+      hulpBij ? `Hulp bij: ${hulpBij}` : '',
+      rawMessage,
+    ]
       .filter(Boolean)
       .join('\n\n')
     const honey = (data.get('_honey') as string) ?? ''
@@ -204,10 +217,25 @@ export default function ContactForm({
     >
       {/* Honeypot: verborgen veld dat een mens nooit invult (bot-filter op de Hub). */}
       <input type="text" name="_honey" tabIndex={-1} autoComplete="off" style={{ display: 'none' }} />
+      {hulp && (
+        <fieldset className="m-0 mb-5 border-0 p-0">
+          <legend className="mb-2 p-0 text-sm font-medium text-primary">{hulp.vraag}</legend>
+          <div className="flex flex-wrap gap-2">
+            {hulp.opties.map((o) => (
+              <label key={o} className="cursor-pointer">
+                <input type="checkbox" name="hulp" value={o} defaultChecked={hulp.aan?.includes(o)} className="peer sr-only" />
+                <span className="flex min-h-[44px] items-center rounded-xl border border-border px-4 text-[15px] font-medium text-primary transition-colors peer-checked:border-primary peer-checked:bg-primary peer-checked:text-white peer-focus-visible:ring-2 peer-focus-visible:ring-accent peer-focus-visible:ring-offset-2">
+                  {o}
+                </span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+      )}
       <div className={`grid grid-cols-1 ${kort ? 'gap-4' : 'sm:grid-cols-2 gap-6'}`}>
         <div>
           <label htmlFor="name" className="block text-sm font-medium text-primary mb-2">
-            Naam
+            {kort ? 'Naam (verplicht)' : 'Naam'}
           </label>
           <input
             id="name"
@@ -220,7 +248,7 @@ export default function ContactForm({
         </div>
         <div>
           <label htmlFor="email" className="block text-sm font-medium text-primary mb-2">
-            E-mailadres
+            {kort ? 'E-mailadres (verplicht)' : 'E-mailadres'}
           </label>
           <input
             id="email"
@@ -261,6 +289,8 @@ export default function ContactForm({
             aria-describedby="contact-whatsapp-hulp"
           />
           <p id="contact-whatsapp-hulp" className="mt-1 text-[12px] leading-snug text-muted">
+            {/* De reden staat los van de toestemmingstekst: die bewaart de Hub letterlijk als bewijs. */}
+            {kort ? 'Dan kunnen we sneller overleggen. ' : ''}
             {WHATSAPP_TOESTEMMING_TEKST}
           </p>
         </div>
@@ -328,6 +358,7 @@ export default function ContactForm({
       >
         {loading ? 'Verzenden...' : submitLabel}
       </button>
+      {daarna && <p className="m-0 mt-3 text-[14px] leading-[1.5] text-[#5A6A85]">{daarna}</p>}
       {error && (
         <p ref={foutRef} role="alert" className="mt-4 scroll-mt-28 text-sm text-red-600">
           Er ging iets mis bij het verzenden. Mail ons gerust direct op{' '}
