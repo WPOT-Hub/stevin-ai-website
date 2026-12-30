@@ -832,6 +832,13 @@ body:has(.usp-balk) .shell-main { padding-top: 104px; }
     mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 12' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M0 6h14M9 1l5 5-5 5'/%3E%3C/svg%3E") center / contain no-repeat;
     transition: transform 0.2s;
   }
+  /* Op een blauw vlak: streep en pijl in navy, anders vallen ze weg. */
+  .pijlknop-op-blauw > span {
+    border-bottom-color: var(--color-primary);
+  }
+  .pijlknop-op-blauw > span::after {
+    background: var(--color-primary);
+  }
   .pijlknop-kop {
     flex: none;
     min-height: 44px;
