@@ -1,6 +1,7 @@
 import ContactForm from '@/components/ContactForm'
 import PijlKnop from '@/components/PijlKnop'
 import { Link } from '@/i18n/navigation'
+import BreinTelefoon from './BreinTelefoon'
 import { Garantie, Knop, LeesVerder, Vragen, tekst } from './RethinkBlokken'
 
 // /google-ads-uitbesteden in de vorm van de homepage (W-1076) en de
@@ -128,7 +129,7 @@ export default function RethinkGoogleAds() {
         </div>
       </section>
 
-      <section className="px-6 pt-28 sm:pt-40">
+      <section className="px-6 py-28 sm:py-40">
         <div className="mx-auto grid max-w-[1152px] gap-12 lg:grid-cols-2 lg:gap-20">
           <div>
             <h2 className="m-0 kop text-primary" style={GROOT}>
@@ -152,6 +153,8 @@ export default function RethinkGoogleAds() {
           </ol>
         </div>
       </section>
+
+      <BreinTelefoon />
 
       {/* Bedragen zoals op de homepage en /tarieven (W-1059). */}
       <section className="px-6 pt-28 sm:pt-40" aria-labelledby="kosten">
