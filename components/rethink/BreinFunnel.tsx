@@ -133,6 +133,7 @@ export default function BreinFunnel() {
               {STAPPEN.map((s, i) => (
                 <p
                   key={s.bron}
+                  aria-hidden={stap !== i}
                   className={`m-0 text-pretty text-[16px] leading-[1.5] text-white/80 transition-opacity duration-500 [grid-area:1/1] ${stap === i ? '' : 'opacity-0'}`}
                 >
                   {s.tekst}
