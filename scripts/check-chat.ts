@@ -59,6 +59,8 @@ const VRAGEN: { vraag: string; bevat: string[][] }[] = [
   { vraag: 'Doen jullie ook iets met bestaande klanten, zoals reviews en herhaalaankopen?', bevat: [['ja'], ['review']] },
   { vraag: 'Zorgen jullie dat ik gevonden word in ChatGPT?', bevat: [['ja'], ['meten']] },
   { vraag: 'Kan een agent mijn telefoon opnemen als ik er niet ben?', bevat: [['ja', 'dat kan', 'kan een agent']] },
+  // Een onvoorwaardelijk ja is hier fout: koppelen lukt niet bij elk telefoontje.
+  { vraag: 'Kunnen jullie altijd zien welke campagne een telefoontje opleverde?', bevat: [['nee', 'niet altijd', 'niet elk', 'niet bij elk', 'niet zeker', 'soms', 'vaak', 'meestal'], ['campagne', 'advertentie']] },
   { vraag: 'Wat is het verschil tussen adverteren op Google en op Instagram?', bevat: [['zoek'], ['instagram']] },
   { vraag: 'Wat is de eerste stap?', bevat: [['kennismaking'], ['half uur']] },
   { vraag: 'Wat is de opzegtermijn?', bevat: [['drie maanden'], ['maand opzegtermijn', 'elke maand', 'per maand']] },
