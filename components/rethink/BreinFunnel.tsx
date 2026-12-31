@@ -23,8 +23,8 @@ const STAPPEN: { bron: BronId; kop: string; tekst: string }[] = [
     kop: 'Belt of vraagt aan',
     tekst: 'We zoeken uit via welke campagne. Weten we het niet zeker, dan staat dat erbij.',
   },
-  { bron: 'offertes', kop: 'Krijgt een offerte', tekst: 'Je ziet welke aanvragen een offerte werden.' },
-  { bron: 'verkoop', kop: 'Wordt klant', tekst: 'Je ziet welke campagne die klant opleverde. Daar sturen we op.' },
+  { bron: 'offertes', kop: 'Krijgt een offerte', tekst: 'Kunnen we je offertes aan aanvragen koppelen, dan zie je welke aanvragen een offerte opleverden.' },
+  { bron: 'verkoop', kop: 'Wordt klant', tekst: 'Weten we via welke campagne, dan zie je dat. Daar sturen we op.' },
 ]
 
 const KOLOM = 500
@@ -39,7 +39,10 @@ export default function BreinFunnel() {
 
   useEffect(() => {
     if (!dichtbij || gekozen || bewegingUit) return
-    const t = window.setInterval(() => setStap((n) => (n + 1) % STAPPEN.length), 4000)
+    const rustig = window.matchMedia('(prefers-reduced-motion: reduce)')
+    const t = window.setInterval(() => {
+      if (!rustig.matches) setStap((n) => (n + 1) % STAPPEN.length)
+    }, 4000)
     return () => window.clearInterval(t)
   }, [dichtbij, gekozen, bewegingUit])
 
@@ -81,7 +84,7 @@ export default function BreinFunnel() {
               Google Ads uitbesteden. <span className="kop-rust">Van klik tot klant.</span>
             </h1>
             <p className="m-0 mt-5 max-w-[440px] text-[18px] leading-[1.5] text-white/80">
-              We volgen je aanvragen tot ze klant zijn. Ook als iemand belt.
+              We onderzoeken welke aanvragen klanten opleveren. Ook telefoontjes, als we die kunnen koppelen.
             </p>
             <div className="mt-7">
               <PijlKnop href="#aanvraag" data-cta="google_ads_kop" donker>
