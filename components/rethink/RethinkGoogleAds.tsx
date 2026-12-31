@@ -73,15 +73,15 @@ function Blokken({ className }: { className: string }) {
 const TOELICHTING = [
   {
     kop: '24/7 campagnebewaking',
-    tekst: 'Dag en nacht controleren we elk uur of je advertenties nog draaien, en vaker of er vreemde klikken zijn. Klopt er iets niet, dan krijgen wij meteen een melding.',
+    tekst: 'Dag en nacht controleren we elk uur of je advertenties nog draaien, en vaker of er vreemde klikken zijn. Bij aanhoudende stilstand of een verdachte reeks klikken krijgen wij een melding.',
   },
   {
     kop: 'Telefoontjes tellen mee',
-    tekst: 'We koppelen je telefooncentrale en je CRM, als die te koppelen zijn. Zo zie je welke campagne je een klant opleverde.',
+    tekst: 'We koppelen je telefooncentrale en je CRM, als die te koppelen zijn. Leg je vast wie klant wordt, dan zie je soms welke campagne die klant opleverde.',
   },
   {
     kop: '100% tevredenheidsgarantie',
-    tekst: 'Niet tevreden na de eerste maand? Dan betaal je het maandbedrag van die maand niet. De opstart en je advertentiebudget vallen hier niet onder.',
+    tekst: 'Niet tevreden na de eerste maand? Dan betaal je het maandbedrag van die maand niet en stopt de opdracht. De opstart en je advertentiebudget vallen hier niet onder.',
   },
 ]
 
